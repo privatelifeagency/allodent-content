@@ -156,12 +156,13 @@ a{color:var(--ad-blue-dark)} a:hover{color:#005F87}
 
 /* Motion */
 .ad-rise{animation:ad-rise .8s ease-out both} .ad-rise-2{animation:ad-rise .8s .15s ease-out both} .ad-rise-3{animation:ad-rise .8s .3s ease-out both}
-.ad-reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease-out,transform .6s ease-out}
-.ad-reveal.is-visible{opacity:1;transform:none}
+/* Reveal only runs when the app adds class ad-js to <html> on the client, so content is always visible without JavaScript. */
+.ad-js .ad-reveal{opacity:0;transform:translateY(16px);transition:opacity .6s ease-out,transform .6s ease-out}
+.ad-js .ad-reveal.is-visible{opacity:1;transform:none}
 @keyframes ad-kb{from{transform:scale(1)}to{transform:scale(1.06)}}
 @keyframes ad-rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes ad-pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.1)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ad-hero__bg,.ad-rise,.ad-rise-2,.ad-rise-3,.ad-credit img{animation:none!important}.ad-reveal{opacity:1;transform:none;transition:none}.ad-btn,.ad-card{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ad-hero__bg,.ad-rise,.ad-rise-2,.ad-rise-3,.ad-credit img{animation:none!important}.ad-js .ad-reveal{opacity:1;transform:none;transition:none}.ad-btn,.ad-card{transition:none}}
 
 /* Tablet */
 @media(max-width:1180px){.ad-nav{display:none}}
