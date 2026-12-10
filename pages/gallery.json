@@ -1,0 +1,30 @@
+{
+  "page": "gallery",
+  "routes": {
+    "fr": "/fr/gallery/",
+    "en": "/en/gallery/"
+  },
+  "robots": "noindex,follow until real clinic photos are added",
+  "images": [],
+  "_pending": "Owner decision: gallery stock photos are not used. Add real clinic and team photos here, then remove noindex.",
+  "fr": {
+    "meta": {
+      "title": "Galerie | Clinique dentaire AlloDent, Pincourt",
+      "description": "Photos de la clinique dentaire AlloDent, au 116, boulevard Cardinal-Léger, à Pincourt sur l'Île-Perrot."
+    },
+    "h1": "Galerie de la clinique AlloDent",
+    "intro": "Les photos de notre clinique et de notre équipe seront bientôt publiées ici. En attendant, visitez la page [[À propos d'AlloDent|/fr/about-us/]] ou [[prenez rendez-vous|/fr/contact/]].",
+    "sections": [],
+    "faq": []
+  },
+  "en": {
+    "meta": {
+      "title": "Gallery | AlloDent Dental Clinic, Pincourt",
+      "description": "Photos of AlloDent dental clinic at 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot."
+    },
+    "h1": "AlloDent clinic gallery",
+    "intro": "Photos of our clinic and team will be posted here soon. In the meantime, visit our [[About AlloDent|/en/about-us/]] page or [[book an appointment|/en/contact/]].",
+    "sections": [],
+    "faq": []
+  }
+}

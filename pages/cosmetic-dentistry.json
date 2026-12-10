@@ -1,0 +1,153 @@
+{
+  "page": "cosmetic-dentistry",
+  "routes": {
+    "fr": "/fr/service/cosmetic-dentistry/",
+    "en": "/en/service/cosmetic-dentistry/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de dentisterie esthétique à l'Île-Perrot | AlloDent",
+      "description": "Dentisterie esthétique chez AlloDent, à Pincourt sur l'Île-Perrot. Couleur, forme et petits défauts des dents : options expliquées après un examen."
+    },
+    "h1": "Service de dentisterie esthétique à l'Île-Perrot",
+    "intro": "La dentisterie esthétique améliore l'apparence de votre sourire : la couleur, la forme, la longueur ou les petits défauts des dents. Chez AlloDent, à Pincourt, tout commence par un examen et une discussion sur ce que vous aimeriez changer.",
+    "sections": [
+      {
+        "h2": "Ce qu'on peut améliorer",
+        "body": [
+          "Une couleur terne ou des taches, avec le [[service de blanchiment des dents|/fr/service/teeth-whitening/]].",
+          "Une dent ébréchée, un petit espace ou une forme irrégulière, avec une réparation en résine de la couleur des dents.",
+          "Une dent très abîmée ou décolorée, avec une [[couronne dentaire|/fr/service/dental-crowns/]].",
+          "Des dents mal alignées, avec le [[service d'orthodontie|/fr/service/invisalign-orthodontics/]].",
+          "Une dent manquante, avec un [[implant dentaire|/fr/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "Comment se passe la consultation",
+        "body": [
+          "Dites-nous ce qui vous dérange dans votre sourire. Le dentiste examine vos dents et vos gencives, car la santé passe avant l'esthétique.",
+          "Il vous présente ensuite les options possibles, leurs étapes, leur durée et leurs coûts, pour que vous puissiez choisir en connaissance de cause."
+        ]
+      },
+      {
+        "h2": "Des attentes réalistes",
+        "body": [
+          "Chaque bouche est différente. Le dentiste vous dit honnêtement ce qui est possible dans votre cas et ce qui ne l'est pas.",
+          "Certains traitements sont réversibles et d'autres non. Posez toutes vos questions avant de commencer."
+        ]
+      },
+      {
+        "h2": "Santé d'abord",
+        "body": [
+          "Les caries et les gencives malades doivent être traitées avant un soin esthétique. Un sourire en santé tient plus longtemps."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Par où commencer pour améliorer mon sourire?",
+        "a": "Par un examen. Le dentiste vérifie la santé de vos dents et vous présente les options selon ce que vous voulez changer."
+      },
+      {
+        "q": "Une dent ébréchée peut-elle être réparée?",
+        "a": "Souvent, oui, avec une résine de la couleur des dents ou une couronne, selon la taille de la cassure."
+      },
+      {
+        "q": "Les soins esthétiques sont-ils permanents?",
+        "a": "Certains le sont et d'autres non. Le dentiste vous explique la durée et l'entretien de chaque option."
+      },
+      {
+        "q": "Les soins esthétiques sont-ils couverts par les assurances?",
+        "a": "Les soins purement esthétiques ne sont habituellement pas couverts. Vérifiez auprès de votre assureur."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Cosmetic Dentistry in Pincourt | AlloDent Dental Clinic",
+      "description": "Cosmetic dentistry at AlloDent in Pincourt, on Île-Perrot. Colour, shape and small flaws: your options explained after a checkup."
+    },
+    "h1": "Cosmetic dentistry service in Pincourt",
+    "intro": "Cosmetic dentistry improves the look of your smile: the colour, shape, length or small flaws of your teeth. At AlloDent in Pincourt, it starts with a checkup and a talk about what you would like to change.",
+    "sections": [
+      {
+        "h2": "What can be improved",
+        "body": [
+          "Dull colour or stains, with our [[teeth whitening service|/en/service/teeth-whitening/]].",
+          "A chipped tooth, a small gap or an uneven shape, with a tooth-coloured resin repair.",
+          "A badly damaged or discoloured tooth, with a [[dental crown|/en/service/dental-crowns/]].",
+          "Crooked teeth, with our [[orthodontics service|/en/service/invisalign-orthodontics/]].",
+          "A missing tooth, with a [[dental implant|/en/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "How the consultation works",
+        "body": [
+          "Tell us what bothers you about your smile. The dentist examines your teeth and gums, because health comes before looks.",
+          "They then explain the possible options, their steps, timing and cost, so you can choose with all the facts."
+        ]
+      },
+      {
+        "h2": "Realistic expectations",
+        "body": [
+          "Every mouth is different. The dentist tells you honestly what is possible in your case and what is not.",
+          "Some treatments can be reversed and others cannot. Ask all your questions before you start."
+        ]
+      },
+      {
+        "h2": "Health first",
+        "body": [
+          "Cavities and gum disease need to be treated before cosmetic work. A healthy smile lasts longer."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where do I start if I want to improve my smile?",
+        "a": "With a checkup. The dentist checks the health of your teeth and explains your options based on what you want to change."
+      },
+      {
+        "q": "Can a chipped tooth be fixed?",
+        "a": "Often, yes, with tooth-coloured resin or a crown, depending on the size of the chip."
+      },
+      {
+        "q": "Is cosmetic dental work permanent?",
+        "a": "Some is and some is not. The dentist explains how long each option lasts and how to care for it."
+      },
+      {
+        "q": "Is cosmetic dentistry covered by insurance?",
+        "a": "Purely cosmetic care is usually not covered. Check with your insurer."
+      }
+    ]
+  },
+  "_pending": "Veneers are not mentioned. Add them only if the clinic confirms it offers veneers."
+}

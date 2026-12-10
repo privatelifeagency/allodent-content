@@ -1,0 +1,154 @@
+{
+  "page": "teeth-cleaning",
+  "routes": {
+    "fr": "/fr/service/teeth-cleaning/",
+    "en": "/en/service/teeth-cleaning/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de nettoyage dentaire à l'Île-Perrot | AlloDent",
+      "description": "Nettoyage dentaire chez AlloDent, à Pincourt sur l'Île-Perrot. Retrait de la plaque et du tartre pour des gencives en santé. Nouveaux patients bienvenus."
+    },
+    "h1": "Service de nettoyage dentaire à l'Île-Perrot",
+    "intro": "Même avec un bon brossage, la plaque durcit et devient du tartre aux endroits difficiles à atteindre. Le nettoyage dentaire chez AlloDent, à Pincourt, retire ce tartre pour protéger vos gencives et vos dents.",
+    "sections": [
+      {
+        "h2": "Pourquoi faire nettoyer ses dents",
+        "body": [
+          "Le tartre ne part pas avec la brosse à dents ni avec la soie dentaire. Il irrite les gencives, qui peuvent devenir rouges, enflées et saigner. Avec le temps, cette inflammation peut mener à une maladie des gencives.",
+          "Un nettoyage régulier aide aussi à garder une haleine fraîche et à enlever une partie des taches de surface."
+        ]
+      },
+      {
+        "h2": "Comment se passe un nettoyage",
+        "body": [
+          "Le tartre est retiré au-dessus et juste sous la ligne des gencives à l'aide d'instruments spécialisés. Les dents sont ensuite polies pour enlever la plaque et les taches de surface.",
+          "Si vos gencives sont sensibles, dites-le. Nous ajustons le rythme pour que vous soyez à l'aise."
+        ]
+      },
+      {
+        "h2": "Nettoyage et examen",
+        "body": [
+          "Le nettoyage se fait souvent le même jour qu'un [[service d'examen dentaire|/fr/service/general-dentistry/]]. Si le tartre est installé profondément sous les gencives, le dentiste peut recommander un [[service de traitement des gencives|/fr/service/periodontist/]]."
+        ]
+      },
+      {
+        "h2": "Entre deux nettoyages",
+        "body": [
+          "Brossez vos dents deux fois par jour avec un dentifrice au fluorure et passez la soie dentaire chaque jour. Ce sont les gestes qui font le plus de différence entre deux visites.",
+          "Demandez-nous de vous montrer la bonne technique. Cela prend quelques minutes et vous sert toute l'année."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'un nettoyage dentaire fait mal?",
+        "a": "La plupart des patients ne ressentent qu'un léger inconfort. Si vos gencives sont sensibles, dites-le et nous ajustons."
+      },
+      {
+        "q": "Pourquoi mes gencives saignent pendant le nettoyage?",
+        "a": "Des gencives qui saignent sont souvent irritées par la plaque et le tartre. Le dentiste vérifie si un traitement des gencives est nécessaire."
+      },
+      {
+        "q": "À quelle fréquence faut-il un nettoyage?",
+        "a": "Cela dépend de la quantité de tartre qui se forme et de la santé de vos gencives. Le dentiste vous recommande une fréquence."
+      },
+      {
+        "q": "Le nettoyage blanchit-il les dents?",
+        "a": "Il enlève des taches de surface, mais il ne change pas la couleur naturelle des dents. Pour cela, voyez notre service de blanchiment des dents."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il le nettoyage?",
+        "a": "Le nettoyage fait partie des services de prévention du régime, selon les règles et limites du régime. Apportez votre carte de membre."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Teeth Cleaning in Pincourt | AlloDent Dental Clinic",
+      "description": "Teeth cleaning at AlloDent in Pincourt, on Île-Perrot. Plaque and tartar removal for healthy gums. New patients welcome, evening hours Tuesday and Wednesday."
+    },
+    "h1": "Teeth cleaning service in Pincourt",
+    "intro": "Even with good brushing, plaque hardens into tartar in places that are hard to reach. A teeth cleaning at AlloDent in Pincourt removes that tartar to protect your gums and teeth.",
+    "sections": [
+      {
+        "h2": "Why get your teeth cleaned",
+        "body": [
+          "Tartar does not come off with a toothbrush or floss. It irritates the gums, which can become red, swollen and bleed. Over time, this can lead to gum disease.",
+          "Regular cleanings also help keep your breath fresh and remove some surface stains."
+        ]
+      },
+      {
+        "h2": "How a cleaning works",
+        "body": [
+          "Tartar is removed above and just below the gum line with special instruments. Your teeth are then polished to remove plaque and surface stains.",
+          "If your gums are sensitive, tell us. We adjust the pace so you stay comfortable."
+        ]
+      },
+      {
+        "h2": "Cleaning and checkup",
+        "body": [
+          "A cleaning is often done on the same day as our [[general dentistry service|/en/service/general-dentistry/]] checkup. If tartar has built up deep under the gums, the dentist may suggest our [[gum disease treatment service|/en/service/periodontist/]]."
+        ]
+      },
+      {
+        "h2": "Between cleanings",
+        "body": [
+          "Brush twice a day with fluoride toothpaste and floss every day. These habits make the biggest difference between visits.",
+          "Ask us to show you the right technique. It takes a few minutes and helps all year long."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a teeth cleaning hurt?",
+        "a": "Most patients only feel mild discomfort. If your gums are sensitive, tell us and we adjust."
+      },
+      {
+        "q": "Why do my gums bleed during a cleaning?",
+        "a": "Bleeding gums are often irritated by plaque and tartar. The dentist checks if gum treatment is needed."
+      },
+      {
+        "q": "How often do I need a cleaning?",
+        "a": "It depends on how much tartar builds up and the health of your gums. The dentist recommends how often."
+      },
+      {
+        "q": "Will a cleaning whiten my teeth?",
+        "a": "It removes surface stains, but it does not change the natural colour of your teeth. For that, see our teeth whitening service."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover cleanings?",
+        "a": "Cleanings are part of the plan's preventive services, under the plan's rules and limits. Bring your member card."
+      }
+    ]
+  }
+}

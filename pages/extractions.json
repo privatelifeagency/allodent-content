@@ -1,0 +1,166 @@
+{
+  "page": "extractions",
+  "routes": {
+    "fr": "/fr/service/extractions/",
+    "en": "/en/service/extractions/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'extraction de dent à l'Île-Perrot | AlloDent",
+      "description": "Extraction dentaire chez AlloDent, à Pincourt sur l'Île-Perrot. Quand une dent ne peut pas être sauvée, sous anesthésie locale. Urgences le jour même."
+    },
+    "h1": "Service d'extraction de dent à l'Île-Perrot",
+    "intro": "Nos dentistes essaient d'abord de sauver votre dent. Quand ce n'est pas possible, l'extraction retire la dent pour arrêter la douleur ou l'infection. Chez AlloDent, à Pincourt, elle se fait sous anesthésie locale.",
+    "sections": [
+      {
+        "h2": "Quand une extraction est nécessaire",
+        "body": [
+          "Une dent trop cassée ou trop cariée pour être réparée.",
+          "Une infection qui ne peut pas être traitée autrement.",
+          "Une maladie des gencives avancée qui rend la dent mobile.",
+          "Un manque de place, par exemple avant un traitement d'orthodontie.",
+          "Pour les dents de sagesse, voyez notre [[service d'extraction des dents de sagesse|/fr/service/wisdom-teeth-removal/]]."
+        ]
+      },
+      {
+        "h2": "Comment se passe une extraction",
+        "body": [
+          "Le dentiste examine la dent et prend une radiographie. La zone est gelée avec une anesthésie locale. Vous sentez de la pression, mais pas de douleur.",
+          "Une fois la dent retirée, une compresse est placée pour arrêter le saignement. Le dentiste vous donne des consignes écrites pour les jours suivants."
+        ]
+      },
+      {
+        "h2": "Après une extraction",
+        "body": [
+          "Mordez sur la compresse comme indiqué pour aider le caillot à se former.",
+          "Les premières 24 heures, évitez de cracher, de boire avec une paille, de fumer et de rincer fort. Le caillot protège l'os et la gencive.",
+          "Mangez des aliments mous et mastiquez de l'autre côté. Une compresse froide sur la joue aide à réduire l'enflure.",
+          "Appelez-nous si le saignement ne s'arrête pas, si la douleur augmente après quelques jours ou si vous faites de la fièvre."
+        ]
+      },
+      {
+        "h2": "Remplacer la dent",
+        "body": [
+          "Une dent manquante peut faire bouger les dents voisines avec le temps. Le dentiste vous présente les options, comme le [[service d'implant dentaire|/fr/service/dental-implants/]] ou le [[service de prothèse dentaire|/fr/service/dentures/]].",
+          "Les soins sont offerts par des dentistes généralistes. Pour une extraction complexe, le dentiste peut vous diriger vers un chirurgien buccal."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'une extraction de dent fait mal?",
+        "a": "La zone est gelée, donc vous sentez de la pression mais pas de douleur. Un inconfort après est normal pendant quelques jours."
+      },
+      {
+        "q": "Combien de temps pour guérir après une extraction?",
+        "a": "La gencive guérit en général en une à deux semaines. L'os prend plus de temps. Le dentiste vous dit quoi surveiller."
+      },
+      {
+        "q": "Qu'est-ce qu'une alvéole sèche?",
+        "a": "C'est quand le caillot se détache trop tôt. Elle cause une douleur qui augmente quelques jours après l'extraction. Appelez-nous si cela arrive."
+      },
+      {
+        "q": "Puis-je travailler le lendemain?",
+        "a": "Souvent oui pour une extraction simple. Le dentiste vous conseille selon votre cas et votre travail."
+      },
+      {
+        "q": "Faut-il remplacer une dent extraite?",
+        "a": "Souvent, oui, surtout si elle aide à mâcher. Le dentiste vous explique les options et le bon moment."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Tooth Extraction in Pincourt | AlloDent Dental Clinic",
+      "description": "Tooth extraction at AlloDent in Pincourt, on Île-Perrot. When a tooth can't be saved, done under local anesthesia. Same-day emergency appointments."
+    },
+    "h1": "Tooth extraction service in Pincourt",
+    "intro": "Our dentists try to save your tooth first. When that is not possible, an extraction removes the tooth to stop the pain or infection. At AlloDent in Pincourt, it is done under local anesthesia.",
+    "sections": [
+      {
+        "h2": "When an extraction is needed",
+        "body": [
+          "A tooth too broken or decayed to repair.",
+          "An infection that can't be treated another way.",
+          "Advanced gum disease that makes the tooth loose.",
+          "Crowding, for example before orthodontic treatment.",
+          "For wisdom teeth, see our [[wisdom teeth removal service|/en/service/wisdom-teeth-removal/]]."
+        ]
+      },
+      {
+        "h2": "How an extraction works",
+        "body": [
+          "The dentist examines the tooth and takes an X-ray. The area is frozen with local anesthesia. You feel pressure, but no pain.",
+          "Once the tooth is out, gauze is placed to stop the bleeding. The dentist gives you written instructions for the next few days."
+        ]
+      },
+      {
+        "h2": "After an extraction",
+        "body": [
+          "Bite on the gauze as directed to help a clot form.",
+          "For the first 24 hours, avoid spitting, drinking through a straw, smoking and rinsing hard. The clot protects the bone and gum.",
+          "Eat soft foods and chew on the other side. A cold compress on your cheek helps reduce swelling.",
+          "Call us if the bleeding doesn't stop, if the pain gets worse after a few days or if you get a fever."
+        ]
+      },
+      {
+        "h2": "Replacing the tooth",
+        "body": [
+          "A missing tooth can let nearby teeth shift over time. The dentist explains your options, such as our [[dental implants service|/en/service/dental-implants/]] or our [[dentures service|/en/service/dentures/]].",
+          "Care is provided by general dentists. For a complex extraction, the dentist may refer you to an oral surgeon."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a tooth extraction hurt?",
+        "a": "The area is frozen, so you feel pressure but no pain. Some discomfort afterward is normal for a few days."
+      },
+      {
+        "q": "How long does it take to heal after an extraction?",
+        "a": "The gum usually heals in one to two weeks. The bone takes longer. The dentist tells you what to watch for."
+      },
+      {
+        "q": "What is a dry socket?",
+        "a": "It happens when the clot comes out too early. It causes pain that gets worse a few days after the extraction. Call us if it happens."
+      },
+      {
+        "q": "Can I go to work the next day?",
+        "a": "Often yes for a simple extraction. The dentist advises you based on your case and your job."
+      },
+      {
+        "q": "Should I replace an extracted tooth?",
+        "a": "Often, yes, especially if it helps you chew. The dentist explains the options and the right timing."
+      }
+    ]
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "page": "emergency",
+  "routes": {
+    "fr": "/fr/service/emergency/",
+    "en": "/en/service/emergency/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'urgence dentaire à l'Île-Perrot | AlloDent",
+      "description": "Urgence dentaire à Pincourt sur l'Île-Perrot : rendez-vous le jour même pendant nos heures d'ouverture. Rage de dents, dent cassée. 514 453-9810."
+    },
+    "h1": "Service d'urgence dentaire à l'Île-Perrot",
+    "intro": "Vous avez mal aux dents ou vous venez de casser une dent? Appelez AlloDent au 514 453-9810. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture, à Pincourt, sur l'Île-Perrot.",
+    "sections": [
+      {
+        "h2": "Quand appeler pour une urgence dentaire",
+        "body": [
+          "Une douleur forte ou qui vous réveille la nuit.",
+          "Une dent cassée, fissurée ou ébréchée.",
+          "Un plombage tombé ou une couronne décollée.",
+          "Une dent sortie de sa place ou délogée après un coup.",
+          "Une enflure de la gencive ou du visage.",
+          "Un saignement qui ne s'arrête pas après une extraction."
+        ]
+      },
+      {
+        "h2": "Quand aller à l'hôpital ou composer le 911",
+        "body": [
+          "Si une enflure gêne votre respiration ou votre déglutition, si vous avez une forte fièvre avec une enflure au visage, ou après un coup violent à la tête ou à la mâchoire, allez à l'urgence de l'hôpital ou composez le 911.",
+          "Quand la clinique est fermée, vous pouvez composer le 811 pour joindre Info-Santé et obtenir un conseil."
+        ]
+      },
+      {
+        "h2": "Quoi faire en attendant votre rendez-vous",
+        "body": [
+          "Dent cassée : rincez votre bouche à l'eau tiède et gardez les morceaux. Une compresse froide sur la joue peut réduire l'enflure.",
+          "Dent délogée après un coup : tenez la dent par la couronne, pas par la racine. Ne la frottez pas. Si possible, remettez-la doucement en place ou gardez-la dans du lait, puis appelez-nous tout de suite. Chaque minute compte.",
+          "Plombage ou couronne tombé : gardez la couronne et apportez-la. Évitez de mâcher de ce côté.",
+          "Douleur : un analgésique en vente libre peut aider, selon les indications de l'emballage. Ne mettez jamais de comprimé directement sur la gencive."
+        ]
+      },
+      {
+        "h2": "Pendant votre visite d'urgence",
+        "body": [
+          "Le dentiste trouve la cause de la douleur et la soulage en priorité. Selon le cas, il peut faire un traitement temporaire, puis vous proposer le traitement définitif, comme un [[service de traitement de canal|/fr/service/root-canal-treatment/]], un [[service de couronne dentaire|/fr/service/dental-crowns/]] ou un [[service d'extraction de dent|/fr/service/extractions/]].",
+          "Appelez le plus tôt possible dans la journée. C'est plus facile de vous trouver une place le jour même."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Avez-vous des rendez-vous d'urgence dentaire le jour même?",
+        "a": "Oui. AlloDent offre des rendez-vous d'urgence le jour même pendant ses heures d'ouverture. Appelez le 514 453-9810 tôt dans la journée."
+      },
+      {
+        "q": "Y a-t-il un dentiste d'urgence ouvert le soir à l'Île-Perrot?",
+        "a": "AlloDent est ouvert jusqu'à 20 h le mardi et le mercredi. Les autres jours, la clinique ferme entre 15 h et 17 h selon le jour."
+      },
+      {
+        "q": "Que faire si j'ai une urgence dentaire la fin de semaine?",
+        "a": "La clinique est fermée le samedi et le dimanche. Composez le 811 pour un conseil d'Info-Santé. En cas d'enflure qui gêne la respiration, allez à l'urgence de l'hôpital ou composez le 911."
+      },
+      {
+        "q": "Que faire si une dent est sortie après un coup?",
+        "a": "Tenez la dent par la couronne, gardez-la dans du lait ou remettez-la doucement en place, et appelez un dentiste immédiatement."
+      },
+      {
+        "q": "Une rage de dents peut-elle partir toute seule?",
+        "a": "La douleur peut diminuer, mais la cause reste souvent présente, comme une infection. Faites examiner la dent même si la douleur baisse."
+      },
+      {
+        "q": "Acceptez-vous les urgences de nouveaux patients?",
+        "a": "Oui. Vous n'avez pas besoin d'être déjà patient chez AlloDent pour une urgence."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il les urgences?",
+        "a": "Plusieurs soins d'urgence font partie des services du régime, selon ses règles. Apportez votre carte de membre."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Emergency Dentist in Pincourt | AlloDent Dental Clinic",
+      "description": "Emergency dentist in Pincourt, on Île-Perrot: same-day appointments during opening hours for toothaches, broken teeth and lost fillings. Call 514 453-9810."
+    },
+    "h1": "Emergency dental service in Pincourt",
+    "intro": "In pain or just broke a tooth? Call AlloDent at 514 453-9810. We offer same-day emergency appointments during our opening hours in Pincourt, on Île-Perrot.",
+    "sections": [
+      {
+        "h2": "When to call for a dental emergency",
+        "body": [
+          "Severe pain or pain that wakes you up at night.",
+          "A broken, cracked or chipped tooth.",
+          "A lost filling or a loose crown.",
+          "A tooth knocked out or pushed out of place.",
+          "Swelling in the gum or face.",
+          "Bleeding that won't stop after an extraction."
+        ]
+      },
+      {
+        "h2": "When to go to the hospital or call 911",
+        "body": [
+          "If swelling makes it hard to breathe or swallow, if you have a high fever with facial swelling, or after a hard blow to the head or jaw, go to the hospital emergency room or call 911.",
+          "When the clinic is closed, you can call Info-Santé at 811 for advice."
+        ]
+      },
+      {
+        "h2": "What to do until your appointment",
+        "body": [
+          "Broken tooth: rinse your mouth with warm water and keep the pieces. A cold compress on your cheek can reduce swelling.",
+          "Knocked-out tooth: hold it by the crown, not the root. Don't scrub it. If you can, gently put it back in place or keep it in milk, then call us right away. Every minute counts.",
+          "Lost filling or crown: keep the crown and bring it with you. Avoid chewing on that side.",
+          "Pain: an over-the-counter pain reliever may help, following the package directions. Never put a pill directly on the gum."
+        ]
+      },
+      {
+        "h2": "During your emergency visit",
+        "body": [
+          "The dentist finds the cause of the pain and relieves it first. Depending on the case, they may do a temporary fix, then suggest the lasting treatment, such as our [[root canal service|/en/service/root-canal-treatment/]], [[dental crown service|/en/service/dental-crowns/]] or [[tooth extraction service|/en/service/extractions/]].",
+          "Call as early in the day as you can. It makes it easier to fit you in the same day."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Do you offer same-day emergency dental appointments?",
+        "a": "Yes. AlloDent offers same-day emergency appointments during opening hours. Call 514 453-9810 early in the day."
+      },
+      {
+        "q": "Is there an emergency dentist open in the evening in Pincourt?",
+        "a": "AlloDent is open until 8 p.m. on Tuesday and Wednesday. On other weekdays, the clinic closes between 3 p.m. and 5 p.m. depending on the day."
+      },
+      {
+        "q": "What if I have a dental emergency on the weekend?",
+        "a": "The clinic is closed on Saturday and Sunday. Call Info-Santé at 811 for advice. If swelling makes it hard to breathe, go to the hospital emergency room or call 911."
+      },
+      {
+        "q": "What should I do if a tooth gets knocked out?",
+        "a": "Hold it by the crown, keep it in milk or gently put it back in place, and call a dentist right away."
+      },
+      {
+        "q": "Can a toothache go away on its own?",
+        "a": "The pain may ease, but the cause, such as an infection, is often still there. Have the tooth checked even if the pain goes down."
+      },
+      {
+        "q": "Do you see emergencies for new patients?",
+        "a": "Yes. You don't need to be an AlloDent patient already to come in for an emergency."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover emergencies?",
+        "a": "Many emergency treatments are part of the plan's services, under its rules. Bring your member card."
+      }
+    ]
+  }
+}

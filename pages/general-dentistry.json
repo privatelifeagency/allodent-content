@@ -1,0 +1,166 @@
+{
+  "page": "general-dentistry",
+  "routes": {
+    "fr": "/fr/service/general-dentistry/",
+    "en": "/en/service/general-dentistry/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'examen dentaire à l'Île-Perrot | AlloDent",
+      "description": "Examen dentaire complet chez AlloDent, à Pincourt sur l'Île-Perrot. Dentistes généralistes, nouveaux patients bienvenus, ouvert le soir le mardi et le mercredi."
+    },
+    "h1": "Service d'examen dentaire à l'Île-Perrot",
+    "intro": "L'examen dentaire est la base de tous vos soins. Chez AlloDent, à Pincourt, nos dentistes généralistes vérifient vos dents, vos gencives et votre bouche pour trouver un problème avant qu'il devienne douloureux ou coûteux à traiter.",
+    "sections": [
+      {
+        "h2": "Ce que comprend un examen dentaire",
+        "body": [
+          "Le dentiste passe en revue votre santé générale et vos médicaments, car certains problèmes de santé et certains médicaments ont un effet sur la bouche.",
+          "Il vérifie ensuite chaque dent pour repérer une carie, une fissure ou un vieux plombage usé. Il examine vos gencives pour voir si elles saignent ou reculent, et il regarde votre langue, vos joues et votre gorge.",
+          "Au besoin, des radiographies permettent de voir ce qui est caché entre les dents et sous les gencives."
+        ]
+      },
+      {
+        "h2": "Pourquoi un examen régulier",
+        "body": [
+          "Une carie ou une maladie des gencives peut se développer sans douleur pendant longtemps. Quand elle fait mal, le traitement est souvent plus long. Un examen régulier permet de traiter tôt, quand c'est plus simple.",
+          "Le dentiste vous dit à quelle fréquence revenir selon l'état de votre bouche. Ce n'est pas la même chose pour tout le monde."
+        ]
+      },
+      {
+        "h2": "Après l'examen",
+        "body": [
+          "Le dentiste vous explique ce qu'il a vu, en mots simples. S'il faut un traitement, il vous présente les options et vous décidez ensemble de la suite.",
+          "L'examen se fait souvent avec un [[service de nettoyage dentaire|/fr/service/teeth-cleaning/]]. Si un problème est trouvé, il peut mener à un [[service d'obturation|/fr/service/cavity-filling/]] ou à un [[service de traitement des gencives|/fr/service/periodontist/]]."
+        ]
+      },
+      {
+        "h2": "Vous n'avez pas vu de dentiste depuis longtemps?",
+        "body": [
+          "Ce n'est pas un problème. Plusieurs patients reviennent après des années. Nous commençons par faire le point, sans jugement, et nous établissons un plan qui suit vos priorités.",
+          "Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de temps dure un examen dentaire?",
+        "a": "Le temps dépend de votre bouche et de ce qui doit être vérifié. Demandez-nous la durée prévue quand vous prenez rendez-vous."
+      },
+      {
+        "q": "À quelle fréquence faut-il passer un examen dentaire?",
+        "a": "Cela dépend de votre santé dentaire. Le dentiste vous recommande une fréquence après votre examen."
+      },
+      {
+        "q": "Est-ce que l'examen fait mal?",
+        "a": "Non, un examen ne fait habituellement pas mal. Si vos dents ou vos gencives sont sensibles, dites-le au dentiste."
+      },
+      {
+        "q": "Faut-il des radiographies à chaque visite?",
+        "a": "Non. Le dentiste décide selon votre cas et le temps écoulé depuis vos dernières radiographies."
+      },
+      {
+        "q": "Acceptez-vous les nouveaux patients pour un examen?",
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, à Pincourt sur l'Île-Perrot."
+      },
+      {
+        "q": "Quoi apporter à mon premier examen?",
+        "a": "La liste de vos médicaments, les renseignements de votre assurance dentaire ou votre carte du Régime canadien de soins dentaires."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "General Dentistry in Pincourt | AlloDent Dental Clinic",
+      "description": "Complete dental checkups at AlloDent in Pincourt, on Île-Perrot. General dentists, new patients welcome, open until 8 p.m. on Tuesday and Wednesday."
+    },
+    "h1": "General dentistry service in Pincourt",
+    "intro": "A dental checkup is the base of all your care. At AlloDent in Pincourt, our general dentists check your teeth, gums and mouth to find a problem before it becomes painful or costly to treat.",
+    "sections": [
+      {
+        "h2": "What a dental checkup includes",
+        "body": [
+          "The dentist reviews your general health and medications, because some health problems and medications affect the mouth.",
+          "They then check each tooth for a cavity, a crack or a worn filling. They look at your gums to see if they bleed or pull back, and they check your tongue, cheeks and throat.",
+          "When needed, X-rays show what is hidden between teeth and under the gums."
+        ]
+      },
+      {
+        "h2": "Why regular checkups matter",
+        "body": [
+          "A cavity or gum disease can grow for a long time without pain. When it starts to hurt, treatment is often longer. Regular checkups let us treat early, when it is simpler.",
+          "The dentist tells you how often to come back based on your mouth. It is not the same for everyone."
+        ]
+      },
+      {
+        "h2": "After your checkup",
+        "body": [
+          "The dentist explains what they found in plain words. If you need treatment, they walk you through your options and you decide the next step together.",
+          "A checkup is often paired with our [[teeth cleaning service|/en/service/teeth-cleaning/]]. If a problem is found, it may lead to our [[cavity filling service|/en/service/cavity-filling/]] or our [[gum disease treatment service|/en/service/periodontist/]]."
+        ]
+      },
+      {
+        "h2": "Haven't seen a dentist in years?",
+        "body": [
+          "That is fine. Many patients come back after a long break. We start by looking at where things stand, with no judgment, and build a plan around your priorities.",
+          "New patients get a free electric toothbrush at their first visit."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does a dental checkup take?",
+        "a": "It depends on your mouth and what needs to be checked. Ask us how long to plan for when you book."
+      },
+      {
+        "q": "How often should I get a dental checkup?",
+        "a": "It depends on your dental health. The dentist recommends how often to come back after your checkup."
+      },
+      {
+        "q": "Does a checkup hurt?",
+        "a": "No, a checkup usually does not hurt. If your teeth or gums are sensitive, tell the dentist."
+      },
+      {
+        "q": "Do I need X-rays at every visit?",
+        "a": "No. The dentist decides based on your case and how long it has been since your last X-rays."
+      },
+      {
+        "q": "Are you accepting new patients for checkups?",
+        "a": "Yes. AlloDent accepts new patients of all ages in Pincourt, on Île-Perrot."
+      },
+      {
+        "q": "What should I bring to my first checkup?",
+        "a": "A list of your medications, your dental insurance details or your Canadian Dental Care Plan card."
+      }
+    ]
+  }
+}

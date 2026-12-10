@@ -1,0 +1,165 @@
+{
+  "page": "periodontist",
+  "routes": {
+    "fr": "/fr/service/periodontist/",
+    "en": "/en/service/periodontist/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Traitement des gencives à l'Île-Perrot | AlloDent",
+      "description": "Service de traitement des gencives chez AlloDent, à Pincourt sur l'Île-Perrot. Gencives qui saignent ou qui reculent : évaluation et traitement."
+    },
+    "h1": "Service de traitement des gencives à l'Île-Perrot",
+    "intro": "Des gencives qui saignent quand vous brossez ou qui semblent reculer peuvent être un signe de maladie des gencives. Chez AlloDent, à Pincourt, nos dentistes généralistes évaluent vos gencives et vous proposent un traitement pour contrôler la maladie et protéger vos dents.",
+    "sections": [
+      {
+        "h2": "Gingivite et parodontite",
+        "body": [
+          "La gingivite est le premier stade : les gencives sont rouges, enflées et saignent facilement. À ce stade, de bons soins à la maison et un nettoyage peuvent souvent la renverser.",
+          "La parodontite est plus avancée : l'inflammation atteint l'os qui tient les dents. Les gencives reculent, des poches se forment et les dents peuvent devenir mobiles. Elle se contrôle, mais l'os perdu ne revient pas de lui-même."
+        ]
+      },
+      {
+        "h2": "Les signes d'une maladie des gencives",
+        "body": [
+          "Des gencives qui saignent au brossage ou à la soie dentaire.",
+          "Des gencives rouges, enflées ou sensibles.",
+          "Des gencives qui reculent et des dents qui paraissent plus longues.",
+          "Une mauvaise haleine qui revient.",
+          "Des dents qui bougent ou qui changent de position."
+        ]
+      },
+      {
+        "h2": "Comment se passe le traitement",
+        "body": [
+          "Le dentiste mesure la profondeur des espaces entre vos gencives et vos dents et prend des radiographies au besoin.",
+          "Le traitement peut inclure un nettoyage en profondeur sous les gencives, aussi appelé détartrage et surfaçage radiculaire, souvent sous anesthésie locale. Des visites de suivi plus rapprochées aident ensuite à garder la maladie sous contrôle.",
+          "Les soins sont offerts par des dentistes généralistes. Pour un cas avancé, le dentiste peut vous diriger vers un parodontiste."
+        ]
+      },
+      {
+        "h2": "Ce qui aide à la maison",
+        "body": [
+          "Brossez deux fois par jour et passez la soie dentaire chaque jour. Ne pas fumer aide beaucoup à la guérison des gencives. Le diabète mal contrôlé peut aussi aggraver la maladie des gencives.",
+          "Un [[service de nettoyage dentaire|/fr/service/teeth-cleaning/]] régulier aide à prévenir le retour du tartre."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Pourquoi mes gencives saignent-elles?",
+        "a": "Le plus souvent, à cause de la plaque et du tartre qui irritent les gencives. Le dentiste vérifie s'il s'agit d'une gingivite ou d'une maladie plus avancée."
+      },
+      {
+        "q": "La maladie des gencives se guérit-elle?",
+        "a": "La gingivite peut souvent être renversée. La parodontite se contrôle avec un traitement et un suivi, mais l'os perdu ne revient pas de lui-même."
+      },
+      {
+        "q": "Est-ce que le nettoyage en profondeur fait mal?",
+        "a": "Il se fait souvent sous anesthésie locale. Une sensibilité légère après est possible pendant quelques jours."
+      },
+      {
+        "q": "Êtes-vous parodontistes?",
+        "a": "Non. Les soins sont offerts par des dentistes généralistes. Pour un cas avancé, le dentiste peut vous diriger vers un parodontiste."
+      },
+      {
+        "q": "Mes gencives reculent. Que faire?",
+        "a": "Prenez rendez-vous pour un examen. Le dentiste trouve la cause, comme une maladie des gencives ou un brossage trop fort, et vous conseille."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Gum Disease Treatment in Pincourt | AlloDent",
+      "description": "Gum disease treatment at AlloDent in Pincourt, on Île-Perrot. Bleeding or receding gums: exam, deep cleaning and follow-up care by general dentists."
+    },
+    "h1": "Gum disease treatment service in Pincourt",
+    "intro": "Gums that bleed when you brush or seem to pull back can be a sign of gum disease. At AlloDent in Pincourt, our general dentists assess your gums and suggest treatment to control the disease and protect your teeth.",
+    "sections": [
+      {
+        "h2": "Gingivitis and periodontitis",
+        "body": [
+          "Gingivitis is the first stage: gums are red, swollen and bleed easily. At this stage, good home care and a cleaning can often reverse it.",
+          "Periodontitis is more advanced: the inflammation reaches the bone that holds the teeth. Gums pull back, pockets form and teeth can become loose. It can be controlled, but lost bone does not grow back on its own."
+        ]
+      },
+      {
+        "h2": "Signs of gum disease",
+        "body": [
+          "Gums that bleed when you brush or floss.",
+          "Red, swollen or tender gums.",
+          "Receding gums and teeth that look longer.",
+          "Bad breath that keeps coming back.",
+          "Teeth that move or shift."
+        ]
+      },
+      {
+        "h2": "How treatment works",
+        "body": [
+          "The dentist measures the space between your gums and teeth and takes X-rays when needed.",
+          "Treatment may include a deep cleaning under the gums, also called scaling and root planing, often under local anesthesia. More frequent follow-up visits then help keep the disease under control.",
+          "Care is provided by general dentists. For an advanced case, the dentist may refer you to a periodontist."
+        ]
+      },
+      {
+        "h2": "What helps at home",
+        "body": [
+          "Brush twice a day and floss every day. Not smoking helps your gums heal. Poorly controlled diabetes can also make gum disease worse.",
+          "Regular visits for our [[teeth cleaning service|/en/service/teeth-cleaning/]] help stop tartar from coming back."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Why do my gums bleed?",
+        "a": "Most often because plaque and tartar irritate the gums. The dentist checks whether it is gingivitis or a more advanced disease."
+      },
+      {
+        "q": "Can gum disease be cured?",
+        "a": "Gingivitis can often be reversed. Periodontitis is controlled with treatment and follow-up, but lost bone does not grow back on its own."
+      },
+      {
+        "q": "Does a deep cleaning hurt?",
+        "a": "It is often done under local anesthesia. Mild sensitivity for a few days afterward is possible."
+      },
+      {
+        "q": "Are you periodontists?",
+        "a": "No. Care is provided by general dentists. For an advanced case, the dentist may refer you to a periodontist."
+      },
+      {
+        "q": "My gums are receding. What should I do?",
+        "a": "Book a checkup. The dentist finds the cause, such as gum disease or brushing too hard, and advises you."
+      }
+    ]
+  },
+  "_pending": "URL keeps /periodontist/ for SEO. Titles say gum treatment. If the clinic confirms a certified periodontist works there, the page can name the specialty."
+}

@@ -1,0 +1,160 @@
+{
+  "page": "wisdom-teeth-removal",
+  "routes": {
+    "fr": "/fr/service/wisdom-teeth-removal/",
+    "en": "/en/service/wisdom-teeth-removal/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Extraction des dents de sagesse, Île-Perrot | AlloDent",
+      "description": "Service d'extraction des dents de sagesse chez AlloDent, à Pincourt sur l'Île-Perrot. Évaluation, radiographie et conseils pour la guérison."
+    },
+    "h1": "Service d'extraction des dents de sagesse à l'Île-Perrot",
+    "intro": "Les dents de sagesse poussent souvent entre la fin de l'adolescence et le début de la vingtaine. Quand elles manquent de place, elles peuvent causer de la douleur ou une infection. Chez AlloDent, à Pincourt, le dentiste vérifie leur position et vous dit si elles doivent être retirées.",
+    "sections": [
+      {
+        "h2": "Faut-il toujours enlever les dents de sagesse?",
+        "body": [
+          "Non. Des dents de sagesse bien placées, saines et faciles à nettoyer peuvent rester. Le dentiste les surveille pendant vos examens.",
+          "L'extraction est souvent recommandée quand la dent reste coincée sous la gencive ou dans l'os, pousse de travers, cause des infections répétées ou abîme la dent voisine."
+        ]
+      },
+      {
+        "h2": "Les signes à surveiller",
+        "body": [
+          "Une douleur au fond de la bouche ou dans la mâchoire.",
+          "Une gencive enflée, rouge ou qui saigne derrière la dernière molaire.",
+          "Un mauvais goût ou une mauvaise haleine qui revient.",
+          "De la difficulté à ouvrir la bouche."
+        ]
+      },
+      {
+        "h2": "L'évaluation et l'extraction",
+        "body": [
+          "Le dentiste examine la zone et prend une radiographie pour voir la position de la dent et des racines. Il vous explique si l'extraction peut se faire à la clinique ou si une référence à un chirurgien buccal est préférable.",
+          "L'extraction se fait sous anesthésie locale. Si vous êtes anxieux, demandez-nous de vous parler du [[service de sédation dentaire|/fr/service/sedation-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Guérir après l'extraction",
+        "body": [
+          "Une enflure et un inconfort pendant quelques jours sont normaux. Une compresse froide sur la joue aide pendant les premières heures.",
+          "Mangez mou, ne fumez pas et n'utilisez pas de paille pendant les premiers jours. Suivez les consignes écrites du dentiste. Pour plus de détails, voyez notre [[service d'extraction de dent|/fr/service/extractions/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À quel âge enlever les dents de sagesse?",
+        "a": "Il n'y a pas d'âge fixe. Le dentiste surveille leur développement et recommande l'extraction seulement si elle est utile."
+      },
+      {
+        "q": "Peut-on enlever les quatre dents de sagesse en même temps?",
+        "a": "Parfois, oui. Le dentiste vous conseille selon la position des dents et votre santé."
+      },
+      {
+        "q": "Combien de temps pour récupérer?",
+        "a": "La plupart des gens reprennent leurs activités en quelques jours. La gencive guérit en une à deux semaines."
+      },
+      {
+        "q": "Est-ce que je serai endormi?",
+        "a": "L'extraction se fait sous anesthésie locale. Si vous êtes anxieux, demandez-nous quelles options de sédation sont possibles pour vous."
+      },
+      {
+        "q": "Ma dent de sagesse me fait mal. Est-ce une urgence?",
+        "a": "Si la douleur est forte ou s'il y a une enflure, appelez-nous pour un rendez-vous le jour même. Si l'enflure gêne la respiration, allez à l'urgence de l'hôpital."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Wisdom Teeth Removal in Pincourt | AlloDent",
+      "description": "Wisdom teeth removal at AlloDent in Pincourt, on Île-Perrot. Exam, X-ray and clear aftercare advice. Same-day appointments for painful wisdom teeth."
+    },
+    "h1": "Wisdom teeth removal service in Pincourt",
+    "intro": "Wisdom teeth often come in between the late teens and early twenties. When there is not enough room, they can cause pain or infection. At AlloDent in Pincourt, the dentist checks their position and tells you if they should come out.",
+    "sections": [
+      {
+        "h2": "Do wisdom teeth always need to come out?",
+        "body": [
+          "No. Healthy wisdom teeth that are well placed and easy to clean can stay. The dentist keeps an eye on them during your checkups.",
+          "Removal is often recommended when the tooth is stuck under the gum or in the bone, grows in sideways, causes repeated infections or damages the tooth next to it."
+        ]
+      },
+      {
+        "h2": "Signs to watch for",
+        "body": [
+          "Pain at the back of the mouth or in the jaw.",
+          "Swollen, red or bleeding gum behind the last molar.",
+          "A bad taste or bad breath that keeps coming back.",
+          "Trouble opening your mouth."
+        ]
+      },
+      {
+        "h2": "Exam and removal",
+        "body": [
+          "The dentist examines the area and takes an X-ray to see the position of the tooth and its roots. They explain whether it can be removed at the clinic or whether a referral to an oral surgeon is better.",
+          "Removal is done under local anesthesia. If you are nervous, ask us about our [[sedation dentistry service|/en/service/sedation-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Healing after removal",
+        "body": [
+          "Swelling and discomfort for a few days are normal. A cold compress on your cheek helps during the first hours.",
+          "Eat soft foods, don't smoke and don't use a straw for the first few days. Follow the dentist's written instructions. For more details, see our [[tooth extraction service|/en/service/extractions/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "At what age should wisdom teeth be removed?",
+        "a": "There is no set age. The dentist monitors them and recommends removal only when it helps."
+      },
+      {
+        "q": "Can all four wisdom teeth come out at once?",
+        "a": "Sometimes, yes. The dentist advises you based on the position of the teeth and your health."
+      },
+      {
+        "q": "How long is recovery?",
+        "a": "Most people get back to their routine within a few days. The gum heals in one to two weeks."
+      },
+      {
+        "q": "Will I be asleep?",
+        "a": "Removal is done under local anesthesia. If you are nervous, ask us which sedation options may work for you."
+      },
+      {
+        "q": "My wisdom tooth hurts. Is it an emergency?",
+        "a": "If the pain is strong or there is swelling, call us for a same-day appointment. If swelling makes it hard to breathe, go to the hospital emergency room."
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "page": "terms-and-conditions",
+  "routes": {
+    "fr": "/fr/terms-and-conditions/",
+    "en": "/en/terms-and-conditions/"
+  },
+  "_pending": [
+    "The current site's terms are a generic software template with an unfilled '[Juridiction]' placeholder, payment and account clauses, and a binding arbitration and class action waiver. Those clauses do not fit a dental clinic website and arbitration clauses in consumer contracts are restricted in Quebec. This is a replacement draft. Have the clinic, ideally with a lawyer, approve it before launch."
+  ],
+  "lastUpdated": "2026-12-10",
+  "fr": {
+    "meta": {
+      "title": "Conditions d'utilisation | AlloDent",
+      "description": "Conditions d'utilisation du site web de la clinique dentaire AlloDent, à Pincourt."
+    },
+    "h1": "Conditions d'utilisation du site",
+    "intro": "En utilisant le site web d'AlloDent, vous acceptez les conditions suivantes.",
+    "sections": [
+      {
+        "h2": "Information générale seulement",
+        "body": [
+          "Le contenu du site sert à informer le public sur la clinique et ses services. Il ne remplace pas un examen ni l'avis d'un dentiste. Chaque cas est différent, et seul un dentiste qui vous a examiné peut vous recommander un traitement.",
+          "En cas d'urgence médicale, composez le 911."
+        ]
+      },
+      {
+        "h2": "Demandes de rendez-vous",
+        "body": [
+          "Une demande envoyée par le formulaire n'est pas un rendez-vous confirmé. Le rendez-vous est confirmé quand la clinique communique avec vous. Pour une urgence dentaire, appelez la clinique directement."
+        ]
+      },
+      {
+        "h2": "Exactitude du contenu",
+        "body": [
+          "Nous faisons des efforts raisonnables pour que l'information soit exacte et à jour, comme les heures d'ouverture et les programmes de couverture. Ces informations peuvent changer. Confirmez auprès de la clinique avant votre visite."
+        ]
+      },
+      {
+        "h2": "Liens vers d'autres sites",
+        "body": [
+          "Le site peut contenir des liens vers des sites externes, comme ceux du gouvernement du Canada. Nous ne sommes pas responsables de leur contenu."
+        ]
+      },
+      {
+        "h2": "Propriété intellectuelle",
+        "body": [
+          "Le contenu du site, y compris les textes et le logo AlloDent, ne peut pas être reproduit sans autorisation."
+        ]
+      },
+      {
+        "h2": "Renseignements personnels",
+        "body": [
+          "L'utilisation de vos renseignements personnels est décrite dans notre [[politique de confidentialité|/fr/privacy-policy/]]."
+        ]
+      },
+      {
+        "h2": "Droit applicable",
+        "body": [
+          "Ces conditions sont régies par les lois du Québec et les lois du Canada qui s'y appliquent."
+        ]
+      },
+      {
+        "h2": "Nous joindre",
+        "body": [
+          "AlloDent, 116, boulevard Cardinal-Léger, Pincourt (Québec) J7W 3Y5. Téléphone : 514 453-9810."
+        ]
+      }
+    ],
+    "faq": []
+  },
+  "en": {
+    "meta": {
+      "title": "Terms of Use | AlloDent",
+      "description": "Terms of use for the website of AlloDent dental clinic in Pincourt."
+    },
+    "h1": "Website terms of use",
+    "intro": "By using the AlloDent website, you agree to the following terms.",
+    "sections": [
+      {
+        "h2": "General information only",
+        "body": [
+          "The site's content is meant to inform the public about the clinic and its services. It does not replace an exam or a dentist's advice. Every case is different, and only a dentist who has examined you can recommend treatment.",
+          "In a medical emergency, call 911."
+        ]
+      },
+      {
+        "h2": "Appointment requests",
+        "body": [
+          "A request sent through the form is not a confirmed appointment. Your appointment is confirmed when the clinic contacts you. For a dental emergency, call the clinic directly."
+        ]
+      },
+      {
+        "h2": "Accuracy of content",
+        "body": [
+          "We make reasonable efforts to keep information accurate and up to date, such as opening hours and coverage programs. This information can change. Confirm with the clinic before your visit."
+        ]
+      },
+      {
+        "h2": "Links to other sites",
+        "body": [
+          "The site may link to outside websites, such as Government of Canada sites. We are not responsible for their content."
+        ]
+      },
+      {
+        "h2": "Intellectual property",
+        "body": [
+          "The site's content, including text and the AlloDent logo, may not be reproduced without permission."
+        ]
+      },
+      {
+        "h2": "Personal information",
+        "body": [
+          "How we use your personal information is described in our [[privacy policy|/en/privacy-policy/]]."
+        ]
+      },
+      {
+        "h2": "Governing law",
+        "body": [
+          "These terms are governed by the laws of Quebec and the applicable laws of Canada."
+        ]
+      },
+      {
+        "h2": "Contact us",
+        "body": [
+          "AlloDent, 116 Cardinal-Léger Blvd, Pincourt, QC J7W 3Y5. Phone: 514 453-9810."
+        ]
+      }
+    ],
+    "faq": []
+  }
+}

@@ -1,0 +1,353 @@
+{
+  "page": "services",
+  "routes": {
+    "fr": "/fr/services/",
+    "en": "/en/services/"
+  },
+  "reviewedBy": "site.json#reviewedBy",
+  "_format": "Each section has 'items': render each as a card with h3, body, a link to the service page, and its image when not null.",
+  "fr": {
+    "meta": {
+      "title": "Services dentaires à l'Île-Perrot | AlloDent Pincourt",
+      "description": "Examens, nettoyages, urgences le jour même, traitements de canal, couronnes, prothèses, implants et blanchiment chez AlloDent, à Pincourt."
+    },
+    "h1": "Services dentaires à l'Île-Perrot",
+    "intro": "Chez AlloDent, à Pincourt, nos dentistes généralistes offrent les soins dont votre famille a besoin, de l'examen de routine au remplacement d'une dent. Choisissez un service pour savoir comment il se déroule, à qui il s'adresse et quelles questions poser.",
+    "sections": [
+      {
+        "h2": "Prévention et soins de base",
+        "items": [
+          {
+            "h3": "Service d'examen dentaire",
+            "body": "L'examen permet de vérifier vos dents, vos gencives et votre bouche, et de trouver une carie ou un problème avant qu'il fasse mal. C'est le point de départ de tous vos soins.",
+            "link": "/fr/service/general-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Service de nettoyage dentaire",
+            "body": "Le nettoyage enlève la plaque et le tartre que la brosse et la soie dentaire ne peuvent pas retirer. Il aide à garder les gencives en santé.",
+            "link": "/fr/service/teeth-cleaning/",
+            "image": null
+          },
+          {
+            "h3": "Service de dentisterie familiale",
+            "body": "Des soins pour les enfants, les parents et les grands-parents au même endroit, avec un coin de jeu pour les enfants dans la salle d'attente.",
+            "link": "/fr/service/family-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Service de dépistage du cancer de la bouche",
+            "body": "Pendant l'examen, le dentiste vérifie votre bouche, votre langue et votre gorge pour repérer des signes à surveiller.",
+            "link": "/fr/service/oral-cancer-screening/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Urgence dentaire",
+        "items": [
+          {
+            "h3": "Service d'urgence dentaire",
+            "body": "Rage de dents, dent cassée, plombage tombé ou couronne décollée : nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture.",
+            "link": "/fr/service/emergency/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Réparer une dent",
+        "items": [
+          {
+            "h3": "Service d'obturation (plombage)",
+            "body": "Une obturation répare une dent abîmée par une carie. Le dentiste retire la partie atteinte et remplit l'espace pour redonner sa forme à la dent.",
+            "link": "/fr/service/cavity-filling/",
+            "image": null
+          },
+          {
+            "h3": "Service de traitement de canal",
+            "body": "Le traitement de canal soigne l'intérieur d'une dent infectée ou très abîmée. Il permet souvent de garder la dent au lieu de l'extraire.",
+            "link": "/fr/service/root-canal-treatment/",
+            "image": null
+          },
+          {
+            "h3": "Service de couronne dentaire",
+            "body": "Une couronne recouvre une dent fragile, fissurée ou traitée de canal pour la protéger et lui redonner sa forme.",
+            "link": "/fr/service/dental-crowns/",
+            "image": null
+          },
+          {
+            "h3": "Service de traitement des gencives",
+            "body": "Des gencives qui saignent ou qui reculent peuvent être un signe de maladie des gencives. Un traitement aide à la contrôler et à protéger vos dents.",
+            "link": "/fr/service/periodontist/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Extractions",
+        "items": [
+          {
+            "h3": "Service d'extraction de dent",
+            "body": "Quand une dent ne peut pas être sauvée, le dentiste l'extrait sous anesthésie locale, puis vous explique les options pour la remplacer.",
+            "link": "/fr/service/extractions/",
+            "image": null
+          },
+          {
+            "h3": "Service d'extraction des dents de sagesse",
+            "body": "Des dents de sagesse qui poussent mal peuvent causer de la douleur, une infection ou des problèmes aux dents voisines. Le dentiste vérifie leur position et vous dit si elles doivent être retirées.",
+            "link": "/fr/service/wisdom-teeth-removal/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Remplacer des dents",
+        "items": [
+          {
+            "h3": "Service de prothèse dentaire",
+            "body": "Une prothèse partielle ou complète remplace des dents manquantes pour vous aider à manger, à parler et à sourire.",
+            "link": "/fr/service/dentures/",
+            "image": null
+          },
+          {
+            "h3": "Service d'implant dentaire",
+            "body": "Un implant remplace la racine d'une dent manquante. Une couronne est ensuite fixée dessus pour remplacer la dent visible.",
+            "link": "/fr/service/dental-implants/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Votre sourire",
+        "items": [
+          {
+            "h3": "Service de blanchiment des dents",
+            "body": "Le blanchiment éclaircit la couleur des dents tachées par le café, le thé ou le temps. Le dentiste vérifie d'abord que vos dents et vos gencives sont en santé.",
+            "link": "/fr/service/teeth-whitening/",
+            "image": null
+          },
+          {
+            "h3": "Service de dentisterie esthétique",
+            "body": "Des soins pour améliorer l'apparence de votre sourire, comme la couleur, la forme ou les petits défauts des dents.",
+            "link": "/fr/service/cosmetic-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Service d'orthodontie",
+            "body": "L'orthodontie redresse les dents et corrige la façon dont elles se rencontrent. Demandez-nous quelles options conviennent à votre cas.",
+            "link": "/fr/service/invisalign-orthodontics/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Confort",
+        "items": [
+          {
+            "h3": "Service de sédation dentaire",
+            "body": "Pour les patients anxieux, la sédation aide à rester calme pendant les soins. Le dentiste vous explique l'option offerte et si elle vous convient.",
+            "link": "/fr/service/sedation-dentistry/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Comment choisir le bon service",
+        "body": [
+          "Vous ne savez pas de quel soin vous avez besoin? Commencez par un [[service d'examen dentaire|/fr/service/general-dentistry/]]. Le dentiste regarde votre bouche, vous explique ce qu'il voit et vous propose un plan.",
+          "Vous avez mal maintenant? Appelez-nous au 514 453-9810 pour un rendez-vous d'urgence le jour même."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quels services dentaires offrez-vous?",
+        "a": "Examens, nettoyages, urgences dentaires, obturations, traitements de canal, couronnes, extractions, dents de sagesse, traitement des gencives, dépistage du cancer de la bouche, prothèses, implants, blanchiment, dentisterie esthétique, orthodontie et sédation dentaire."
+      },
+      {
+        "q": "Par où commencer si je n'ai pas vu de dentiste depuis longtemps?",
+        "a": "Par un examen dentaire. Le dentiste vérifie vos dents et vos gencives, puis vous explique ce qui doit être fait en premier."
+      },
+      {
+        "q": "Les soins sont-ils offerts par des spécialistes?",
+        "a": "Non. Les soins sont offerts par des dentistes généralistes. Quand un cas demande un spécialiste, nous vous le disons."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il ces services?",
+        "a": "Le régime couvre plusieurs services, mais pas tous, et la couverture dépend de votre revenu familial. Apportez votre carte de membre et posez-nous la question avant votre traitement."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dental Services in Pincourt | AlloDent Dental Clinic",
+      "description": "Checkups, cleanings, same-day emergencies, root canals, crowns, dentures, implants and teeth whitening at AlloDent in Pincourt, on Île-Perrot."
+    },
+    "h1": "Dental services in Pincourt",
+    "intro": "At AlloDent in Pincourt, our general dentists provide the care your family needs, from a routine checkup to replacing a tooth. Choose a service to learn how it works, who it is for and what questions to ask.",
+    "sections": [
+      {
+        "h2": "Prevention and everyday care",
+        "items": [
+          {
+            "h3": "General dentistry service",
+            "body": "A checkup looks at your teeth, gums and mouth, and finds a cavity or a problem before it starts to hurt. It is the starting point for all your care.",
+            "link": "/en/service/general-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Teeth cleaning service",
+            "body": "A cleaning removes the plaque and tartar that brushing and flossing cannot remove. It helps keep your gums healthy.",
+            "link": "/en/service/teeth-cleaning/",
+            "image": null
+          },
+          {
+            "h3": "Family dentistry service",
+            "body": "Care for kids, parents and grandparents in one place, with a play area for kids in the waiting room.",
+            "link": "/en/service/family-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Oral cancer screening service",
+            "body": "During your checkup, the dentist checks your mouth, tongue and throat for signs that need a closer look.",
+            "link": "/en/service/oral-cancer-screening/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Dental emergencies",
+        "items": [
+          {
+            "h3": "Emergency dental service",
+            "body": "Toothache, broken tooth, lost filling or loose crown: we offer same-day emergency appointments during our opening hours.",
+            "link": "/en/service/emergency/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Repairing a tooth",
+        "items": [
+          {
+            "h3": "Cavity filling service",
+            "body": "A filling repairs a tooth damaged by a cavity. The dentist removes the decay and fills the space to restore the tooth's shape.",
+            "link": "/en/service/cavity-filling/",
+            "image": null
+          },
+          {
+            "h3": "Root canal service",
+            "body": "A root canal treats the inside of an infected or badly damaged tooth. It often lets you keep the tooth instead of removing it.",
+            "link": "/en/service/root-canal-treatment/",
+            "image": null
+          },
+          {
+            "h3": "Dental crown service",
+            "body": "A crown covers a weak, cracked or root-canal-treated tooth to protect it and restore its shape.",
+            "link": "/en/service/dental-crowns/",
+            "image": null
+          },
+          {
+            "h3": "Gum disease treatment service",
+            "body": "Gums that bleed or pull back can be a sign of gum disease. Treatment helps control it and protect your teeth.",
+            "link": "/en/service/periodontist/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Extractions",
+        "items": [
+          {
+            "h3": "Tooth extraction service",
+            "body": "When a tooth cannot be saved, the dentist removes it under local anesthesia, then explains your options to replace it.",
+            "link": "/en/service/extractions/",
+            "image": null
+          },
+          {
+            "h3": "Wisdom teeth removal service",
+            "body": "Wisdom teeth that grow in badly can cause pain, infection or problems for nearby teeth. The dentist checks their position and tells you if they should come out.",
+            "link": "/en/service/wisdom-teeth-removal/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Replacing teeth",
+        "items": [
+          {
+            "h3": "Dentures service",
+            "body": "A partial or complete denture replaces missing teeth to help you eat, speak and smile.",
+            "link": "/en/service/dentures/",
+            "image": null
+          },
+          {
+            "h3": "Dental implants service",
+            "body": "An implant replaces the root of a missing tooth. A crown is then attached to it to replace the visible tooth.",
+            "link": "/en/service/dental-implants/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Your smile",
+        "items": [
+          {
+            "h3": "Teeth whitening service",
+            "body": "Whitening lightens teeth stained by coffee, tea or time. The dentist first checks that your teeth and gums are healthy.",
+            "link": "/en/service/teeth-whitening/",
+            "image": null
+          },
+          {
+            "h3": "Cosmetic dentistry service",
+            "body": "Care to improve the look of your smile, such as the colour, shape or small flaws of your teeth.",
+            "link": "/en/service/cosmetic-dentistry/",
+            "image": null
+          },
+          {
+            "h3": "Orthodontics service",
+            "body": "Orthodontics straightens teeth and corrects how they meet. Ask us which options fit your case.",
+            "link": "/en/service/invisalign-orthodontics/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "Comfort",
+        "items": [
+          {
+            "h3": "Sedation dentistry service",
+            "body": "For nervous patients, sedation helps you stay calm during treatment. The dentist explains the option we offer and whether it fits you.",
+            "link": "/en/service/sedation-dentistry/",
+            "image": null
+          }
+        ]
+      },
+      {
+        "h2": "How to choose the right service",
+        "body": [
+          "Not sure what care you need? Start with our [[general dentistry service|/en/service/general-dentistry/]]. The dentist looks at your mouth, explains what they see and suggests a plan.",
+          "In pain right now? Call us at 514 453-9810 for a same-day emergency appointment."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What dental services do you offer?",
+        "a": "Checkups, cleanings, dental emergencies, fillings, root canals, crowns, extractions, wisdom teeth removal, gum disease treatment, oral cancer screening, dentures, implants, teeth whitening, cosmetic dentistry, orthodontics and sedation dentistry."
+      },
+      {
+        "q": "Where do I start if I have not seen a dentist in a long time?",
+        "a": "With a checkup. The dentist checks your teeth and gums, then explains what needs to be done first."
+      },
+      {
+        "q": "Is care provided by specialists?",
+        "a": "No. Care is provided by general dentists. When a case needs a specialist, we tell you."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover these services?",
+        "a": "The plan covers many services, but not all, and coverage depends on your family income. Bring your member card and ask us before your treatment."
+      }
+    ]
+  }
+}

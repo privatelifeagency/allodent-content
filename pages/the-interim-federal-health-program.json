@@ -1,0 +1,140 @@
+{
+  "page": "the-interim-federal-health-program",
+  "routes": {
+    "fr": "/fr/the-interim-federal-health-program/",
+    "en": "/en/the-interim-federal-health-program/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "_pending": "The current site says AlloDent serves IFHP patients. Confirm with the clinic that it is registered with Medavie Blue Cross before launch.",
+  "_sources": [
+    "https://www.canada.ca/en/immigration-refugees-citizenship/services/refugees/help-within-canada/health-care/professionals.html",
+    "https://ifhp.medaviebc.ca/en/help-centre"
+  ],
+  "fr": {
+    "meta": {
+      "title": "Dentiste PFSI à l'Île-Perrot | AlloDent Pincourt",
+      "description": "AlloDent, à Pincourt, reçoit les patients couverts par le Programme fédéral de santé intérimaire (PFSI). Quoi apporter et comment fonctionne la couverture."
+    },
+    "h1": "Dentiste pour les patients du PFSI à l'Île-Perrot",
+    "intro": "Le Programme fédéral de santé intérimaire (PFSI) offre une couverture de santé temporaire à certains réfugiés, demandeurs d'asile et autres personnes admissibles qui n'ont pas encore d'assurance provinciale. AlloDent, à Pincourt, reçoit les patients couverts par le PFSI.",
+    "sections": [
+      {
+        "h2": "Comment fonctionne le PFSI",
+        "body": [
+          "Le PFSI est financé par Immigration, Réfugiés et Citoyenneté Canada (IRCC) et administré par la Croix Bleue Medavie. Les soins sont facturés directement à la Croix Bleue Medavie par un fournisseur inscrit.",
+          "La couverture dépend de votre groupe d'admissibilité. Certains soins dentaires demandent une approbation de la Croix Bleue Medavie avant le traitement."
+        ]
+      },
+      {
+        "h2": "Quoi apporter à votre rendez-vous",
+        "body": [
+          "Le document d'IRCC qui prouve votre admissibilité au PFSI.",
+          "Une pièce d'identité, si vous en avez une.",
+          "La liste de vos médicaments."
+        ]
+      },
+      {
+        "h2": "Pendant votre visite",
+        "body": [
+          "Le dentiste examine vos dents et vous explique ce qui est nécessaire. Si un soin demande une approbation, nous vous expliquons les étapes avant de commencer.",
+          "Après le traitement, on peut vous demander de signer un formulaire. C'est une étape normale de la facturation au PFSI."
+        ]
+      },
+      {
+        "h2": "Une équipe qui parle plusieurs langues",
+        "body": [
+          "Notre équipe parle français, anglais, espagnol et roumain. Si vous parlez une autre langue, vous pouvez venir avec une personne qui vous aide à traduire."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi.",
+          "En cas de douleur, voyez notre [[service d'urgence dentaire|/fr/service/emergency/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'AlloDent accepte le PFSI?",
+        "a": "Oui. AlloDent reçoit les patients couverts par le Programme fédéral de santé intérimaire. Apportez votre document d'admissibilité d'IRCC."
+      },
+      {
+        "q": "Vais-je payer pour mes soins dentaires?",
+        "a": "Les soins couverts sont facturés à la Croix Bleue Medavie. Si un soin n'est pas couvert, nous vous le disons avant de commencer."
+      },
+      {
+        "q": "Tous les soins dentaires sont-ils couverts?",
+        "a": "Non. La couverture dépend de votre groupe d'admissibilité, et certains soins demandent une approbation avant le traitement."
+      },
+      {
+        "q": "Pourquoi dois-je signer un formulaire après le traitement?",
+        "a": "C'est une étape normale de la facturation au PFSI auprès de la Croix Bleue Medavie."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "IFHP Dentist in Pincourt | AlloDent Dental Clinic",
+      "description": "AlloDent in Pincourt sees patients covered by the Interim Federal Health Program (IFHP). What to bring and how coverage works."
+    },
+    "h1": "IFHP dentist in Pincourt",
+    "intro": "The Interim Federal Health Program (IFHP) gives temporary health coverage to some refugees, asylum claimants and other eligible people who do not yet have provincial health insurance. AlloDent in Pincourt sees patients covered by the IFHP.",
+    "sections": [
+      {
+        "h2": "How the IFHP works",
+        "body": [
+          "The IFHP is funded by Immigration, Refugees and Citizenship Canada (IRCC) and administered by Medavie Blue Cross. Care is billed directly to Medavie Blue Cross by a registered provider.",
+          "Coverage depends on your eligibility group. Some dental services need approval from Medavie Blue Cross before treatment."
+        ]
+      },
+      {
+        "h2": "What to bring to your appointment",
+        "body": [
+          "Your IRCC document that proves your IFHP eligibility.",
+          "Photo ID, if you have one.",
+          "A list of your medications."
+        ]
+      },
+      {
+        "h2": "During your visit",
+        "body": [
+          "The dentist examines your teeth and explains what is needed. If a treatment needs approval, we explain the steps before we start.",
+          "After treatment, you may be asked to sign a form. This is a normal step in IFHP billing."
+        ]
+      },
+      {
+        "h2": "A team that speaks several languages",
+        "body": [
+          "Our team speaks French, English, Spanish and Romanian. If you speak another language, you are welcome to bring someone to help translate."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday.",
+          "If you are in pain, see our [[emergency dental service|/en/service/emergency/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does AlloDent accept the IFHP?",
+        "a": "Yes. AlloDent sees patients covered by the Interim Federal Health Program. Bring your IRCC eligibility document."
+      },
+      {
+        "q": "Will I pay for my dental care?",
+        "a": "Covered care is billed to Medavie Blue Cross. If a treatment is not covered, we tell you before we start."
+      },
+      {
+        "q": "Is all dental care covered?",
+        "a": "No. Coverage depends on your eligibility group, and some treatments need approval before they start."
+      },
+      {
+        "q": "Why do I need to sign a form after treatment?",
+        "a": "It is a normal step in IFHP billing with Medavie Blue Cross."
+      }
+    ]
+  }
+}

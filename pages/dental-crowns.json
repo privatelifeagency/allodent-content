@@ -1,0 +1,161 @@
+{
+  "page": "dental-crowns",
+  "routes": {
+    "fr": "/fr/service/dental-crowns/",
+    "en": "/en/service/dental-crowns/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de couronne dentaire à l'Île-Perrot | AlloDent",
+      "description": "Couronne dentaire chez AlloDent, à Pincourt sur l'Île-Perrot. Protéger une dent fissurée, très réparée ou traitée de canal et lui redonner sa forme."
+    },
+    "h1": "Service de couronne dentaire à l'Île-Perrot",
+    "intro": "Une couronne recouvre entièrement une dent abîmée pour la protéger et lui redonner sa forme. Chez AlloDent, à Pincourt, le dentiste recommande une couronne quand un plombage ne suffit plus.",
+    "sections": [
+      {
+        "h2": "Quand une couronne est recommandée",
+        "body": [
+          "Une dent fissurée ou cassée.",
+          "Une dent avec un très gros plombage.",
+          "Une dent traitée de canal, surtout au fond de la bouche.",
+          "Une dent très usée.",
+          "Pour couvrir un implant dentaire."
+        ]
+      },
+      {
+        "h2": "Comment se passe la pose d'une couronne",
+        "body": [
+          "La dent est gelée, puis le dentiste la prépare pour faire de la place à la couronne. Il prend une empreinte de la dent pour fabriquer une couronne à sa mesure.",
+          "La couronne est ensuite collée sur la dent et ajustée pour que votre morsure soit confortable. Le dentiste vous explique combien de visites sont prévues pour votre cas."
+        ]
+      },
+      {
+        "h2": "Prendre soin de votre couronne",
+        "body": [
+          "Brossez et passez la soie dentaire autour de la couronne comme pour vos autres dents. La gencive autour doit rester propre.",
+          "Évitez de croquer de la glace ou des objets durs. Si vous serrez les dents la nuit, parlez-en au dentiste."
+        ]
+      },
+      {
+        "h2": "Liens utiles",
+        "body": [
+          "Une couronne suit souvent un [[service de traitement de canal|/fr/service/root-canal-treatment/]]. Pour remplacer une dent manquante, voyez le [[service d'implant dentaire|/fr/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce que la pose d'une couronne fait mal?",
+        "a": "La dent est gelée pendant la préparation. Une sensibilité légère après est possible pendant quelques jours."
+      },
+      {
+        "q": "Combien de temps dure une couronne?",
+        "a": "Une couronne bien entretenue peut durer de nombreuses années. Sa durée dépend de vos habitudes et de l'entretien."
+      },
+      {
+        "q": "La couronne aura-t-elle la couleur de mes dents?",
+        "a": "Selon le matériau choisi, la couronne peut être faite pour ressembler à vos dents. Le dentiste vous présente les options."
+      },
+      {
+        "q": "Ma couronne s'est décollée. Que faire?",
+        "a": "Gardez la couronne, évitez de mâcher de ce côté et appelez la clinique. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il les couronnes?",
+        "a": "Certaines couronnes font partie des services du régime, selon ses règles, et demandent une approbation avant le traitement."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dental Crowns in Pincourt | AlloDent Dental Clinic",
+      "description": "Dental crowns at AlloDent in Pincourt, on Île-Perrot. Protect a cracked, heavily filled or root-canal-treated tooth and restore its shape."
+    },
+    "h1": "Dental crown service in Pincourt",
+    "intro": "A crown fully covers a damaged tooth to protect it and restore its shape. At AlloDent in Pincourt, the dentist recommends a crown when a filling is no longer enough.",
+    "sections": [
+      {
+        "h2": "When a crown is recommended",
+        "body": [
+          "A cracked or broken tooth.",
+          "A tooth with a very large filling.",
+          "A tooth that had a root canal, especially at the back of the mouth.",
+          "A very worn tooth.",
+          "To cover a dental implant."
+        ]
+      },
+      {
+        "h2": "How a crown is placed",
+        "body": [
+          "The tooth is frozen, then the dentist shapes it to make room for the crown. They take an impression of the tooth so the crown can be made to fit.",
+          "The crown is then cemented onto the tooth and adjusted so your bite feels comfortable. The dentist tells you how many visits your case needs."
+        ]
+      },
+      {
+        "h2": "Caring for your crown",
+        "body": [
+          "Brush and floss around the crown like your other teeth. The gum around it needs to stay clean.",
+          "Avoid chewing ice or hard objects. If you clench your teeth at night, tell the dentist."
+        ]
+      },
+      {
+        "h2": "Related services",
+        "body": [
+          "A crown often follows our [[root canal service|/en/service/root-canal-treatment/]]. To replace a missing tooth, see our [[dental implants service|/en/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does getting a crown hurt?",
+        "a": "The tooth is frozen while it is prepared. Mild sensitivity for a few days afterward is possible."
+      },
+      {
+        "q": "How long does a crown last?",
+        "a": "A well cared for crown can last many years. How long depends on your habits and care."
+      },
+      {
+        "q": "Will the crown match my teeth?",
+        "a": "Depending on the material, the crown can be made to look like your teeth. The dentist explains the options."
+      },
+      {
+        "q": "My crown came off. What should I do?",
+        "a": "Keep the crown, avoid chewing on that side and call the clinic. We offer same-day emergency appointments during opening hours."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover crowns?",
+        "a": "Some crowns are part of the plan's services, under its rules, and need approval before treatment."
+      }
+    ]
+  },
+  "_pending": "CEREC is not mentioned. Add a same-day crown section only if the clinic confirms it has a CEREC machine."
+}

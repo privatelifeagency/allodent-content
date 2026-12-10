@@ -1,0 +1,166 @@
+{
+  "page": "family-dentistry",
+  "routes": {
+    "fr": "/fr/service/family-dentistry/",
+    "en": "/en/service/family-dentistry/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de dentiste familial à l'Île-Perrot | AlloDent",
+      "description": "Dentiste familial à Pincourt sur l'Île-Perrot. Soins pour enfants, parents et aînés, coin de jeu pour les enfants, ouvert le soir le mardi et le mercredi."
+    },
+    "h1": "Service de dentisterie familiale à l'Île-Perrot",
+    "intro": "Chez AlloDent, à Pincourt, toute la famille peut voir le même dentiste, des premières dents des enfants aux prothèses des grands-parents. Un coin de jeu attend les enfants et la clinique ouvre jusqu'à 20 h le mardi et le mercredi.",
+    "sections": [
+      {
+        "h2": "Des soins pour chaque âge",
+        "body": [
+          "Enfants : examens, conseils de brossage et traitement des caries. Nous prenons le temps de rassurer les plus jeunes pour que la visite se passe bien.",
+          "Adolescents : suivi des dents de sagesse et conseils sur l'orthodontie, au besoin.",
+          "Adultes : examens, nettoyages, obturations, couronnes et traitements de canal.",
+          "Aînés : soins des gencives, [[service de prothèse dentaire|/fr/service/dentures/]] et [[service de dépistage du cancer de la bouche|/fr/service/oral-cancer-screening/]]."
+        ]
+      },
+      {
+        "h2": "La première visite de votre enfant",
+        "body": [
+          "Une première visite tôt aide votre enfant à s'habituer au dentiste avant d'avoir besoin d'un traitement. Le dentiste vérifie les dents qui poussent et vous donne des conseils adaptés à son âge.",
+          "Parlez positivement de la visite à la maison et évitez les mots qui font peur. Le coin de jeu de la salle d'attente aide aussi à commencer sur une bonne note."
+        ]
+      },
+      {
+        "h2": "Pratique pour les parents",
+        "body": [
+          "Plusieurs membres de la famille peuvent souvent être vus la même journée. Demandez-le en prenant rendez-vous.",
+          "Les heures du soir, jusqu'à 20 h le mardi et le mercredi, évitent de manquer l'école ou le travail."
+        ]
+      },
+      {
+        "h2": "Une équipe qui parle quatre langues",
+        "body": [
+          "Notre équipe parle français, anglais, espagnol et roumain, ce qui aide les familles à bien comprendre les soins de chacun."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "À quel âge amener mon enfant chez le dentiste?",
+        "a": "Tôt, dès l'apparition des premières dents, pour que l'enfant s'habitue. Le dentiste vous conseille ensuite sur la fréquence des visites."
+      },
+      {
+        "q": "Soignez-vous les enfants anxieux?",
+        "a": "Oui. Nous prenons le temps d'expliquer et de rassurer. Dites-nous à l'avance si votre enfant a peur."
+      },
+      {
+        "q": "Peut-on prendre des rendez-vous pour toute la famille le même jour?",
+        "a": "Souvent, oui. Demandez-le quand vous appelez la clinique."
+      },
+      {
+        "q": "Y a-t-il un coin de jeu pour les enfants?",
+        "a": "Oui, un coin de jeu attend les enfants dans la salle d'attente."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il les enfants?",
+        "a": "Les enfants admissibles peuvent être inscrits au régime. Apportez la carte de membre de votre enfant."
+      },
+      {
+        "q": "Êtes-vous ouverts après l'école?",
+        "a": "Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Family Dentist in Pincourt | AlloDent Dental Clinic",
+      "description": "Family dentist in Pincourt, on Île-Perrot. Care for kids, parents and seniors, a play area for kids, open until 8 p.m. on Tuesday and Wednesday."
+    },
+    "h1": "Family dentistry service in Pincourt",
+    "intro": "At AlloDent in Pincourt, the whole family can see the same dentist, from a child's first teeth to a grandparent's dentures. Kids have a play area, and the clinic is open until 8 p.m. on Tuesday and Wednesday.",
+    "sections": [
+      {
+        "h2": "Care for every age",
+        "body": [
+          "Kids: checkups, brushing tips and cavity treatment. We take time to reassure younger children so the visit goes well.",
+          "Teens: wisdom teeth monitoring and advice on orthodontics when needed.",
+          "Adults: checkups, cleanings, fillings, crowns and root canals.",
+          "Seniors: gum care, our [[dentures service|/en/service/dentures/]] and our [[oral cancer screening service|/en/service/oral-cancer-screening/]]."
+        ]
+      },
+      {
+        "h2": "Your child's first visit",
+        "body": [
+          "An early first visit helps your child get used to the dentist before they need treatment. The dentist checks the teeth coming in and gives you advice for your child's age.",
+          "Talk about the visit in a positive way at home and avoid scary words. The play area in the waiting room also helps start on a good note."
+        ]
+      },
+      {
+        "h2": "Easy for parents",
+        "body": [
+          "Several family members can often be seen on the same day. Ask when you book.",
+          "Evening hours, until 8 p.m. on Tuesday and Wednesday, help you avoid missing school or work."
+        ]
+      },
+      {
+        "h2": "A team that speaks four languages",
+        "body": [
+          "Our team speaks French, English, Spanish and Romanian, which helps families understand everyone's care."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When should my child first see a dentist?",
+        "a": "Early, once the first teeth come in, so your child gets used to it. The dentist then advises how often to come back."
+      },
+      {
+        "q": "Do you treat nervous kids?",
+        "a": "Yes. We take time to explain and reassure. Tell us ahead of time if your child is scared."
+      },
+      {
+        "q": "Can the whole family be seen on the same day?",
+        "a": "Often, yes. Ask when you call the clinic."
+      },
+      {
+        "q": "Is there a play area for kids?",
+        "a": "Yes, there is a play area for kids in the waiting room."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover children?",
+        "a": "Eligible children can be enrolled in the plan. Bring your child's member card."
+      },
+      {
+        "q": "Are you open after school?",
+        "a": "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+      }
+    ]
+  }
+}

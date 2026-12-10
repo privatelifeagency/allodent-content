@@ -1,0 +1,117 @@
+{
+  "page": "pointe-claire-qc",
+  "routes": {
+    "fr": "/fr/service-area/pointe-claire-qc/",
+    "en": "/en/service-area/pointe-claire-qc/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "fr": {
+    "meta": {
+      "title": "Dentiste Pointe-Claire | Clinique dentaire AlloDent",
+      "description": "Clinique dentaire pour les résidents de Pointe-Claire, à Pincourt sur l'Île-Perrot. Urgences le jour même, ouvert le soir, nouveaux patients bienvenus."
+    },
+    "h1": "Un dentiste pour les résidents de Pointe-Claire",
+    "intro": "AlloDent est une clinique dentaire située au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. La clinique n'est pas dans votre ville, mais elle est facile d'accès pour les résidents de Pointe-Claire par l'autoroute 20. Nos dentistes généralistes accueillent les nouveaux patients de tous les âges.",
+    "sections": [
+      {
+        "h2": "Comment venir à la clinique",
+        "body": [
+          "Depuis l'Ouest-de-l'Île, prenez l'autoroute 20 vers l'ouest et traversez le pont Galipeault, qui relie Sainte-Anne-de-Bellevue à l'Île-Perrot. Continuez sur l'autoroute 20 jusqu'à Pincourt.",
+          "La ligne exo Vaudreuil-Hudson relie les gares de Pointe-Claire à la gare Pincourt-Terrasse-Vaudreuil.",
+          "Le stationnement est sur place."
+        ]
+      },
+      {
+        "h2": "Pourquoi choisir AlloDent",
+        "body": [
+          "Les résidents de Pointe-Claire peuvent venir en voiture par l'autoroute 20 ou en train sur la même ligne.",
+          "Rendez-vous d'urgence le jour même pendant nos heures d'ouverture.",
+          "Ouvert jusqu'à 20 h le mardi et le mercredi.",
+          "Participation au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]].",
+          "Une équipe qui parle français, anglais, espagnol et roumain."
+        ]
+      },
+      {
+        "h2": "Nos services",
+        "body": [
+          "Examens, nettoyages, urgences, obturations, traitements de canal, couronnes, extractions, prothèses, implants, blanchiment et plus. Voyez tous nos [[services dentaires à l'Île-Perrot|/fr/services/]], ou commencez par notre [[service d'urgence dentaire|/fr/service/emergency/]] si vous avez mal maintenant."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Peut-on venir chez AlloDent en train depuis Pointe-Claire?",
+        "a": "Oui. La ligne exo Vaudreuil-Hudson relie Pointe-Claire à la gare Pincourt-Terrasse-Vaudreuil."
+      },
+      {
+        "q": "Quelles sont vos heures d'ouverture?",
+        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
+      },
+      {
+        "q": "Acceptez-vous les nouveaux patients?",
+        "a": "Oui. Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dentist Pointe-Claire | AlloDent Dental Clinic",
+      "description": "Dental clinic for Pointe-Claire residents, in Pincourt on Île-Perrot. Same-day emergencies, evening hours, new patients welcome."
+    },
+    "h1": "A dentist for Pointe-Claire residents",
+    "intro": "AlloDent is a dental clinic at 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. The clinic is not in your town, but it is easy to reach for Pointe-Claire residents by Highway 20. Our general dentists welcome new patients of all ages.",
+    "sections": [
+      {
+        "h2": "Getting to the clinic",
+        "body": [
+          "From the West Island, take Highway 20 west and cross the Galipeault Bridge, which links Sainte-Anne-de-Bellevue to Île Perrot. Stay on Highway 20 to Pincourt.",
+          "The exo Vaudreuil-Hudson line links Pointe-Claire's stations to Pincourt-Terrasse-Vaudreuil station.",
+          "Parking is on site."
+        ]
+      },
+      {
+        "h2": "Why choose AlloDent",
+        "body": [
+          "Pointe-Claire residents can come by car on Highway 20 or by train on the same line.",
+          "Same-day emergency appointments during opening hours.",
+          "Open until 8 p.m. on Tuesday and Wednesday.",
+          "We take part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]].",
+          "A team that speaks French, English, Spanish and Romanian."
+        ]
+      },
+      {
+        "h2": "Our services",
+        "body": [
+          "Checkups, cleanings, emergencies, fillings, root canals, crowns, extractions, dentures, implants, whitening and more. See all our [[dental services in Pincourt|/en/services/]], or start with our [[emergency dental service|/en/service/emergency/]] if you are in pain now."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I get to AlloDent by train from Pointe-Claire?",
+        "a": "Yes. The exo Vaudreuil-Hudson line links Pointe-Claire to Pincourt-Terrasse-Vaudreuil station."
+      },
+      {
+        "q": "What are your opening hours?",
+        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+      },
+      {
+        "q": "Are you accepting new patients?",
+        "a": "Yes. New patients get a free electric toothbrush at their first visit."
+      }
+    ]
+  }
+}

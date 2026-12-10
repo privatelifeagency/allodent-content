@@ -1,0 +1,144 @@
+{
+  "page": "privacy-policy",
+  "routes": {
+    "fr": "/fr/privacy-policy/",
+    "en": "/en/privacy-policy/"
+  },
+  "_pending": [
+    "The current site's policy is a generic software template (accounts, newsletters, payments) that does not describe a dental clinic or Quebec Law 25. This is a replacement draft. Have the clinic, ideally with a lawyer, approve it before launch.",
+    "Confirm: does the clinic want an email address for the person in charge? Which analytics or ad pixels run on the new site? Fill the 'Technologies' section to match."
+  ],
+  "lastUpdated": "2026-12-10",
+  "fr": {
+    "meta": {
+      "title": "Politique de confidentialité | AlloDent",
+      "description": "Comment AlloDent recueille, utilise et protège les renseignements personnels transmis par son site web."
+    },
+    "h1": "Politique de confidentialité",
+    "intro": "Cette politique explique comment AlloDent recueille, utilise, communique et protège les renseignements personnels transmis par son site web. Elle ne remplace pas les règles qui encadrent votre dossier dentaire, qui est tenu selon les obligations professionnelles des dentistes du Québec.",
+    "sections": [
+      {
+        "h2": "Renseignements que nous recueillons",
+        "body": [
+          "Quand vous remplissez notre formulaire de rendez-vous : votre nom, votre numéro de téléphone, votre adresse courriel si vous la donnez, et le message que vous écrivez.",
+          "Quand vous naviguez sur le site : des renseignements techniques, comme le type d'appareil, le navigateur et les pages visitées, selon les technologies décrites plus bas."
+        ]
+      },
+      {
+        "h2": "Pourquoi nous les utilisons",
+        "body": [
+          "Pour répondre à votre demande et fixer votre rendez-vous.",
+          "Pour vous joindre au sujet de votre rendez-vous.",
+          "Pour assurer le bon fonctionnement et la sécurité du site.",
+          "Nous n'utilisons pas vos renseignements à d'autres fins sans votre consentement, sauf si la loi le permet."
+        ]
+      },
+      {
+        "h2": "Qui y a accès",
+        "body": [
+          "Seuls les membres de l'équipe d'AlloDent qui en ont besoin pour traiter votre demande.",
+          "Nos fournisseurs de services technologiques, comme l'hébergement du site et l'outil de formulaire, dans la mesure nécessaire pour fournir leurs services. Ces fournisseurs peuvent conserver des renseignements à l'extérieur du Québec. Nous prenons des mesures pour que vos renseignements y soient protégés de façon adéquate.",
+          "Nous ne vendons pas vos renseignements personnels."
+        ]
+      },
+      {
+        "h2": "Technologies utilisées",
+        "body": [
+          "Le site peut utiliser des témoins (cookies) et des outils de mesure d'audience pour comprendre comment il est utilisé. Vous pouvez refuser ou supprimer les témoins dans les paramètres de votre navigateur. Certaines fonctions du site pourraient alors être limitées."
+        ]
+      },
+      {
+        "h2": "Conservation et sécurité",
+        "body": [
+          "Nous conservons les renseignements transmis par le formulaire le temps nécessaire pour traiter votre demande, puis selon nos obligations légales. Nous utilisons des mesures de sécurité raisonnables pour les protéger."
+        ]
+      },
+      {
+        "h2": "Vos droits",
+        "body": [
+          "Vous pouvez demander à consulter vos renseignements personnels, à les faire corriger ou à retirer votre consentement à leur utilisation, sous réserve des exceptions prévues par la loi.",
+          "Pour exercer vos droits ou poser une question, écrivez ou appelez notre responsable de la protection des renseignements personnels. Vous pouvez aussi vous adresser à la Commission d'accès à l'information du Québec."
+        ]
+      },
+      {
+        "h2": "Responsable de la protection des renseignements personnels",
+        "body": [
+          "Responsable de la protection des renseignements personnels, AlloDent, 116, boulevard Cardinal-Léger, Pincourt (Québec) J7W 3Y5. Téléphone : 514 453-9810."
+        ]
+      },
+      {
+        "h2": "Modifications",
+        "body": [
+          "Nous pouvons modifier cette politique. La date de la dernière mise à jour est indiquée sur cette page."
+        ]
+      }
+    ],
+    "faq": []
+  },
+  "en": {
+    "meta": {
+      "title": "Privacy Policy | AlloDent",
+      "description": "How AlloDent collects, uses and protects personal information sent through its website."
+    },
+    "h1": "Privacy policy",
+    "intro": "This policy explains how AlloDent collects, uses, shares and protects personal information sent through its website. It does not replace the rules that govern your dental record, which is kept under the professional obligations of Quebec dentists.",
+    "sections": [
+      {
+        "h2": "Information we collect",
+        "body": [
+          "When you fill out our booking form: your name, phone number, email address if you give it, and the message you write.",
+          "When you browse the site: technical information such as device type, browser and pages visited, through the technologies described below."
+        ]
+      },
+      {
+        "h2": "Why we use it",
+        "body": [
+          "To answer your request and set your appointment.",
+          "To contact you about your appointment.",
+          "To keep the site working and secure.",
+          "We do not use your information for other purposes without your consent, unless the law allows it."
+        ]
+      },
+      {
+        "h2": "Who has access",
+        "body": [
+          "Only AlloDent team members who need it to handle your request.",
+          "Our technology service providers, such as website hosting and the form tool, only as needed to provide their services. These providers may store information outside Quebec. We take steps so your information is adequately protected there.",
+          "We do not sell your personal information."
+        ]
+      },
+      {
+        "h2": "Technologies we use",
+        "body": [
+          "The site may use cookies and audience measurement tools to understand how it is used. You can refuse or delete cookies in your browser settings. Some site features may then be limited."
+        ]
+      },
+      {
+        "h2": "Retention and security",
+        "body": [
+          "We keep information sent through the form as long as needed to handle your request, then as required by law. We use reasonable security measures to protect it."
+        ]
+      },
+      {
+        "h2": "Your rights",
+        "body": [
+          "You can ask to access your personal information, have it corrected or withdraw your consent to its use, subject to the exceptions set out in law.",
+          "To use your rights or ask a question, write to or call our person in charge of the protection of personal information. You can also contact the Commission d'accès à l'information du Québec."
+        ]
+      },
+      {
+        "h2": "Person in charge of the protection of personal information",
+        "body": [
+          "Person in charge of the protection of personal information, AlloDent, 116 Cardinal-Léger Blvd, Pincourt, QC J7W 3Y5. Phone: 514 453-9810."
+        ]
+      },
+      {
+        "h2": "Changes",
+        "body": [
+          "We may update this policy. The date of the last update is shown on this page."
+        ]
+      }
+    ],
+    "faq": []
+  }
+}

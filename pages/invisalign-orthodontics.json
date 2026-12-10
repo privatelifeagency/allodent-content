@@ -1,0 +1,157 @@
+{
+  "page": "invisalign-orthodontics",
+  "routes": {
+    "fr": "/fr/service/invisalign-orthodontics/",
+    "en": "/en/service/invisalign-orthodontics/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'orthodontie à l'Île-Perrot | AlloDent Pincourt",
+      "description": "Orthodontie chez AlloDent, à Pincourt sur l'Île-Perrot. Redresser les dents et corriger la morsure. Évaluation et options expliquées par le dentiste."
+    },
+    "h1": "Service d'orthodontie à l'Île-Perrot",
+    "intro": "L'orthodontie redresse les dents et corrige la façon dont elles se rencontrent. Chez AlloDent, à Pincourt, le dentiste évalue votre sourire et votre morsure, puis vous explique les options possibles.",
+    "sections": [
+      {
+        "h2": "Pourquoi redresser ses dents",
+        "body": [
+          "Des dents chevauchées sont plus difficiles à nettoyer, ce qui augmente le risque de caries et de maladie des gencives.",
+          "Une mauvaise morsure peut user certaines dents plus vite ou causer de l'inconfort à la mâchoire. Et pour plusieurs personnes, c'est aussi une question de confiance en son sourire."
+        ]
+      },
+      {
+        "h2": "Les options",
+        "body": [
+          "Selon votre cas, le traitement peut se faire avec des appareils fixes ou avec des aligneurs transparents amovibles. Chaque option a ses avantages, ses limites et ses règles d'entretien.",
+          "Le dentiste vous dit quelles options conviennent à votre cas après l'évaluation. Les soins sont offerts par des dentistes généralistes. Pour un cas complexe, il peut vous diriger vers un orthodontiste."
+        ]
+      },
+      {
+        "h2": "L'évaluation",
+        "body": [
+          "Le dentiste examine vos dents, vos gencives et votre morsure et prend les radiographies et empreintes nécessaires. Il vous explique la durée prévue, les étapes et les coûts.",
+          "Les caries et les problèmes de gencives doivent être traités avant de commencer."
+        ]
+      },
+      {
+        "h2": "Après le traitement",
+        "body": [
+          "Les dents ont tendance à vouloir revenir à leur ancienne position. Un appareil de rétention, porté selon les consignes du dentiste, aide à garder le résultat.",
+          "Pour d'autres améliorations, voyez notre [[service de dentisterie esthétique|/fr/service/cosmetic-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quelle est la différence entre un dentiste et un orthodontiste?",
+        "a": "L'orthodontiste est un dentiste spécialiste qui a fait une formation de plus en orthodontie. AlloDent est une clinique de dentistes généralistes."
+      },
+      {
+        "q": "Est-il trop tard pour redresser ses dents à l'âge adulte?",
+        "a": "Non. Les adultes peuvent aussi être traités si leurs dents et leurs gencives sont en santé."
+      },
+      {
+        "q": "Combien de temps dure un traitement d'orthodontie?",
+        "a": "Cela dépend de votre cas. Le dentiste vous donne une durée prévue après l'évaluation."
+      },
+      {
+        "q": "Les aligneurs transparents conviennent-ils à tout le monde?",
+        "a": "Non. Ils conviennent à plusieurs cas, mais pas à tous. Le dentiste vous le dit après l'évaluation."
+      },
+      {
+        "q": "L'orthodontie est-elle couverte?",
+        "a": "La couverture dépend de votre assurance et du but du traitement. Les traitements esthétiques ne sont habituellement pas couverts."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Orthodontics in Pincourt | AlloDent Dental Clinic",
+      "description": "Orthodontics at AlloDent in Pincourt, on Île-Perrot. Straighten teeth and correct your bite. Assessment and options explained by the dentist."
+    },
+    "h1": "Orthodontics service in Pincourt",
+    "intro": "Orthodontics straightens teeth and corrects how they meet. At AlloDent in Pincourt, the dentist assesses your smile and bite, then explains your options.",
+    "sections": [
+      {
+        "h2": "Why straighten your teeth",
+        "body": [
+          "Crowded teeth are harder to clean, which raises the risk of cavities and gum disease.",
+          "A poor bite can wear some teeth faster or cause jaw discomfort. For many people, it is also about feeling good about their smile."
+        ]
+      },
+      {
+        "h2": "The options",
+        "body": [
+          "Depending on your case, treatment may use fixed braces or removable clear aligners. Each option has its pros, limits and care rules.",
+          "The dentist tells you which options fit your case after the assessment. Care is provided by general dentists. For a complex case, the dentist may refer you to an orthodontist."
+        ]
+      },
+      {
+        "h2": "The assessment",
+        "body": [
+          "The dentist examines your teeth, gums and bite and takes the needed X-rays and impressions. They explain the expected length, steps and cost.",
+          "Cavities and gum problems need to be treated before you start."
+        ]
+      },
+      {
+        "h2": "After treatment",
+        "body": [
+          "Teeth tend to drift back to their old position. A retainer, worn as the dentist directs, helps keep the result.",
+          "For other improvements, see our [[cosmetic dentistry service|/en/service/cosmetic-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is the difference between a dentist and an orthodontist?",
+        "a": "An orthodontist is a dental specialist with extra training in orthodontics. AlloDent is a clinic of general dentists."
+      },
+      {
+        "q": "Is it too late to straighten my teeth as an adult?",
+        "a": "No. Adults can be treated too if their teeth and gums are healthy."
+      },
+      {
+        "q": "How long does orthodontic treatment take?",
+        "a": "It depends on your case. The dentist gives you an expected length after the assessment."
+      },
+      {
+        "q": "Are clear aligners right for everyone?",
+        "a": "No. They work for many cases, but not all. The dentist tells you after the assessment."
+      },
+      {
+        "q": "Is orthodontics covered?",
+        "a": "Coverage depends on your insurance and the purpose of the treatment. Cosmetic treatment is usually not covered."
+      }
+    ]
+  },
+  "_pending": "'Invisalign' is not named. Add it only if the clinic confirms it is a certified Invisalign provider. Confirm which options (braces, aligners) the clinic offers."
+}

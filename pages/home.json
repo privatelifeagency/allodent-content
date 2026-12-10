@@ -1,0 +1,227 @@
+{
+  "page": "home",
+  "routes": {
+    "fr": "/fr/",
+    "en": "/en/"
+  },
+  "images": null,
+  "fr": {
+    "meta": {
+      "title": "Dentiste à Pincourt | Clinique dentaire AlloDent",
+      "description": "Clinique dentaire à Pincourt, sur l'Île-Perrot. Urgences le jour même, soirs le mardi et le mercredi, Régime canadien de soins dentaires accepté."
+    },
+    "h1": "Dentiste à Pincourt, sur l'Île-Perrot",
+    "intro": "AlloDent est une clinique dentaire située au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Nos dentistes généralistes soignent les enfants, les adultes et les aînés, de l'examen de routine à l'urgence dentaire. Nous accueillons les nouveaux patients, nous participons au Régime canadien de soins dentaires et la clinique reste ouverte jusqu'à 20 h le mardi et le mercredi.",
+    "sections": [
+      {
+        "h2": "Votre clinique dentaire sur l'Île-Perrot",
+        "body": [
+          "L'Île-Perrot regroupe quatre villes : Pincourt, L'Île-Perrot, Notre-Dame-de-l'Île-Perrot et Terrasse-Vaudreuil. Notre clinique est à Pincourt, au cœur de l'île, avec du stationnement sur place. Elle est aussi facile d'accès depuis Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'Île.",
+          "Chez nous, vous voyez un dentiste qui prend le temps de vous écouter. Avant chaque traitement, nous vous expliquons ce que nous avons vu, ce que nous proposons et pourquoi. Vous posez vos questions, puis vous décidez.",
+          "Vous venez d'une autre ville de la région? Consultez nos [[secteurs desservis autour de l'Île-Perrot|/fr/service-areas/]]."
+        ]
+      },
+      {
+        "h2": "Nos services dentaires",
+        "body": [
+          "Prévention : le [[service d'examen dentaire|/fr/service/general-dentistry/]], le [[service de nettoyage dentaire|/fr/service/teeth-cleaning/]] et le [[service de dépistage du cancer de la bouche|/fr/service/oral-cancer-screening/]]. Un examen régulier permet de trouver une carie ou un problème de gencive avant qu'il fasse mal.",
+          "Traitements : le [[service d'obturation (plombage)|/fr/service/cavity-filling/]], le [[service de traitement de canal|/fr/service/root-canal-treatment/]], le [[service de couronne dentaire|/fr/service/dental-crowns/]], le [[service d'extraction de dent|/fr/service/extractions/]], le [[service d'extraction des dents de sagesse|/fr/service/wisdom-teeth-removal/]] et le [[service de traitement des gencives|/fr/service/periodontist/]].",
+          "Remplacer une dent : le [[service de prothèse dentaire|/fr/service/dentures/]] et le [[service d'implant dentaire|/fr/service/dental-implants/]].",
+          "Votre sourire : le [[service de blanchiment des dents|/fr/service/teeth-whitening/]], le [[service de dentisterie esthétique|/fr/service/cosmetic-dentistry/]] et le [[service d'orthodontie|/fr/service/invisalign-orthodontics/]].",
+          "Vous êtes anxieux chez le dentiste? Parlez-nous du [[service de sédation dentaire|/fr/service/sedation-dentistry/]]. Toute la liste se trouve sur la page [[services dentaires à l'Île-Perrot|/fr/services/]]."
+        ]
+      },
+      {
+        "h2": "Urgence dentaire à Pincourt : rendez-vous le jour même",
+        "body": [
+          "Une rage de dents, une dent cassée, un plombage tombé, une couronne décollée ou une dent sortie de sa place après un coup : appelez-nous dès que possible. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture. Plus vous appelez tôt dans la journée, plus il est facile de vous trouver une place.",
+          "Si la clinique est fermée, vous pouvez joindre Info-Santé en composant le 811 pour obtenir un conseil. Si votre visage enfle au point de gêner votre respiration ou votre déglutition, ou si vous avez une forte fièvre avec une enflure, allez à l'urgence de l'hôpital ou composez le 911.",
+          "Pour savoir quoi faire en attendant votre rendez-vous, lisez notre page sur le [[service d'urgence dentaire à l'Île-Perrot|/fr/service/emergency/]]."
+        ]
+      },
+      {
+        "h2": "Un dentiste ouvert le soir, deux jours par semaine",
+        "body": [
+          "Difficile de quitter le travail ou l'école pour un rendez-vous? La clinique est ouverte jusqu'à 20 h le mardi et le mercredi. Le lundi, nous sommes ouverts de 9 h à 15 h, le jeudi de 8 h à 17 h et le vendredi de 8 h à 16 h 30. La clinique est fermée le samedi et le dimanche."
+        ]
+      },
+      {
+        "h2": "Nouveaux patients : comment se passe la première visite",
+        "body": [
+          "Nous acceptons les nouveaux patients de tous les âges. Pour prendre rendez-vous, appelez-nous au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]].",
+          "Apportez la liste de vos médicaments, les renseignements de votre assurance dentaire si vous en avez une, ou votre carte de membre du Régime canadien de soins dentaires.",
+          "À votre première visite, nous passons en revue votre santé générale, nous examinons vos dents et vos gencives, puis nous vous expliquons ce que nous avons vu. Ensemble, nous établissons un plan de soins qui suit vos priorités.",
+          "Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+        ]
+      },
+      {
+        "h2": "Régime canadien de soins dentaires (RCSD)",
+        "body": [
+          "AlloDent participe au Régime canadien de soins dentaires. Ce régime fédéral aide les résidents canadiens qui n'ont pas accès à une assurance dentaire et dont le revenu familial net ajusté est inférieur à 90 000 $. Il est géré par Santé Canada et administré par la Sun Life.",
+          "Selon votre revenu familial, le régime peut couvrir une partie ou la totalité du coût des services couverts. Sous 70 000 $, il n'y a pas de quote-part. Entre 70 000 $ et 89 999 $, une quote-part s'applique. Des frais peuvent aussi s'ajouter si un soin coûte plus que le tarif établi par le régime.",
+          "Apportez votre carte de membre à votre rendez-vous. Pour en savoir plus, visitez notre page sur le [[Régime canadien de soins dentaires à Pincourt|/fr/canadian-dental-care-plan/]]."
+        ]
+      },
+      {
+        "h2": "Une clinique de quartier depuis plus de 40 ans",
+        "body": [
+          "La clinique soigne les familles de Pincourt et de l'Île-Perrot depuis plus de 40 ans. Aujourd'hui, la Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene y reçoivent leurs patients.",
+          "Notre équipe parle français, anglais, espagnol et roumain. Les enfants ont leur coin de jeu dans la salle d'attente, et le stationnement est sur place.",
+          "Pour en savoir plus sur l'équipe, visitez la page [[À propos d'AlloDent|/fr/about-us/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce que vous acceptez les nouveaux patients?",
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges. Appelez-nous au 514 453-9810 ou remplissez le formulaire de notre page de contact. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite."
+      },
+      {
+        "q": "Avez-vous des rendez-vous d'urgence dentaire le jour même?",
+        "a": "Oui. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture. Appelez la clinique le plus tôt possible dans la journée."
+      },
+      {
+        "q": "Que faire si j'ai une urgence dentaire quand la clinique est fermée?",
+        "a": "Composez le 811 pour joindre Info-Santé et obtenir un conseil. Si une enflure gêne votre respiration ou votre déglutition, allez à l'urgence de l'hôpital ou composez le 911. Appelez-nous dès l'ouverture suivante."
+      },
+      {
+        "q": "Êtes-vous ouverts le soir?",
+        "a": "Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi."
+      },
+      {
+        "q": "Quelles sont vos heures d'ouverture?",
+        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. La clinique est fermée le samedi et le dimanche."
+      },
+      {
+        "q": "Est-ce que vous acceptez le Régime canadien de soins dentaires?",
+        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires (RCSD). Apportez votre carte de membre de la Sun Life à votre rendez-vous."
+      },
+      {
+        "q": "Qui a droit au Régime canadien de soins dentaires?",
+        "a": "Les résidents canadiens aux fins de l'impôt qui n'ont pas accès à une assurance dentaire et dont le revenu familial net ajusté est inférieur à 90 000 $. Il faut aussi avoir produit sa déclaration de revenus. L'admissibilité est confirmée par le gouvernement fédéral, pas par la clinique."
+      },
+      {
+        "q": "Où est située la clinique?",
+        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place."
+      },
+      {
+        "q": "Quelles langues parle votre équipe?",
+        "a": "Notre équipe parle français, anglais, espagnol et roumain."
+      },
+      {
+        "q": "Est-ce que vous soignez les enfants?",
+        "a": "Oui. Nos dentistes soignent toute la famille, enfants compris, et un coin de jeu attend les enfants dans la salle d'attente."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dentist in Pincourt | AlloDent Dental Clinic",
+      "description": "Dental clinic in Pincourt, on Île-Perrot. Same-day emergency appointments, evening hours Tuesday and Wednesday, Canadian Dental Care Plan accepted."
+    },
+    "h1": "Dentist in Pincourt, on Île-Perrot",
+    "intro": "AlloDent is a dental clinic at 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Our general dentists care for kids, adults and seniors, from routine checkups to dental emergencies. We welcome new patients, we take part in the Canadian Dental Care Plan, and the clinic stays open until 8 p.m. on Tuesday and Wednesday.",
+    "sections": [
+      {
+        "h2": "Your dental clinic in Pincourt",
+        "body": [
+          "Île Perrot is home to four towns: Pincourt, L'Île-Perrot, Notre-Dame-de-l'Île-Perrot and Terrasse-Vaudreuil. Our clinic is in Pincourt, in the middle of the island, with on-site parking. It is also easy to reach from Vaudreuil-Dorion, Saint-Lazare, Hudson and the West Island.",
+          "Here, you see a dentist who takes the time to listen. Before any treatment, we explain what we found, what we suggest and why. You ask your questions, then you decide.",
+          "Coming from another town nearby? See the [[areas we serve around Pincourt|/en/service-areas/]]."
+        ]
+      },
+      {
+        "h2": "Our dental services",
+        "body": [
+          "Prevention: our [[general dentistry service|/en/service/general-dentistry/]], our [[teeth cleaning service|/en/service/teeth-cleaning/]] and our [[oral cancer screening service|/en/service/oral-cancer-screening/]]. Regular checkups catch a cavity or a gum problem before it starts to hurt.",
+          "Treatment: our [[cavity filling service|/en/service/cavity-filling/]], [[root canal service|/en/service/root-canal-treatment/]], [[dental crown service|/en/service/dental-crowns/]], [[tooth extraction service|/en/service/extractions/]], [[wisdom teeth removal service|/en/service/wisdom-teeth-removal/]] and [[gum disease treatment service|/en/service/periodontist/]].",
+          "Replacing a tooth: our [[dentures service|/en/service/dentures/]] and our [[dental implants service|/en/service/dental-implants/]].",
+          "Your smile: our [[teeth whitening service|/en/service/teeth-whitening/]], [[cosmetic dentistry service|/en/service/cosmetic-dentistry/]] and [[orthodontics service|/en/service/invisalign-orthodontics/]].",
+          "Nervous about the dentist? Ask us about our [[sedation dentistry service|/en/service/sedation-dentistry/]]. The full list is on our [[dental services in Pincourt|/en/services/]] page."
+        ]
+      },
+      {
+        "h2": "Emergency dentist in Pincourt: same-day appointments",
+        "body": [
+          "A toothache, a broken tooth, a lost filling, a loose crown or a tooth knocked out of place: call us as soon as you can. We offer same-day emergency appointments during our opening hours. The earlier you call in the day, the easier it is to find you a spot.",
+          "If the clinic is closed, you can call Info-Santé at 811 for advice. If swelling in your face makes it hard to breathe or swallow, or you have a high fever with swelling, go to the hospital emergency room or call 911.",
+          "To learn what to do until your appointment, read our [[emergency dental service in Pincourt|/en/service/emergency/]] page."
+        ]
+      },
+      {
+        "h2": "A dentist open in the evening, two days a week",
+        "body": [
+          "Hard to leave work or school for an appointment? The clinic is open until 8 p.m. on Tuesday and Wednesday. On Monday, we are open from 9 a.m. to 3 p.m., Thursday from 8 a.m. to 5 p.m. and Friday from 8 a.m. to 4:30 p.m. The clinic is closed on Saturday and Sunday."
+        ]
+      },
+      {
+        "h2": "New patients: what happens at your first visit",
+        "body": [
+          "We accept new patients of all ages. To book, call us at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]].",
+          "Bring a list of your medications, your dental insurance details if you have coverage, or your Canadian Dental Care Plan member card.",
+          "At your first visit, we review your general health, examine your teeth and gums, then explain what we found. Together, we build a care plan around your priorities.",
+          "New patients get a free electric toothbrush at their first visit."
+        ]
+      },
+      {
+        "h2": "Canadian Dental Care Plan (CDCP)",
+        "body": [
+          "AlloDent takes part in the Canadian Dental Care Plan. This federal plan helps Canadian residents who have no access to dental insurance and whose adjusted family net income is under $90,000. It is run by Health Canada and administered by Sun Life.",
+          "Depending on your family income, the plan can cover part or all of the cost of covered services. Under $70,000, there is no co-payment. Between $70,000 and $89,999, a co-payment applies. Extra charges can also apply when a treatment costs more than the plan's set fee.",
+          "Bring your member card to your appointment. To learn more, visit our [[Canadian Dental Care Plan dentist in Pincourt|/en/canadian-dental-care-plan/]] page."
+        ]
+      },
+      {
+        "h2": "A neighbourhood clinic for over 40 years",
+        "body": [
+          "The clinic has cared for families in Pincourt and across Île-Perrot for over 40 years. Today, Dr. Nicoletta Dolea, Dr. Yasmine Bouferguene and Dr. Sabrina Bouferguene see patients here.",
+          "Our team speaks French, English, Spanish and Romanian. Kids have their own play area in the waiting room, and parking is on site.",
+          "To learn more about the team, visit our [[About AlloDent|/en/about-us/]] page."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are you accepting new patients?",
+        "a": "Yes. AlloDent accepts new patients of all ages. Call us at 514 453-9810 or fill out the form on our contact page. New patients get a free electric toothbrush at their first visit."
+      },
+      {
+        "q": "Do you offer same-day emergency dental appointments?",
+        "a": "Yes. We offer same-day emergency appointments during our opening hours. Call the clinic as early in the day as you can."
+      },
+      {
+        "q": "What should I do if I have a dental emergency when the clinic is closed?",
+        "a": "Call Info-Santé at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. Call us as soon as we open."
+      },
+      {
+        "q": "Are you open in the evening?",
+        "a": "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+      },
+      {
+        "q": "What are your opening hours?",
+        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. The clinic is closed on Saturday and Sunday."
+      },
+      {
+        "q": "Do you accept the Canadian Dental Care Plan?",
+        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan (CDCP). Bring your Sun Life member card to your appointment."
+      },
+      {
+        "q": "Who qualifies for the Canadian Dental Care Plan?",
+        "a": "Canadian residents for tax purposes who have no access to dental insurance and whose adjusted family net income is under $90,000. You also need to have filed your tax return. Eligibility is confirmed by the federal government, not by the clinic."
+      },
+      {
+        "q": "Where is the clinic?",
+        "a": "At 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Parking is on site."
+      },
+      {
+        "q": "What languages does your team speak?",
+        "a": "Our team speaks French, English, Spanish and Romanian."
+      },
+      {
+        "q": "Do you treat children?",
+        "a": "Yes. Our dentists care for the whole family, kids included, and there is a play area for children in the waiting room."
+      }
+    ]
+  },
+  "reviewedBy": "site.json#reviewedBy"
+}

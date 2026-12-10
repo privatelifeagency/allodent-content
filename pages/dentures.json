@@ -1,0 +1,158 @@
+{
+  "page": "dentures",
+  "routes": {
+    "fr": "/fr/service/dentures/",
+    "en": "/en/service/dentures/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de prothèse dentaire à l'Île-Perrot | AlloDent",
+      "description": "Prothèses dentaires partielles et complètes chez AlloDent, à Pincourt sur l'Île-Perrot. Remplacer des dents manquantes pour mieux manger et sourire."
+    },
+    "h1": "Service de prothèse dentaire à l'Île-Perrot",
+    "intro": "Une prothèse dentaire amovible remplace une ou plusieurs dents manquantes. Chez AlloDent, à Pincourt, nos dentistes vous aident à choisir entre une prothèse partielle, une prothèse complète ou une autre option, selon votre bouche et vos besoins.",
+    "sections": [
+      {
+        "h2": "Prothèse partielle ou complète",
+        "body": [
+          "Prothèse partielle : elle remplace quelques dents quand il vous reste des dents naturelles. Elle s'accroche aux dents voisines et aide à les empêcher de bouger.",
+          "Prothèse complète : elle remplace toutes les dents du haut, du bas ou des deux.",
+          "Prothèse sur implants : elle se fixe sur des implants pour plus de stabilité. Voyez notre [[service d'implant dentaire|/fr/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "Les étapes",
+        "body": [
+          "Le dentiste examine votre bouche et vos gencives et prépare les dents au besoin. Des empreintes sont prises pour fabriquer une prothèse à votre mesure.",
+          "Des essais permettent de vérifier la forme, la couleur et votre morsure avant la prothèse finale. Le dentiste vous dit combien de rendez-vous sont prévus."
+        ]
+      },
+      {
+        "h2": "S'habituer à sa prothèse",
+        "body": [
+          "Les premières semaines, il est normal de sentir la prothèse, de saliver plus ou d'avoir de petits points sensibles. Commencez par des aliments mous coupés en petits morceaux.",
+          "Lisez à voix haute pour vous habituer à parler. Si une zone fait mal, revenez nous voir : un petit ajustement change souvent tout."
+        ]
+      },
+      {
+        "h2": "Entretenir sa prothèse",
+        "body": [
+          "Retirez et brossez votre prothèse chaque jour avec une brosse faite pour les prothèses. Rincez-la après les repas.",
+          "Retirez-la la nuit, sauf avis contraire du dentiste, et gardez-la dans l'eau ou une solution de trempage. Avec le temps, la bouche change. Faites vérifier l'ajustement lors de vos examens."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Combien de temps faut-il pour s'habituer à une prothèse?",
+        "a": "Souvent quelques semaines. Des ajustements peuvent rendre la prothèse plus confortable pendant cette période."
+      },
+      {
+        "q": "Ma prothèse me blesse. Que faire?",
+        "a": "Appelez la clinique. Un ajustement règle souvent le problème. Ne limez pas la prothèse vous-même."
+      },
+      {
+        "q": "Faut-il dormir avec sa prothèse?",
+        "a": "En général, non. Retirer la prothèse la nuit laisse reposer les gencives. Suivez les conseils du dentiste."
+      },
+      {
+        "q": "Peut-on réparer une prothèse cassée?",
+        "a": "Souvent, oui. Apportez la prothèse et tous les morceaux à la clinique."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il les prothèses?",
+        "a": "Les prothèses amovibles font partie des services du régime, selon ses règles, et demandent une approbation avant le traitement."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dentures in Pincourt | AlloDent Dental Clinic",
+      "description": "Partial and complete dentures at AlloDent in Pincourt, on Île-Perrot. Replace missing teeth so you can eat, speak and smile with confidence."
+    },
+    "h1": "Dentures service in Pincourt",
+    "intro": "A removable denture replaces one or more missing teeth. At AlloDent in Pincourt, our dentists help you choose between a partial denture, a complete denture or another option, based on your mouth and your needs.",
+    "sections": [
+      {
+        "h2": "Partial or complete dentures",
+        "body": [
+          "Partial denture: replaces a few teeth when you still have natural teeth. It clips onto nearby teeth and helps stop them from shifting.",
+          "Complete denture: replaces all the upper teeth, lower teeth or both.",
+          "Implant-supported denture: attaches to implants for more stability. See our [[dental implants service|/en/service/dental-implants/]]."
+        ]
+      },
+      {
+        "h2": "The steps",
+        "body": [
+          "The dentist examines your mouth and gums and prepares the teeth if needed. Impressions are taken so your denture can be made to fit.",
+          "Try-ins let you check the shape, colour and bite before the final denture. The dentist tells you how many appointments to plan for."
+        ]
+      },
+      {
+        "h2": "Getting used to your denture",
+        "body": [
+          "In the first weeks, it is normal to notice the denture, have more saliva or get small sore spots. Start with soft foods cut into small pieces.",
+          "Read out loud to get used to speaking. If a spot hurts, come back and see us: a small adjustment often makes a big difference."
+        ]
+      },
+      {
+        "h2": "Caring for your denture",
+        "body": [
+          "Take out and brush your denture every day with a denture brush. Rinse it after meals.",
+          "Take it out at night unless the dentist says otherwise, and keep it in water or a soaking solution. Your mouth changes over time, so have the fit checked at your checkups."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long does it take to get used to dentures?",
+        "a": "Often a few weeks. Adjustments can make the denture more comfortable during that time."
+      },
+      {
+        "q": "My denture hurts. What should I do?",
+        "a": "Call the clinic. An adjustment often fixes it. Don't file the denture yourself."
+      },
+      {
+        "q": "Should I sleep with my dentures?",
+        "a": "Usually no. Taking dentures out at night lets your gums rest. Follow your dentist's advice."
+      },
+      {
+        "q": "Can a broken denture be repaired?",
+        "a": "Often, yes. Bring the denture and all the pieces to the clinic."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover dentures?",
+        "a": "Removable dentures are part of the plan's services, under its rules, and need approval before treatment."
+      }
+    ]
+  }
+}

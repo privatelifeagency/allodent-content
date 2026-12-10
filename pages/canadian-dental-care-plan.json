@@ -1,0 +1,205 @@
+{
+  "page": "canadian-dental-care-plan",
+  "routes": {
+    "fr": "/fr/canadian-dental-care-plan/",
+    "en": "/en/canadian-dental-care-plan/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "_sources": [
+    "https://www.canada.ca/en/employment-social-development/news/2026/04/canadian-dental-care-plan-renewal-season-opens-april-15.html",
+    "https://www.canada.ca/en/services/benefits/dental/dental-care-plan/renew.html",
+    "https://www.rcdso.org/cdcp-patients"
+  ],
+  "_reviewNote": "Facts checked Dec 10 2026. Plan rules change: recheck canada.ca/dental before launch and every spring.",
+  "fr": {
+    "meta": {
+      "title": "Dentiste Régime canadien de soins dentaires | AlloDent",
+      "description": "AlloDent, à Pincourt sur l'Île-Perrot, participe au Régime canadien de soins dentaires (RCSD). Admissibilité, quote-part et quoi apporter."
+    },
+    "h1": "Dentiste du Régime canadien de soins dentaires à Pincourt",
+    "intro": "AlloDent participe au Régime canadien de soins dentaires (RCSD). Si vous y êtes inscrit, vous pouvez recevoir vos soins à notre clinique de Pincourt, sur l'Île-Perrot. Voici comment fonctionne le régime et quoi apporter à votre rendez-vous.",
+    "sections": [
+      {
+        "h2": "Qu'est-ce que le Régime canadien de soins dentaires?",
+        "body": [
+          "C'est un régime fédéral qui aide à payer les soins dentaires des résidents canadiens qui n'ont pas d'assurance dentaire. Il est géré par Santé Canada et administré par la Sun Life.",
+          "La clinique ne décide pas qui est admissible ni quels services sont couverts. Ces décisions relèvent du gouvernement fédéral et de la Sun Life."
+        ]
+      },
+      {
+        "h2": "Qui est admissible",
+        "body": [
+          "Pour être admissible, il faut remplir toutes ces conditions :",
+          "Ne pas avoir accès à une assurance dentaire, que ce soit par un employeur, une pension ou un régime privé.",
+          "Avoir un revenu familial net ajusté inférieur à 90 000 $.",
+          "Être résident du Canada aux fins de l'impôt et avoir produit sa déclaration de revenus de l'année précédente, ainsi que celle de son conjoint, s'il y a lieu.",
+          "Les enfants et les adultes peuvent être inscrits."
+        ]
+      },
+      {
+        "h2": "La quote-part selon votre revenu",
+        "body": [
+          "Revenu familial net ajusté de moins de 70 000 $ : aucune quote-part.",
+          "De 70 000 $ à 79 999 $ : quote-part de 40 %.",
+          "De 80 000 $ à 89 999 $ : quote-part de 60 %.",
+          "Des frais supplémentaires peuvent aussi s'appliquer si le prix d'un soin dépasse le tarif établi par le régime, ou pour un soin qui n'est pas couvert. Nous vous en parlons avant le traitement."
+        ]
+      },
+      {
+        "h2": "Les services couverts",
+        "body": [
+          "Le régime couvre plusieurs types de soins, comme les examens, les radiographies, les nettoyages, les obturations, les traitements de canal, les traitements des gencives, les extractions et les prothèses amovibles.",
+          "Certains services demandent une approbation de la Sun Life avant le traitement. Les soins esthétiques, comme le blanchiment, ne sont pas couverts."
+        ]
+      },
+      {
+        "h2": "Quoi apporter à votre rendez-vous",
+        "body": [
+          "Votre carte de membre du régime. Vous pouvez aussi la télécharger dans votre compte Sun Life en ligne.",
+          "La liste de vos médicaments.",
+          "Si vous n'êtes pas sûr de votre couverture, appelez-nous avant le rendez-vous."
+        ]
+      },
+      {
+        "h2": "S'inscrire et renouveler",
+        "body": [
+          "L'inscription se fait auprès du gouvernement du Canada, sur Canada.ca/dentaire. Une fois l'admissibilité confirmée, la Sun Life vous envoie une trousse de bienvenue avec votre carte de membre et la date de début de votre couverture.",
+          "La couverture doit être renouvelée chaque année. Vérifiez les dates de renouvellement sur le site du gouvernement du Canada."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi.",
+          "Voyez aussi tous nos [[services dentaires à l'Île-Perrot|/fr/services/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'AlloDent accepte le Régime canadien de soins dentaires?",
+        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre à votre rendez-vous."
+      },
+      {
+        "q": "Qui est admissible au Régime canadien de soins dentaires?",
+        "a": "Les résidents canadiens aux fins de l'impôt, sans accès à une assurance dentaire, avec un revenu familial net ajusté inférieur à 90 000 $, qui ont produit leur déclaration de revenus."
+      },
+      {
+        "q": "Vais-je payer quelque chose?",
+        "a": "Cela dépend de votre revenu familial et du soin. Sous 70 000 $, il n'y a pas de quote-part, mais des frais peuvent s'appliquer si un soin dépasse le tarif du régime ou n'est pas couvert."
+      },
+      {
+        "q": "Est-ce que la clinique peut confirmer mon admissibilité?",
+        "a": "Non. L'admissibilité est confirmée par le gouvernement fédéral. Votre carte de membre de la Sun Life indique votre couverture."
+      },
+      {
+        "q": "J'ai perdu ma carte de membre. Que faire?",
+        "a": "Vous pouvez télécharger une carte imprimable dans votre compte Sun Life en ligne."
+      },
+      {
+        "q": "Le régime couvre-t-il les implants ou le blanchiment?",
+        "a": "Le blanchiment n'est pas couvert. Les implants ne font habituellement pas partie des services couverts. Vérifiez auprès du régime."
+      },
+      {
+        "q": "Faut-il renouveler sa couverture?",
+        "a": "Oui, chaque année. Les dates de renouvellement sont publiées sur Canada.ca/dentaire."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Canadian Dental Care Plan Dentist in Pincourt | AlloDent",
+      "description": "AlloDent in Pincourt, on Île-Perrot, takes part in the Canadian Dental Care Plan (CDCP). Eligibility, co-payments and what to bring."
+    },
+    "h1": "Canadian Dental Care Plan dentist in Pincourt",
+    "intro": "AlloDent takes part in the Canadian Dental Care Plan (CDCP). If you are enrolled, you can get your care at our clinic in Pincourt, on Île-Perrot. Here is how the plan works and what to bring to your appointment.",
+    "sections": [
+      {
+        "h2": "What is the Canadian Dental Care Plan?",
+        "body": [
+          "It is a federal plan that helps pay for dental care for Canadian residents who do not have dental insurance. It is managed by Health Canada and administered by Sun Life.",
+          "The clinic does not decide who is eligible or which services are covered. Those decisions belong to the federal government and Sun Life."
+        ]
+      },
+      {
+        "h2": "Who is eligible",
+        "body": [
+          "To qualify, you must meet all of these conditions:",
+          "No access to dental insurance, whether through an employer, a pension or a private plan.",
+          "An adjusted family net income under $90,000.",
+          "Be a Canadian resident for tax purposes and have filed your tax return for the previous year, and your spouse's or partner's if you have one.",
+          "Both children and adults can be enrolled."
+        ]
+      },
+      {
+        "h2": "Co-payments by income",
+        "body": [
+          "Adjusted family net income under $70,000: no co-payment.",
+          "$70,000 to $79,999: 40% co-payment.",
+          "$80,000 to $89,999: 60% co-payment.",
+          "Extra charges can also apply when a treatment costs more than the plan's set fee, or for a service that is not covered. We talk to you about it before treatment."
+        ]
+      },
+      {
+        "h2": "Covered services",
+        "body": [
+          "The plan covers many types of care, such as exams, X-rays, cleanings, fillings, root canals, gum treatment, extractions and removable dentures.",
+          "Some services need approval from Sun Life before treatment. Cosmetic care, such as whitening, is not covered."
+        ]
+      },
+      {
+        "h2": "What to bring to your appointment",
+        "body": [
+          "Your plan member card. You can also download it from your Sun Life online account.",
+          "A list of your medications.",
+          "If you are not sure about your coverage, call us before your appointment."
+        ]
+      },
+      {
+        "h2": "Applying and renewing",
+        "body": [
+          "You apply through the Government of Canada at Canada.ca/dental. Once your eligibility is confirmed, Sun Life sends you a welcome package with your member card and your coverage start date.",
+          "Coverage must be renewed every year. Check the renewal dates on the Government of Canada website."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday.",
+          "See all our [[dental services in Pincourt|/en/services/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does AlloDent accept the Canadian Dental Care Plan?",
+        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your member card to your appointment."
+      },
+      {
+        "q": "Who qualifies for the Canadian Dental Care Plan?",
+        "a": "Canadian residents for tax purposes with no access to dental insurance and an adjusted family net income under $90,000, who have filed their tax return."
+      },
+      {
+        "q": "Will I have to pay anything?",
+        "a": "It depends on your family income and the treatment. Under $70,000 there is no co-payment, but charges can apply when a treatment costs more than the plan's fee or is not covered."
+      },
+      {
+        "q": "Can the clinic confirm my eligibility?",
+        "a": "No. Eligibility is confirmed by the federal government. Your Sun Life member card shows your coverage."
+      },
+      {
+        "q": "I lost my member card. What should I do?",
+        "a": "You can download a printable card from your Sun Life online account."
+      },
+      {
+        "q": "Does the plan cover implants or whitening?",
+        "a": "Whitening is not covered. Implants are usually not among covered services. Check with the plan."
+      },
+      {
+        "q": "Do I need to renew my coverage?",
+        "a": "Yes, every year. Renewal dates are posted at Canada.ca/dental."
+      }
+    ]
+  }
+}

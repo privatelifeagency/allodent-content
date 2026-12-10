@@ -1,0 +1,160 @@
+{
+  "page": "oral-cancer-screening",
+  "routes": {
+    "fr": "/fr/service/oral-cancer-screening/",
+    "en": "/en/service/oral-cancer-screening/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Dépistage du cancer de la bouche, Île-Perrot | AlloDent",
+      "description": "Service de dépistage du cancer de la bouche chez AlloDent, à Pincourt sur l'Île-Perrot. Un examen rapide de la bouche, de la langue et de la gorge."
+    },
+    "h1": "Service de dépistage du cancer de la bouche à l'Île-Perrot",
+    "intro": "Le dépistage du cancer de la bouche est un examen visuel et au toucher de votre bouche, de votre langue et de votre gorge. Chez AlloDent, à Pincourt, il fait partie de l'examen dentaire. Il sert à repérer tôt des changements à surveiller.",
+    "sections": [
+      {
+        "h2": "Comment se fait le dépistage",
+        "body": [
+          "Le dentiste regarde l'intérieur des joues, les gencives, le dessus et le dessous de la langue, le plancher de la bouche, le palais et le fond de la gorge.",
+          "Il palpe aussi le cou et la mâchoire pour sentir une bosse ou un ganglion enflé. L'examen ne fait pas mal et prend peu de temps."
+        ]
+      },
+      {
+        "h2": "Signes à surveiller entre deux visites",
+        "body": [
+          "Une plaie dans la bouche qui ne guérit pas après deux semaines.",
+          "Une tache blanche ou rouge sur la gencive, la langue ou les joues.",
+          "Une bosse, un épaississement ou une zone rugueuse.",
+          "De la difficulté à avaler ou à bouger la langue, ou un engourdissement inhabituel.",
+          "Si vous remarquez un de ces signes, prenez rendez-vous. La plupart du temps, ce n'est pas un cancer, mais il faut le faire vérifier."
+        ]
+      },
+      {
+        "h2": "Ce qui augmente le risque",
+        "body": [
+          "Le tabac sous toutes ses formes et la consommation d'alcool augmentent le risque. Certains types de virus du papillome humain (VPH) sont aussi liés aux cancers de la gorge. Une exposition au soleil sans protection augmente le risque de cancer de la lèvre."
+        ]
+      },
+      {
+        "h2": "Si le dentiste voit quelque chose",
+        "body": [
+          "Le dentiste vous explique ce qu'il a vu. Selon le cas, il peut vous demander de revenir pour revoir la zone, ou vous diriger vers un spécialiste pour une évaluation plus poussée.",
+          "Le dépistage se fait pendant votre [[service d'examen dentaire|/fr/service/general-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le dépistage du cancer de la bouche fait-il mal?",
+        "a": "Non. C'est un examen visuel et au toucher, sans douleur."
+      },
+      {
+        "q": "Combien de temps dure le dépistage?",
+        "a": "Quelques minutes. Il se fait pendant l'examen dentaire."
+      },
+      {
+        "q": "Qui devrait passer un dépistage?",
+        "a": "Tous les adultes. C'est encore plus important si vous fumez, si vous buvez de l'alcool régulièrement ou si vous avez plus de 40 ans."
+      },
+      {
+        "q": "Une plaie dans la bouche, est-ce grave?",
+        "a": "La plupart des plaies guérissent en une à deux semaines. Une plaie qui ne guérit pas après deux semaines doit être examinée par un dentiste."
+      },
+      {
+        "q": "Que se passe-t-il si le dentiste trouve une zone suspecte?",
+        "a": "Il vous explique ce qu'il voit, et peut vous demander de revenir ou vous diriger vers un spécialiste pour une évaluation."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Oral Cancer Screening in Pincourt | AlloDent",
+      "description": "Oral cancer screening at AlloDent in Pincourt, on Île-Perrot. A quick check of your mouth, tongue and throat during your dental checkup."
+    },
+    "h1": "Oral cancer screening service in Pincourt",
+    "intro": "Oral cancer screening is a visual and hands-on check of your mouth, tongue and throat. At AlloDent in Pincourt, it is part of your dental checkup. It helps spot changes early.",
+    "sections": [
+      {
+        "h2": "How the screening works",
+        "body": [
+          "The dentist looks at the inside of your cheeks, your gums, the top and underside of your tongue, the floor of your mouth, the roof of your mouth and the back of your throat.",
+          "They also feel your neck and jaw for a lump or swollen gland. It does not hurt and takes little time."
+        ]
+      },
+      {
+        "h2": "Signs to watch between visits",
+        "body": [
+          "A sore in your mouth that doesn't heal after two weeks.",
+          "A white or red patch on your gums, tongue or cheeks.",
+          "A lump, thickening or rough spot.",
+          "Trouble swallowing or moving your tongue, or unusual numbness.",
+          "If you notice one of these signs, book a visit. Most of the time it is not cancer, but it needs to be checked."
+        ]
+      },
+      {
+        "h2": "What raises the risk",
+        "body": [
+          "Tobacco in any form and alcohol use raise the risk. Some types of human papillomavirus (HPV) are also linked to throat cancers. Sun exposure without protection raises the risk of lip cancer."
+        ]
+      },
+      {
+        "h2": "If the dentist sees something",
+        "body": [
+          "The dentist explains what they saw. Depending on the case, they may ask you to come back so they can check the area again, or refer you to a specialist for a closer look.",
+          "Screening is done during our [[general dentistry service|/en/service/general-dentistry/]] checkup."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does oral cancer screening hurt?",
+        "a": "No. It is a visual and hands-on check with no pain."
+      },
+      {
+        "q": "How long does the screening take?",
+        "a": "A few minutes. It is done during your dental checkup."
+      },
+      {
+        "q": "Who should get screened?",
+        "a": "All adults. It matters even more if you smoke, drink alcohol regularly or are over 40."
+      },
+      {
+        "q": "Is a mouth sore serious?",
+        "a": "Most sores heal in one to two weeks. A sore that doesn't heal after two weeks should be checked by a dentist."
+      },
+      {
+        "q": "What happens if the dentist finds a suspicious area?",
+        "a": "They explain what they see, and may ask you to come back or refer you to a specialist for a closer look."
+      }
+    ]
+  }
+}

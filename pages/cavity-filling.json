@@ -1,0 +1,160 @@
+{
+  "page": "cavity-filling",
+  "routes": {
+    "fr": "/fr/service/cavity-filling/",
+    "en": "/en/service/cavity-filling/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'obturation dentaire à l'Île-Perrot | AlloDent",
+      "description": "Plombage dentaire (obturation) chez AlloDent, à Pincourt sur l'Île-Perrot. Réparer une carie avant qu'elle atteigne le nerf. Urgences le jour même."
+    },
+    "h1": "Service d'obturation (plombage) à l'Île-Perrot",
+    "intro": "Une obturation, aussi appelée plombage, répare une dent abîmée par une carie. Chez AlloDent, à Pincourt, nos dentistes traitent les caries tôt pour garder la dent solide et éviter un traitement plus long.",
+    "sections": [
+      {
+        "h2": "Les signes d'une carie",
+        "body": [
+          "Une sensibilité au froid, au chaud ou au sucré.",
+          "Une douleur quand vous mordez.",
+          "Un trou ou une tache foncée sur la dent.",
+          "De la nourriture qui reste coincée toujours au même endroit.",
+          "Une carie peut aussi ne donner aucun signe au début. C'est pourquoi l'[[examen dentaire|/fr/service/general-dentistry/]] régulier est important."
+        ]
+      },
+      {
+        "h2": "Comment se passe une obturation",
+        "body": [
+          "La zone est d'abord gelée avec une anesthésie locale. Le dentiste retire la partie de la dent atteinte par la carie, nettoie l'espace, puis le remplit avec un matériau d'obturation.",
+          "Le matériau est façonné pour redonner sa forme à la dent et pour que vos dents se rencontrent bien quand vous mordez."
+        ]
+      },
+      {
+        "h2": "Après l'obturation",
+        "body": [
+          "Attendez que l'effet de la gelure disparaisse avant de manger pour éviter de vous mordre la joue ou la langue.",
+          "Une légère sensibilité pendant quelques jours est normale. Si la douleur augmente ou si votre morsure semble inégale, appelez-nous."
+        ]
+      },
+      {
+        "h2": "Quand une obturation ne suffit pas",
+        "body": [
+          "Si la carie est très profonde et atteint le nerf, un [[service de traitement de canal|/fr/service/root-canal-treatment/]] peut être nécessaire. Si une grande partie de la dent est perdue, le dentiste peut recommander un [[service de couronne dentaire|/fr/service/dental-crowns/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'un plombage fait mal?",
+        "a": "La zone est gelée avant le traitement, donc vous ne devriez pas ressentir de douleur. Vous pouvez sentir une pression ou des vibrations."
+      },
+      {
+        "q": "Combien de temps dure un plombage?",
+        "a": "La durée dépend de la taille de la carie et du matériau. Le dentiste vérifie vos obturations à chaque examen."
+      },
+      {
+        "q": "Quand puis-je manger après une obturation?",
+        "a": "Attendez que la gelure soit partie pour éviter de vous mordre. Le dentiste vous donne les consignes selon le matériau utilisé."
+      },
+      {
+        "q": "Une carie peut-elle guérir toute seule?",
+        "a": "Non. Une carie qui a fait un trou dans la dent ne guérit pas. Elle doit être traitée par un dentiste."
+      },
+      {
+        "q": "Mon plombage est tombé. Que faire?",
+        "a": "Appelez la clinique. Évitez de mâcher de ce côté. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Cavity Filling in Pincourt | AlloDent Dental Clinic",
+      "description": "Cavity fillings at AlloDent in Pincourt, on Île-Perrot. Fix a cavity before it reaches the nerve. Same-day emergency appointments during opening hours."
+    },
+    "h1": "Cavity filling service in Pincourt",
+    "intro": "A filling repairs a tooth damaged by a cavity. At AlloDent in Pincourt, our dentists treat cavities early to keep the tooth strong and avoid longer treatment.",
+    "sections": [
+      {
+        "h2": "Signs of a cavity",
+        "body": [
+          "Sensitivity to cold, heat or sweets.",
+          "Pain when you bite.",
+          "A hole or a dark spot on the tooth.",
+          "Food that always gets stuck in the same spot.",
+          "A cavity can also give no signs at first. That is why regular [[checkups|/en/service/general-dentistry/]] matter."
+        ]
+      },
+      {
+        "h2": "How a filling works",
+        "body": [
+          "The area is first frozen with local anesthesia. The dentist removes the decayed part of the tooth, cleans the space, then fills it with filling material.",
+          "The material is shaped to restore the tooth and to make sure your teeth meet properly when you bite."
+        ]
+      },
+      {
+        "h2": "After your filling",
+        "body": [
+          "Wait until the freezing wears off before eating so you don't bite your cheek or tongue.",
+          "Mild sensitivity for a few days is normal. If the pain gets worse or your bite feels uneven, call us."
+        ]
+      },
+      {
+        "h2": "When a filling is not enough",
+        "body": [
+          "If the cavity is very deep and reaches the nerve, our [[root canal service|/en/service/root-canal-treatment/]] may be needed. If a large part of the tooth is lost, the dentist may recommend our [[dental crown service|/en/service/dental-crowns/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does getting a filling hurt?",
+        "a": "The area is frozen before treatment, so you should not feel pain. You may feel pressure or vibration."
+      },
+      {
+        "q": "How long does a filling last?",
+        "a": "It depends on the size of the cavity and the material. The dentist checks your fillings at every checkup."
+      },
+      {
+        "q": "When can I eat after a filling?",
+        "a": "Wait until the freezing wears off so you don't bite yourself. The dentist gives you instructions based on the material used."
+      },
+      {
+        "q": "Can a cavity heal on its own?",
+        "a": "No. A cavity that has made a hole in the tooth does not heal. It needs to be treated by a dentist."
+      },
+      {
+        "q": "My filling fell out. What should I do?",
+        "a": "Call the clinic and avoid chewing on that side. We offer same-day emergency appointments during opening hours."
+      }
+    ]
+  }
+}

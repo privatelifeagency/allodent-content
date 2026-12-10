@@ -1,0 +1,117 @@
+{
+  "page": "pincourt-qc",
+  "routes": {
+    "fr": "/fr/service-area/pincourt-qc/",
+    "en": "/en/service-area/pincourt-qc/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "fr": {
+    "meta": {
+      "title": "Clinique dentaire à Pincourt | AlloDent",
+      "description": "Clinique dentaire de quartier à Pincourt, sur l'Île-Perrot. Urgences le jour même, ouvert le soir, nouveaux patients bienvenus."
+    },
+    "h1": "Clinique dentaire à Pincourt",
+    "intro": "AlloDent est une clinique dentaire située au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Nos dentistes généralistes accueillent les nouveaux patients de tous les âges.",
+    "sections": [
+      {
+        "h2": "Comment venir à la clinique",
+        "body": [
+          "AlloDent est situé à Pincourt même, au 116, boulevard Cardinal-Léger. Pour les résidents de Pincourt, c'est la clinique dentaire de quartier, avec du stationnement sur place.",
+          "La gare exo Pincourt-Terrasse-Vaudreuil, sur la ligne Vaudreuil-Hudson, est aussi sur l'île, au nord de l'autoroute 20.",
+          "Le stationnement est sur place."
+        ]
+      },
+      {
+        "h2": "Pourquoi choisir AlloDent",
+        "body": [
+          "Pour les familles de Pincourt, avoir le dentiste à quelques minutes de la maison simplifie les rendez-vous des enfants et les visites d'urgence.",
+          "Rendez-vous d'urgence le jour même pendant nos heures d'ouverture.",
+          "Ouvert jusqu'à 20 h le mardi et le mercredi.",
+          "Participation au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]].",
+          "Une équipe qui parle français, anglais, espagnol et roumain."
+        ]
+      },
+      {
+        "h2": "Nos services",
+        "body": [
+          "Examens, nettoyages, urgences, obturations, traitements de canal, couronnes, extractions, prothèses, implants, blanchiment et plus. Voyez tous nos [[services dentaires à l'Île-Perrot|/fr/services/]], ou commencez par notre [[service d'urgence dentaire|/fr/service/emergency/]] si vous avez mal maintenant."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Où est la clinique dentaire AlloDent à Pincourt?",
+        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt. Le stationnement est sur place."
+      },
+      {
+        "q": "Quelles sont vos heures d'ouverture?",
+        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
+      },
+      {
+        "q": "Acceptez-vous les nouveaux patients?",
+        "a": "Oui. Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Pincourt Dental Clinic | AlloDent",
+      "description": "Neighbourhood dental clinic in Pincourt, on Île-Perrot. Same-day emergencies, evening hours, new patients welcome."
+    },
+    "h1": "Dental clinic in Pincourt",
+    "intro": "AlloDent is a dental clinic at 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Our general dentists welcome new patients of all ages.",
+    "sections": [
+      {
+        "h2": "Getting to the clinic",
+        "body": [
+          "AlloDent is right in Pincourt, at 116 Cardinal-Léger Blvd. For Pincourt residents, it is the neighbourhood dental clinic, with on-site parking.",
+          "Pincourt-Terrasse-Vaudreuil exo station, on the Vaudreuil-Hudson line, is also on the island, north of Highway 20.",
+          "Parking is on site."
+        ]
+      },
+      {
+        "h2": "Why choose AlloDent",
+        "body": [
+          "For Pincourt families, having the dentist a few minutes from home makes kids' appointments and emergency visits easier.",
+          "Same-day emergency appointments during opening hours.",
+          "Open until 8 p.m. on Tuesday and Wednesday.",
+          "We take part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]].",
+          "A team that speaks French, English, Spanish and Romanian."
+        ]
+      },
+      {
+        "h2": "Our services",
+        "body": [
+          "Checkups, cleanings, emergencies, fillings, root canals, crowns, extractions, dentures, implants, whitening and more. See all our [[dental services in Pincourt|/en/services/]], or start with our [[emergency dental service|/en/service/emergency/]] if you are in pain now."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where is AlloDent dental clinic in Pincourt?",
+        "a": "At 116 Cardinal-Léger Blvd in Pincourt. Parking is on site."
+      },
+      {
+        "q": "What are your opening hours?",
+        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+      },
+      {
+        "q": "Are you accepting new patients?",
+        "a": "Yes. New patients get a free electric toothbrush at their first visit."
+      }
+    ]
+  }
+}

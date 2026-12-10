@@ -1,0 +1,157 @@
+{
+  "page": "sedation-dentistry",
+  "routes": {
+    "fr": "/fr/service/sedation-dentistry/",
+    "en": "/en/service/sedation-dentistry/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de sédation dentaire à l'Île-Perrot | AlloDent",
+      "description": "Sédation dentaire chez AlloDent, à Pincourt sur l'Île-Perrot. Pour les patients anxieux : rester calme pendant les soins. Évaluation par le dentiste."
+    },
+    "h1": "Service de sédation dentaire à l'Île-Perrot",
+    "intro": "Vous avez peur du dentiste? Vous n'êtes pas seul. Chez AlloDent, à Pincourt, la sédation dentaire aide les patients anxieux à rester calmes pendant les soins. Le dentiste vous explique l'option offerte et si elle vous convient.",
+    "sections": [
+      {
+        "h2": "Pour qui",
+        "body": [
+          "Les patients qui ont peur du dentiste ou qui ont vécu une mauvaise expérience.",
+          "Les patients qui ont un réflexe nauséeux fort.",
+          "Les traitements plus longs, comme certaines extractions de dents de sagesse."
+        ]
+      },
+      {
+        "h2": "Comment se passe l'évaluation",
+        "body": [
+          "Le dentiste passe en revue votre santé générale, vos médicaments et vos allergies. Certaines conditions demandent des précautions ou rendent la sédation déconseillée.",
+          "Il vous explique comment se déroule la sédation, ce que vous allez ressentir et les consignes à suivre avant et après."
+        ]
+      },
+      {
+        "h2": "Le jour du traitement",
+        "body": [
+          "Suivez les consignes reçues pour les repas et les médicaments. Selon le type de sédation, vous pourriez devoir être accompagné et ne pas conduire après votre rendez-vous. Le dentiste vous le confirme à l'avance."
+        ]
+      },
+      {
+        "h2": "D'autres façons de vous aider",
+        "body": [
+          "Dites-nous ce qui vous fait peur. Expliquer chaque étape, convenir d'un signal pour faire une pause et prendre le temps qu'il faut aident déjà beaucoup.",
+          "La sédation peut accompagner un [[service d'extraction des dents de sagesse|/fr/service/wisdom-teeth-removal/]] ou d'autres soins. Voyez tous nos [[services dentaires à l'Île-Perrot|/fr/services/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Quel type de sédation offrez-vous?",
+        "a": "Appelez la clinique au 514 453-9810. Le dentiste vous explique l'option offerte et vérifie si elle vous convient."
+      },
+      {
+        "q": "Est-ce que je vais dormir?",
+        "a": "La sédation vise à vous détendre. Le dentiste vous explique ce que vous allez ressentir avec l'option offerte."
+      },
+      {
+        "q": "Puis-je conduire après une sédation?",
+        "a": "Selon le type de sédation, vous pourriez devoir être raccompagné. Le dentiste vous le confirme avant le rendez-vous."
+      },
+      {
+        "q": "La sédation est-elle sécuritaire?",
+        "a": "Le dentiste évalue votre santé avant de proposer une sédation et suit les règles qui l'encadrent. Posez-lui toutes vos questions."
+      },
+      {
+        "q": "J'ai peur du dentiste, mais je ne veux pas de sédation. Que faire?",
+        "a": "Dites-le-nous en prenant rendez-vous. Nous prenons le temps d'expliquer chaque étape et vous pouvez demander une pause à tout moment."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Sedation Dentistry in Pincourt | AlloDent Dental Clinic",
+      "description": "Sedation dentistry at AlloDent in Pincourt, on Île-Perrot. For nervous patients: stay calm during treatment. Assessment by the dentist first."
+    },
+    "h1": "Sedation dentistry service in Pincourt",
+    "intro": "Scared of the dentist? You are not alone. At AlloDent in Pincourt, sedation dentistry helps nervous patients stay calm during treatment. The dentist explains the option we offer and whether it fits you.",
+    "sections": [
+      {
+        "h2": "Who it is for",
+        "body": [
+          "Patients who are afraid of the dentist or had a bad experience.",
+          "Patients with a strong gag reflex.",
+          "Longer treatments, such as some wisdom teeth removals."
+        ]
+      },
+      {
+        "h2": "How the assessment works",
+        "body": [
+          "The dentist reviews your general health, medications and allergies. Some conditions need extra care or make sedation a poor choice.",
+          "They explain how the sedation works, what you will feel and the instructions to follow before and after."
+        ]
+      },
+      {
+        "h2": "On the day of treatment",
+        "body": [
+          "Follow the instructions you received about meals and medications. Depending on the type of sedation, you may need someone with you and may not be able to drive after your appointment. The dentist confirms this ahead of time."
+        ]
+      },
+      {
+        "h2": "Other ways we can help",
+        "body": [
+          "Tell us what scares you. Explaining each step, agreeing on a signal to pause and taking the time you need already help a lot.",
+          "Sedation can go with our [[wisdom teeth removal service|/en/service/wisdom-teeth-removal/]] or other care. See all our [[dental services in Pincourt|/en/services/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What type of sedation do you offer?",
+        "a": "Call the clinic at 514 453-9810. The dentist explains the option we offer and checks whether it fits you."
+      },
+      {
+        "q": "Will I be asleep?",
+        "a": "Sedation aims to relax you. The dentist explains what you will feel with the option we offer."
+      },
+      {
+        "q": "Can I drive after sedation?",
+        "a": "Depending on the type of sedation, you may need someone to drive you home. The dentist confirms this before your appointment."
+      },
+      {
+        "q": "Is sedation safe?",
+        "a": "The dentist assesses your health before suggesting sedation and follows the rules that govern it. Ask all your questions."
+      },
+      {
+        "q": "I'm scared of the dentist but don't want sedation. What can I do?",
+        "a": "Tell us when you book. We take the time to explain each step, and you can ask for a break at any time."
+      }
+    ]
+  },
+  "_pending": "Sedation type is unknown. Once the clinic confirms (nitrous oxide, oral or IV), update the FAQ 'What type of sedation do you offer?' and the 'On the day' section."
+}

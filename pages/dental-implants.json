@@ -1,0 +1,162 @@
+{
+  "page": "dental-implants",
+  "routes": {
+    "fr": "/fr/service/dental-implants/",
+    "en": "/en/service/dental-implants/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service d'implant dentaire à l'Île-Perrot | AlloDent",
+      "description": "Implant dentaire chez AlloDent, à Pincourt sur l'Île-Perrot. Remplacer une dent manquante par une racine artificielle et une couronne. Évaluation."
+    },
+    "h1": "Service d'implant dentaire à l'Île-Perrot",
+    "intro": "Un implant dentaire remplace la racine d'une dent manquante. Une couronne est ensuite fixée dessus pour remplacer la dent visible. Chez AlloDent, à Pincourt, le dentiste évalue d'abord si l'implant est une bonne option pour vous.",
+    "sections": [
+      {
+        "h2": "Ce qu'est un implant dentaire",
+        "body": [
+          "L'implant est une petite vis, souvent en titane, placée dans l'os de la mâchoire. Avec le temps, l'os se soude autour de l'implant.",
+          "On y fixe ensuite une couronne, un pont ou une prothèse. L'implant ne touche pas aux dents voisines, contrairement à un pont classique."
+        ]
+      },
+      {
+        "h2": "Qui peut recevoir un implant",
+        "body": [
+          "Il faut assez d'os pour tenir l'implant et des gencives en santé. Le dentiste vérifie aussi votre santé générale : le tabac et certaines maladies mal contrôlées, comme le diabète, peuvent nuire à la guérison.",
+          "S'il manque de l'os, d'autres étapes ou une autre option peuvent être proposées."
+        ]
+      },
+      {
+        "h2": "Les étapes du traitement",
+        "body": [
+          "Évaluation : examen, radiographies et explication des options, des étapes et des coûts.",
+          "Pose de l'implant : sous anesthésie locale.",
+          "Guérison : l'os se soude à l'implant, ce qui prend habituellement quelques mois.",
+          "Couronne : une fois l'implant stable, la couronne est fixée. Voyez notre [[service de couronne dentaire|/fr/service/dental-crowns/]].",
+          "Les soins sont offerts par des dentistes généralistes. Selon votre cas, certaines étapes peuvent être faites par un spécialiste."
+        ]
+      },
+      {
+        "h2": "Implant, pont ou prothèse?",
+        "body": [
+          "Chaque option a ses avantages. Le dentiste compare avec vous l'implant, le pont et la [[prothèse dentaire|/fr/service/dentures/]] selon votre bouche, votre budget et vos priorités.",
+          "Brossez et passez la soie autour de l'implant comme une dent naturelle. Les examens réguliers permettent de vérifier la gencive autour."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce que la pose d'un implant fait mal?",
+        "a": "Elle se fait sous anesthésie locale. Un inconfort et une enflure pendant quelques jours après sont possibles."
+      },
+      {
+        "q": "Combien de temps prend le traitement?",
+        "a": "Plusieurs mois en tout, surtout à cause du temps de guérison de l'os. Le dentiste vous donne un calendrier pour votre cas."
+      },
+      {
+        "q": "Combien coûte un implant dentaire?",
+        "a": "Le coût dépend de votre cas, du nombre d'implants et des étapes nécessaires. Le dentiste vous remet une estimation après l'évaluation."
+      },
+      {
+        "q": "Un implant dure-t-il toute la vie?",
+        "a": "Un implant bien entretenu peut durer très longtemps, mais aucun traitement ne dure garanti à vie. Le soin à la maison et les examens comptent beaucoup."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il les implants?",
+        "a": "Les implants ne font habituellement pas partie des services couverts par le régime. Vérifiez votre couverture auprès du régime."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Dental Implants in Pincourt | AlloDent Dental Clinic",
+      "description": "Dental implants at AlloDent in Pincourt, on Île-Perrot. Replace a missing tooth with an artificial root and a crown. Start with an assessment."
+    },
+    "h1": "Dental implants service in Pincourt",
+    "intro": "A dental implant replaces the root of a missing tooth. A crown is then attached to it to replace the visible tooth. At AlloDent in Pincourt, the dentist first checks whether an implant is a good option for you.",
+    "sections": [
+      {
+        "h2": "What a dental implant is",
+        "body": [
+          "The implant is a small screw, often made of titanium, placed in the jawbone. Over time, the bone fuses around it.",
+          "A crown, bridge or denture is then attached to it. An implant does not touch nearby teeth, unlike a traditional bridge."
+        ]
+      },
+      {
+        "h2": "Who can get an implant",
+        "body": [
+          "You need enough bone to hold the implant and healthy gums. The dentist also checks your general health: smoking and some poorly controlled conditions, such as diabetes, can slow healing.",
+          "If there is not enough bone, other steps or another option may be suggested."
+        ]
+      },
+      {
+        "h2": "Treatment steps",
+        "body": [
+          "Assessment: exam, X-rays and an explanation of options, steps and costs.",
+          "Implant placement: under local anesthesia.",
+          "Healing: the bone fuses to the implant, which usually takes a few months.",
+          "Crown: once the implant is stable, the crown is attached. See our [[dental crown service|/en/service/dental-crowns/]].",
+          "Care is provided by general dentists. Depending on your case, some steps may be done by a specialist."
+        ]
+      },
+      {
+        "h2": "Implant, bridge or denture?",
+        "body": [
+          "Each option has its pros. The dentist compares the implant, bridge and [[dentures|/en/service/dentures/]] with you based on your mouth, budget and priorities.",
+          "Brush and floss around the implant like a natural tooth. Regular checkups let us check the gum around it."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does getting an implant hurt?",
+        "a": "It is done under local anesthesia. Some discomfort and swelling for a few days afterward are possible."
+      },
+      {
+        "q": "How long does treatment take?",
+        "a": "Several months in total, mostly because of bone healing time. The dentist gives you a timeline for your case."
+      },
+      {
+        "q": "How much does a dental implant cost?",
+        "a": "The cost depends on your case, the number of implants and the steps needed. The dentist gives you an estimate after the assessment."
+      },
+      {
+        "q": "Does an implant last a lifetime?",
+        "a": "A well cared for implant can last a very long time, but no treatment is guaranteed for life. Home care and checkups matter a lot."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover implants?",
+        "a": "Implants are usually not among the services covered by the plan. Check your coverage with the plan."
+      }
+    ]
+  }
+}

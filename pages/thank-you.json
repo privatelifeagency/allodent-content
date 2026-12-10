@@ -1,0 +1,44 @@
+{
+  "page": "thank-you",
+  "routes": {
+    "fr": "/fr/thank-you/",
+    "en": "/en/thank-you/"
+  },
+  "robots": "noindex,nofollow",
+  "fr": {
+    "meta": {
+      "title": "Merci | AlloDent",
+      "description": "Votre demande a bien été envoyée à AlloDent."
+    },
+    "h1": "Merci, votre demande est envoyée",
+    "intro": "Nous vous rappelons pour fixer l'heure de votre rendez-vous. Pour une urgence dentaire, appelez directement la clinique au 514 453-9810.",
+    "sections": [
+      {
+        "h2": "Pendant que vous attendez",
+        "body": [
+          "Préparez la liste de vos médicaments et les renseignements de votre assurance dentaire ou votre carte du [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]].",
+          "[[Retour à l'accueil|/fr/]]"
+        ]
+      }
+    ],
+    "faq": []
+  },
+  "en": {
+    "meta": {
+      "title": "Thank You | AlloDent",
+      "description": "Your request was sent to AlloDent."
+    },
+    "h1": "Thank you, your request was sent",
+    "intro": "We will call you back to set your appointment time. For a dental emergency, call the clinic directly at 514 453-9810.",
+    "sections": [
+      {
+        "h2": "While you wait",
+        "body": [
+          "Get your list of medications ready, along with your dental insurance details or your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] card.",
+          "[[Back to home|/en/]]"
+        ]
+      }
+    ],
+    "faq": []
+  }
+}

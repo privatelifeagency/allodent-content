@@ -1,0 +1,149 @@
+{
+  "page": "contact",
+  "routes": {
+    "fr": "/fr/contact/",
+    "en": "/en/contact/"
+  },
+  "components": {
+    "form": "Same LiFet form as the current site (survey widget g2Qkthm5GJMjUt7xM8PZ)",
+    "map": "Google Maps embed of the clinic address from site.json",
+    "hours": "Hours table from site.json"
+  },
+  "reviewedBy": "site.json#reviewedBy",
+  "fr": {
+    "meta": {
+      "title": "Contact et rendez-vous | AlloDent, dentiste à Pincourt",
+      "description": "Prenez rendez-vous chez AlloDent au 116, boulevard Cardinal-Léger, à Pincourt. Appelez le 514 453-9810. Ouvert le soir le mardi et le mercredi."
+    },
+    "h1": "Prendre rendez-vous chez AlloDent à Pincourt",
+    "intro": "Pour prendre rendez-vous, appelez-nous au 514 453-9810 ou remplissez le formulaire ci-dessous. Nous acceptons les nouveaux patients de tous les âges et nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture.",
+    "sections": [
+      {
+        "h2": "Adresse et téléphone",
+        "body": [
+          "AlloDent, 116, boulevard Cardinal-Léger, Pincourt (Québec) J7W 3Y5.",
+          "Téléphone : 514 453-9810.",
+          "Le stationnement est sur place."
+        ]
+      },
+      {
+        "h2": "Heures d'ouverture",
+        "body": [
+          "Lundi : 9 h à 15 h.",
+          "Mardi : 8 h à 20 h.",
+          "Mercredi : 8 h à 20 h.",
+          "Jeudi : 8 h à 17 h.",
+          "Vendredi : 8 h à 16 h 30.",
+          "Samedi et dimanche : fermé."
+        ]
+      },
+      {
+        "h2": "Demander un rendez-vous en ligne",
+        "body": [
+          "Remplissez le formulaire avec votre nom, votre numéro de téléphone et la raison de votre visite. Nous vous rappelons pour fixer l'heure qui vous convient.",
+          "Pour une urgence dentaire, appelez plutôt la clinique directement. C'est le moyen le plus rapide d'obtenir un rendez-vous le jour même."
+        ]
+      },
+      {
+        "h2": "Urgence dentaire quand la clinique est fermée",
+        "body": [
+          "Composez le 811 pour joindre Info-Santé et obtenir un conseil. Si une enflure gêne votre respiration ou votre déglutition, allez à l'urgence de l'hôpital ou composez le 911. Pour plus de détails, lisez notre page sur le [[service d'urgence dentaire|/fr/service/emergency/]]."
+        ]
+      },
+      {
+        "h2": "Quoi apporter à votre premier rendez-vous",
+        "body": [
+          "La liste de vos médicaments.",
+          "Les renseignements de votre assurance dentaire, si vous en avez une.",
+          "Votre carte de membre du [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]], si vous y êtes inscrit."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Comment prendre rendez-vous chez AlloDent?",
+        "a": "Appelez la clinique au 514 453-9810 ou remplissez le formulaire de cette page. Nous vous rappelons pour fixer l'heure."
+      },
+      {
+        "q": "Quel est le moyen le plus rapide pour une urgence?",
+        "a": "Appelez directement la clinique au 514 453-9810 le plus tôt possible dans la journée. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
+      },
+      {
+        "q": "Êtes-vous ouverts la fin de semaine?",
+        "a": "Non. La clinique est fermée le samedi et le dimanche. Elle est ouverte jusqu'à 20 h le mardi et le mercredi."
+      },
+      {
+        "q": "Où se trouve la clinique?",
+        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Contact and Booking | AlloDent, Dentist in Pincourt",
+      "description": "Book at AlloDent, 116 Cardinal-Léger Blvd in Pincourt. Call 514 453-9810. Open until 8 p.m. on Tuesday and Wednesday."
+    },
+    "h1": "Book an appointment at AlloDent in Pincourt",
+    "intro": "To book, call us at 514 453-9810 or fill out the form below. We accept new patients of all ages and offer same-day emergency appointments during our opening hours.",
+    "sections": [
+      {
+        "h2": "Address and phone",
+        "body": [
+          "AlloDent, 116 Cardinal-Léger Blvd, Pincourt, QC J7W 3Y5.",
+          "Phone: 514 453-9810.",
+          "Parking is on site."
+        ]
+      },
+      {
+        "h2": "Opening hours",
+        "body": [
+          "Monday: 9 a.m. to 3 p.m.",
+          "Tuesday: 8 a.m. to 8 p.m.",
+          "Wednesday: 8 a.m. to 8 p.m.",
+          "Thursday: 8 a.m. to 5 p.m.",
+          "Friday: 8 a.m. to 4:30 p.m.",
+          "Saturday and Sunday: closed."
+        ]
+      },
+      {
+        "h2": "Request an appointment online",
+        "body": [
+          "Fill out the form with your name, phone number and the reason for your visit. We call you back to set a time that works for you.",
+          "For a dental emergency, call the clinic directly instead. It is the fastest way to get a same-day appointment."
+        ]
+      },
+      {
+        "h2": "Dental emergency when the clinic is closed",
+        "body": [
+          "Call Info-Santé at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. For more details, read our [[emergency dental service|/en/service/emergency/]] page."
+        ]
+      },
+      {
+        "h2": "What to bring to your first appointment",
+        "body": [
+          "A list of your medications.",
+          "Your dental insurance details, if you have coverage.",
+          "Your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] member card, if you are enrolled."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How do I book an appointment at AlloDent?",
+        "a": "Call the clinic at 514 453-9810 or fill out the form on this page. We call you back to set a time."
+      },
+      {
+        "q": "What is the fastest way to get seen for an emergency?",
+        "a": "Call the clinic directly at 514 453-9810 as early in the day as you can. We offer same-day emergency appointments during our opening hours."
+      },
+      {
+        "q": "Are you open on weekends?",
+        "a": "No. The clinic is closed on Saturday and Sunday. It is open until 8 p.m. on Tuesday and Wednesday."
+      },
+      {
+        "q": "Where is the clinic?",
+        "a": "At 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Parking is on site."
+      }
+    ]
+  }
+}

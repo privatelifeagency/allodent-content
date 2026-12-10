@@ -1,0 +1,163 @@
+{
+  "page": "about-us",
+  "routes": {
+    "fr": "/fr/about-us/",
+    "en": "/en/about-us/"
+  },
+  "images": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "fr": {
+    "meta": {
+      "title": "À propos d'AlloDent | Clinique dentaire à Pincourt",
+      "description": "Clinique dentaire de quartier à Pincourt depuis plus de 40 ans. Trois dentistes généralistes, une équipe qui parle quatre langues, soins pour toute la famille."
+    },
+    "h1": "À propos de la clinique dentaire AlloDent",
+    "intro": "AlloDent est une clinique dentaire de quartier située au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Depuis plus de 40 ans, la clinique soigne les familles de l'île. Aujourd'hui, trois dentistes généralistes y reçoivent les enfants, les adultes et les aînés.",
+    "sections": [
+      {
+        "h2": "Nos dentistes",
+        "body": [
+          "La Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene sont dentistes généralistes. Elles offrent les soins de tous les jours, comme l'examen, le nettoyage et l'obturation, ainsi que des traitements comme le traitement de canal, la couronne, la prothèse dentaire et l'implant dentaire.",
+          "Les soins sont offerts par des dentistes généralistes. Quand un cas demande un spécialiste, nous vous le disons et nous vous expliquons la suite."
+        ]
+      },
+      {
+        "h2": "Notre façon de soigner",
+        "body": [
+          "Avant chaque traitement, nous vous montrons ce que nous avons vu, nous vous expliquons ce que nous proposons et pourquoi, et nous répondons à vos questions. Vous décidez ensuite, sans pression.",
+          "Si vous avez peur du dentiste, dites-le-nous au moment de prendre rendez-vous. Nous prenons le temps qu'il faut, et nous pouvons vous parler du [[service de sédation dentaire|/fr/service/sedation-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Une équipe qui parle votre langue",
+        "body": [
+          "Notre équipe parle français, anglais, espagnol et roumain. Vous pouvez poser vos questions et comprendre votre plan de soins dans la langue où vous êtes le plus à l'aise."
+        ]
+      },
+      {
+        "h2": "Une clinique pensée pour les familles",
+        "body": [
+          "Les enfants ont un coin de jeu dans la salle d'attente, ce qui aide quand toute la famille vient le même jour. Le stationnement est sur place.",
+          "La clinique est ouverte jusqu'à 20 h le mardi et le mercredi, pour les parents et les travailleurs qui ne peuvent pas venir pendant la journée. Voyez tous nos soins pour les enfants et les parents sur la page du [[service de dentisterie familiale|/fr/service/family-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Accessible à tous",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre à votre rendez-vous.",
+          "Nous acceptons les nouveaux patients de tous les âges. Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+        ]
+      },
+      {
+        "h2": "Venir à la clinique",
+        "body": [
+          "La clinique est au cœur de l'Île-Perrot, à Pincourt. Elle est facile d'accès depuis L'Île-Perrot, Notre-Dame-de-l'Île-Perrot, Terrasse-Vaudreuil, Vaudreuil-Dorion et l'Ouest-de-l'Île.",
+          "Pour l'adresse, les heures et le formulaire de rendez-vous, visitez notre [[page de contact|/fr/contact/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Depuis quand la clinique existe-t-elle?",
+        "a": "La clinique soigne les familles de Pincourt et de l'Île-Perrot depuis plus de 40 ans."
+      },
+      {
+        "q": "Qui sont les dentistes d'AlloDent?",
+        "a": "La Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene. Ce sont des dentistes généralistes."
+      },
+      {
+        "q": "Quelles langues parle votre équipe?",
+        "a": "Français, anglais, espagnol et roumain."
+      },
+      {
+        "q": "Est-ce que la clinique convient aux enfants?",
+        "a": "Oui. Nos dentistes soignent toute la famille et un coin de jeu attend les enfants dans la salle d'attente."
+      },
+      {
+        "q": "J'ai peur du dentiste. Que puis-je faire?",
+        "a": "Dites-le-nous quand vous prenez rendez-vous. Nous prenons le temps de tout expliquer avant de commencer, et nous pouvons vous parler de nos options de sédation dentaire."
+      },
+      {
+        "q": "Y a-t-il du stationnement?",
+        "a": "Oui. Le stationnement est sur place."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "About AlloDent | Dental Clinic in Pincourt",
+      "description": "A neighbourhood dental clinic in Pincourt for over 40 years. Three general dentists, a team that speaks four languages, care for the whole family."
+    },
+    "h1": "About AlloDent Dental Clinic",
+    "intro": "AlloDent is a neighbourhood dental clinic at 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. The clinic has cared for families on the island for over 40 years. Today, three general dentists see kids, adults and seniors here.",
+    "sections": [
+      {
+        "h2": "Our dentists",
+        "body": [
+          "Dr. Nicoletta Dolea, Dr. Yasmine Bouferguene and Dr. Sabrina Bouferguene are general dentists. They provide everyday care such as checkups, cleanings and fillings, as well as treatments like root canals, crowns, dentures and dental implants.",
+          "Care is provided by general dentists. When a case needs a specialist, we tell you and explain the next steps."
+        ]
+      },
+      {
+        "h2": "How we care for you",
+        "body": [
+          "Before any treatment, we show you what we found, explain what we suggest and why, and answer your questions. Then you decide, with no pressure.",
+          "If you are nervous about the dentist, tell us when you book. We take the time you need, and we can talk to you about our [[sedation dentistry service|/en/service/sedation-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "A team that speaks your language",
+        "body": [
+          "Our team speaks French, English, Spanish and Romanian. You can ask your questions and understand your care plan in the language you are most comfortable with."
+        ]
+      },
+      {
+        "h2": "A clinic built for families",
+        "body": [
+          "Kids have a play area in the waiting room, which helps when the whole family comes on the same day. Parking is on site.",
+          "The clinic is open until 8 p.m. on Tuesday and Wednesday, for parents and workers who cannot come during the day. See all our care for kids and parents on our [[family dentistry service|/en/service/family-dentistry/]] page."
+        ]
+      },
+      {
+        "h2": "Care that is open to everyone",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card to your appointment.",
+          "We accept new patients of all ages. New patients get a free electric toothbrush at their first visit."
+        ]
+      },
+      {
+        "h2": "Getting to the clinic",
+        "body": [
+          "The clinic is in the middle of Île-Perrot, in Pincourt. It is easy to reach from L'Île-Perrot, Notre-Dame-de-l'Île-Perrot, Terrasse-Vaudreuil, Vaudreuil-Dorion and the West Island.",
+          "For the address, hours and booking form, visit our [[contact page|/en/contact/]]."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How long has the clinic been open?",
+        "a": "The clinic has cared for families in Pincourt and on Île-Perrot for over 40 years."
+      },
+      {
+        "q": "Who are the dentists at AlloDent?",
+        "a": "Dr. Nicoletta Dolea, Dr. Yasmine Bouferguene and Dr. Sabrina Bouferguene. They are general dentists."
+      },
+      {
+        "q": "What languages does your team speak?",
+        "a": "French, English, Spanish and Romanian."
+      },
+      {
+        "q": "Is the clinic good for kids?",
+        "a": "Yes. Our dentists care for the whole family, and there is a play area for kids in the waiting room."
+      },
+      {
+        "q": "I am scared of the dentist. What can I do?",
+        "a": "Tell us when you book. We take the time to explain everything before we start, and we can talk to you about our sedation dentistry options."
+      },
+      {
+        "q": "Is there parking?",
+        "a": "Yes. Parking is on site."
+      }
+    ]
+  }
+}

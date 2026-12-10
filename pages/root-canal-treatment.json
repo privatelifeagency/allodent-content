@@ -1,0 +1,162 @@
+{
+  "page": "root-canal-treatment",
+  "routes": {
+    "fr": "/fr/service/root-canal-treatment/",
+    "en": "/en/service/root-canal-treatment/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de traitement de canal à l'Île-Perrot | AlloDent",
+      "description": "Traitement de canal chez AlloDent, à Pincourt sur l'Île-Perrot. Soigner une dent infectée pour la garder au lieu de l'extraire. Urgences le jour même."
+    },
+    "h1": "Service de traitement de canal à l'Île-Perrot",
+    "intro": "Un traitement de canal soigne l'intérieur d'une dent quand le nerf est infecté ou très enflammé. Chez AlloDent, à Pincourt, il permet souvent de garder votre dent au lieu de l'extraire.",
+    "sections": [
+      {
+        "h2": "Les signes qu'un traitement de canal peut être nécessaire",
+        "body": [
+          "Une douleur forte ou qui pulse, parfois la nuit.",
+          "Une sensibilité au chaud ou au froid qui dure après que l'aliment est parti.",
+          "Une gencive enflée ou un petit bouton sur la gencive près de la dent.",
+          "Une dent qui fonce.",
+          "Seul un examen et une radiographie permettent de confirmer le besoin."
+        ]
+      },
+      {
+        "h2": "Comment se passe un traitement de canal",
+        "body": [
+          "La dent est gelée avec une anesthésie locale. Le dentiste fait une petite ouverture dans la dent, retire le nerf infecté, nettoie et désinfecte les canaux, puis les remplit et les scelle.",
+          "Selon la dent et l'infection, le traitement peut demander une ou plusieurs visites."
+        ]
+      },
+      {
+        "h2": "Après le traitement",
+        "body": [
+          "La dent peut être sensible quelques jours. Un analgésique en vente libre aide habituellement, selon les indications de l'emballage.",
+          "Une dent traitée de canal devient plus fragile. Le dentiste recommande souvent une couronne pour la protéger. Voyez notre [[service de couronne dentaire|/fr/service/dental-crowns/]]."
+        ]
+      },
+      {
+        "h2": "Traitement de canal ou extraction?",
+        "body": [
+          "Garder sa dent naturelle aide à mâcher normalement et évite que les dents voisines bougent. Quand la dent ne peut pas être sauvée, le dentiste vous parle du [[service d'extraction de dent|/fr/service/extractions/]] et des options pour la remplacer.",
+          "Les soins sont offerts par des dentistes généralistes. Pour un cas complexe, le dentiste peut vous diriger vers un endodontiste."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Est-ce qu'un traitement de canal fait mal?",
+        "a": "La dent est gelée, donc le traitement ressemble à une obturation. Il soulage souvent la douleur causée par l'infection."
+      },
+      {
+        "q": "Combien de visites faut-il?",
+        "a": "Une ou plusieurs, selon la dent et l'infection. Le dentiste vous le dit après l'examen."
+      },
+      {
+        "q": "Faut-il une couronne après un traitement de canal?",
+        "a": "Souvent, surtout pour les dents du fond, car la dent devient plus fragile. Le dentiste vous conseille selon votre cas."
+      },
+      {
+        "q": "Puis-je attendre si la douleur est partie?",
+        "a": "Une douleur qui disparaît ne veut pas dire que l'infection est partie. Faites examiner la dent."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il le traitement de canal?",
+        "a": "Le traitement de canal fait partie des services du régime, selon ses règles. Certains cas demandent une approbation avant le traitement."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Root Canal in Pincourt | AlloDent Dental Clinic",
+      "description": "Root canal treatment at AlloDent in Pincourt, on Île-Perrot. Treat an infected tooth so you can keep it instead of removing it. Same-day emergencies."
+    },
+    "h1": "Root canal service in Pincourt",
+    "intro": "A root canal treats the inside of a tooth when the nerve is infected or badly inflamed. At AlloDent in Pincourt, it often lets you keep your tooth instead of removing it.",
+    "sections": [
+      {
+        "h2": "Signs you may need a root canal",
+        "body": [
+          "Strong or throbbing pain, sometimes at night.",
+          "Sensitivity to hot or cold that lingers after the food is gone.",
+          "A swollen gum or a small bump on the gum near the tooth.",
+          "A tooth that turns darker.",
+          "Only an exam and an X-ray can confirm it."
+        ]
+      },
+      {
+        "h2": "How a root canal works",
+        "body": [
+          "The tooth is frozen with local anesthesia. The dentist makes a small opening in the tooth, removes the infected nerve, cleans and disinfects the canals, then fills and seals them.",
+          "Depending on the tooth and the infection, treatment may take one or more visits."
+        ]
+      },
+      {
+        "h2": "After treatment",
+        "body": [
+          "The tooth may be tender for a few days. An over-the-counter pain reliever usually helps, following the package directions.",
+          "A tooth with a root canal becomes more fragile. The dentist often recommends a crown to protect it. See our [[dental crown service|/en/service/dental-crowns/]]."
+        ]
+      },
+      {
+        "h2": "Root canal or extraction?",
+        "body": [
+          "Keeping your natural tooth helps you chew normally and stops nearby teeth from shifting. When a tooth can't be saved, the dentist talks to you about our [[tooth extraction service|/en/service/extractions/]] and options to replace it.",
+          "Care is provided by general dentists. For a complex case, the dentist may refer you to an endodontist."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a root canal hurt?",
+        "a": "The tooth is frozen, so treatment feels much like a filling. It often relieves the pain caused by the infection."
+      },
+      {
+        "q": "How many visits does it take?",
+        "a": "One or more, depending on the tooth and the infection. The dentist tells you after the exam."
+      },
+      {
+        "q": "Do I need a crown after a root canal?",
+        "a": "Often, especially for back teeth, because the tooth becomes more fragile. The dentist advises you based on your case."
+      },
+      {
+        "q": "Can I wait if the pain is gone?",
+        "a": "Pain that goes away does not mean the infection is gone. Have the tooth checked."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover root canals?",
+        "a": "Root canals are part of the plan's services, under its rules. Some cases need approval before treatment."
+      }
+    ]
+  }
+}

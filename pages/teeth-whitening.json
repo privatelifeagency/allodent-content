@@ -1,0 +1,156 @@
+{
+  "page": "teeth-whitening",
+  "routes": {
+    "fr": "/fr/service/teeth-whitening/",
+    "en": "/en/service/teeth-whitening/"
+  },
+  "image": null,
+  "reviewedBy": "site.json#reviewedBy",
+  "legalNote": "site.json#legalNote",
+  "fr": {
+    "meta": {
+      "title": "Service de blanchiment des dents à l'Île-Perrot | AlloDent",
+      "description": "Blanchiment des dents chez AlloDent, à Pincourt sur l'Île-Perrot. Examen d'abord, puis un blanchiment adapté à vos dents et à votre sensibilité."
+    },
+    "h1": "Service de blanchiment des dents à l'Île-Perrot",
+    "intro": "Le café, le thé, le vin, le tabac et le temps foncent la couleur des dents. Chez AlloDent, à Pincourt, le dentiste vérifie d'abord la santé de vos dents et de vos gencives, puis vous propose un blanchiment adapté.",
+    "sections": [
+      {
+        "h2": "Pourquoi passer par un dentiste",
+        "body": [
+          "Une dent foncée peut avoir une cause qui demande un traitement, comme une carie ou un nerf abîmé. L'examen permet de le savoir avant de blanchir.",
+          "Le dentiste choisit un produit et une concentration adaptés à vos dents, et protège vos gencives pendant le traitement."
+        ]
+      },
+      {
+        "h2": "Ce que le blanchiment peut faire",
+        "body": [
+          "Le blanchiment éclaircit l'émail naturel. Le résultat varie d'une personne à l'autre selon la couleur de départ et le type de taches.",
+          "Il ne change pas la couleur des plombages, des couronnes ou des facettes. Si vous en avez sur les dents d'en avant, parlez-en au dentiste avant de commencer."
+        ]
+      },
+      {
+        "h2": "La sensibilité",
+        "body": [
+          "Une sensibilité temporaire au froid est fréquente pendant et juste après le blanchiment. Elle disparaît habituellement en quelques jours.",
+          "Si vos dents sont déjà sensibles, dites-le. Le dentiste peut ajuster le traitement."
+        ]
+      },
+      {
+        "h2": "Garder le résultat",
+        "body": [
+          "Limitez le café, le thé, le vin rouge et le tabac, ou rincez-vous la bouche après. Un [[service de nettoyage dentaire|/fr/service/teeth-cleaning/]] régulier aide aussi à enlever les taches de surface.",
+          "Pour changer la forme ou corriger de petits défauts, voyez notre [[service de dentisterie esthétique|/fr/service/cosmetic-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Coût et Régime canadien de soins dentaires",
+        "body": [
+          "AlloDent participe au [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y êtes inscrit, apportez votre carte de membre. La couverture dépend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Le coût dépend de votre cas. Le dentiste vous explique le plan de traitement et ses coûts avant de commencer."
+        ]
+      },
+      {
+        "h2": "Prendre rendez-vous",
+        "body": [
+          "Pour prendre rendez-vous, appelez la clinique au 514 453-9810 ou remplissez le formulaire de notre [[page de contact|/fr/contact/]]. AlloDent est au 116, boulevard Cardinal-Léger, à Pincourt, et ouvre jusqu'à 20 h le mardi et le mercredi."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Le blanchiment abîme-t-il les dents?",
+        "a": "Fait sous la supervision d'un dentiste, avec le bon produit, le blanchiment est considéré sécuritaire pour l'émail. Une sensibilité temporaire est possible."
+      },
+      {
+        "q": "Combien de temps dure le résultat?",
+        "a": "Le résultat varie selon vos habitudes. Le café, le thé, le vin et le tabac le font pâlir plus vite."
+      },
+      {
+        "q": "Peut-on blanchir les couronnes et les plombages?",
+        "a": "Non. Le blanchiment n'agit que sur l'émail naturel. Le dentiste vous explique les options si vous avez des restaurations visibles."
+      },
+      {
+        "q": "Le blanchiment est-il pour tout le monde?",
+        "a": "Non. Il peut être déconseillé pendant la grossesse, en cas de caries non traitées ou de gencives malades. L'examen le confirme."
+      },
+      {
+        "q": "Le Régime canadien de soins dentaires couvre-t-il le blanchiment?",
+        "a": "Non. Le blanchiment est un soin esthétique qui n'est habituellement pas couvert par le régime."
+      }
+    ]
+  },
+  "en": {
+    "meta": {
+      "title": "Teeth Whitening in Pincourt | AlloDent Dental Clinic",
+      "description": "Teeth whitening at AlloDent in Pincourt, on Île-Perrot. A checkup first, then whitening suited to your teeth and your sensitivity."
+    },
+    "h1": "Teeth whitening service in Pincourt",
+    "intro": "Coffee, tea, wine, tobacco and time darken teeth. At AlloDent in Pincourt, the dentist first checks the health of your teeth and gums, then suggests whitening that suits you.",
+    "sections": [
+      {
+        "h2": "Why see a dentist for whitening",
+        "body": [
+          "A dark tooth can have a cause that needs treatment, such as a cavity or a damaged nerve. A checkup tells you before you whiten.",
+          "The dentist chooses a product and strength suited to your teeth and protects your gums during treatment."
+        ]
+      },
+      {
+        "h2": "What whitening can do",
+        "body": [
+          "Whitening lightens natural enamel. Results vary from person to person depending on your starting shade and the type of stains.",
+          "It does not change the colour of fillings, crowns or veneers. If you have any on your front teeth, talk to the dentist before you start."
+        ]
+      },
+      {
+        "h2": "Sensitivity",
+        "body": [
+          "Temporary sensitivity to cold is common during and right after whitening. It usually goes away in a few days.",
+          "If your teeth are already sensitive, tell us. The dentist can adjust the treatment."
+        ]
+      },
+      {
+        "h2": "Keeping your results",
+        "body": [
+          "Limit coffee, tea, red wine and tobacco, or rinse your mouth after. Regular visits for our [[teeth cleaning service|/en/service/teeth-cleaning/]] also help remove surface stains.",
+          "To change shape or fix small flaws, see our [[cosmetic dentistry service|/en/service/cosmetic-dentistry/]]."
+        ]
+      },
+      {
+        "h2": "Cost and the Canadian Dental Care Plan",
+        "body": [
+          "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
+        ]
+      },
+      {
+        "h2": "Book an appointment",
+        "body": [
+          "To book, call the clinic at 514 453-9810 or fill out the form on our [[contact page|/en/contact/]]. AlloDent is at 116 Cardinal-Léger Blvd in Pincourt and is open until 8 p.m. on Tuesday and Wednesday."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does whitening damage teeth?",
+        "a": "Done under a dentist's supervision with the right product, whitening is considered safe for enamel. Temporary sensitivity is possible."
+      },
+      {
+        "q": "How long do results last?",
+        "a": "It depends on your habits. Coffee, tea, wine and tobacco make results fade faster."
+      },
+      {
+        "q": "Can crowns and fillings be whitened?",
+        "a": "No. Whitening only works on natural enamel. The dentist explains your options if you have visible restorations."
+      },
+      {
+        "q": "Is whitening right for everyone?",
+        "a": "No. It may not be advised during pregnancy, with untreated cavities or with gum disease. Your checkup confirms it."
+      },
+      {
+        "q": "Does the Canadian Dental Care Plan cover whitening?",
+        "a": "No. Whitening is cosmetic and is usually not covered by the plan."
+      }
+    ]
+  }
+}
