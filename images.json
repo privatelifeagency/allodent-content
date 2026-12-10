@@ -1,0 +1,18 @@
+{
+  "_note": "Launch with the logo only. Stock photos are not used. Real clinic photos will be added here when the clinic sends them. Never caption a photo as our team, our patients or our clinic unless it is.",
+  "logo": {
+    "sourceUrl": "https://allodent.net/wp-content/uploads/2025/06/logo_AlloDent.webp",
+    "path": "/images/allodent-logo.webp",
+    "alt": {
+      "fr": "Logo AlloDent",
+      "en": "AlloDent logo"
+    },
+    "buildStep": "Download this file once into the project's public/images folder during the build. The site uses the local path only."
+  },
+  "favicon": {
+    "sourceUrl": "https://allodent.net/wp-content/uploads/2026/02/cropped-6-1-scaled-1.webp",
+    "path": "/images/allodent-icon.webp",
+    "buildStep": "Download once into public/images, then generate the favicon sizes from it."
+  },
+  "photos": {}
+}

@@ -1,0 +1,122 @@
+{
+  "name": "AlloDent",
+  "legalNote": {
+    "fr": "Les soins sont offerts par des dentistes généralistes.",
+    "en": "Care is provided by general dentists."
+  },
+  "address": {
+    "street": "116 boulevard Cardinal-Léger",
+    "city": "Pincourt",
+    "region": "QC",
+    "postalCode": "J7W 3Y5",
+    "country": "CA",
+    "displayFr": "116, boulevard Cardinal-Léger, Pincourt (Québec) J7W 3Y5",
+    "displayEn": "116 Cardinal-Léger Blvd, Pincourt, QC J7W 3Y5"
+  },
+  "phone": {
+    "display": "514 453-9810",
+    "tel": "+15144539810"
+  },
+  "hours": [
+    {
+      "day": "Monday",
+      "fr": "Lundi",
+      "en": "Monday",
+      "open": "09:00",
+      "close": "15:00"
+    },
+    {
+      "day": "Tuesday",
+      "fr": "Mardi",
+      "en": "Tuesday",
+      "open": "08:00",
+      "close": "20:00"
+    },
+    {
+      "day": "Wednesday",
+      "fr": "Mercredi",
+      "en": "Wednesday",
+      "open": "08:00",
+      "close": "20:00"
+    },
+    {
+      "day": "Thursday",
+      "fr": "Jeudi",
+      "en": "Thursday",
+      "open": "08:00",
+      "close": "17:00"
+    },
+    {
+      "day": "Friday",
+      "fr": "Vendredi",
+      "en": "Friday",
+      "open": "08:00",
+      "close": "16:30"
+    },
+    {
+      "day": "Saturday",
+      "fr": "Samedi",
+      "en": "Saturday",
+      "closed": true
+    },
+    {
+      "day": "Sunday",
+      "fr": "Dimanche",
+      "en": "Sunday",
+      "closed": true
+    }
+  ],
+  "closedLabel": {
+    "fr": "Fermé",
+    "en": "Closed"
+  },
+  "dentists": [
+    {
+      "fr": "Dre Nicoletta Dolea",
+      "en": "Dr. Nicoletta Dolea"
+    },
+    {
+      "fr": "Dre Yasmine Bouferguene",
+      "en": "Dr. Yasmine Bouferguene"
+    },
+    {
+      "fr": "Dre Sabrina Bouferguene",
+      "en": "Dr. Sabrina Bouferguene"
+    }
+  ],
+  "languagesSpoken": {
+    "fr": [
+      "français",
+      "anglais",
+      "espagnol",
+      "roumain"
+    ],
+    "en": [
+      "French",
+      "English",
+      "Spanish",
+      "Romanian"
+    ]
+  },
+  "bookingPath": {
+    "fr": "/fr/contact/",
+    "en": "/en/contact/"
+  },
+  "ctaLabel": {
+    "fr": "Prendre rendez-vous",
+    "en": "Book an appointment"
+  },
+  "callLabel": {
+    "fr": "Appeler la clinique",
+    "en": "Call the clinic"
+  },
+  "brandColors": {
+    "blue": "#0098D8",
+    "green": "#78A848",
+    "note": "Sampled from the current logo"
+  },
+  "reviewedBy": {
+    "fr": "Contenu révisé par la Dre Nicoletta Dolea, dentiste généraliste",
+    "en": "Content reviewed by Dr. Nicoletta Dolea, general dentist"
+  }
+}

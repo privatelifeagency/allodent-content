@@ -1,0 +1,27 @@
+{
+  "_note": "301 permanent redirects. Old URLs from the WordPress sitemap (Dec 10 2026). Every other old URL keeps its exact path on the new site.",
+  "hostRules": [
+    {"from": "http://allodent.net/*", "to": "https://allodent.net/*"},
+    {"from": "http://www.allodent.net/*", "to": "https://allodent.net/*"},
+    {"from": "https://www.allodent.net/*", "to": "https://allodent.net/*"}
+  ],
+  "redirects": [
+    {"from": "/", "to": "/fr/"},
+    {"from": "/fr/dental-care-frequently-asked-questions-ile-perrot-qc/", "to": "/fr/"},
+    {"from": "/en/dental-care-frequently-asked-questions-ile-perrot-qc/", "to": "/en/"},
+    {"from": "/fr/whats-the-difference-between-an-orthodontist-and-a-dentist/", "to": "/fr/service/invisalign-orthodontics/"},
+    {"from": "/en/whats-the-difference-between-an-orthodontist-and-a-dentist/", "to": "/en/service/invisalign-orthodontics/"},
+    {"from": "/fr/how-to-choose-a-pediatric-dentist-for-my-child/", "to": "/fr/service/family-dentistry/"},
+    {"from": "/en/how-to-choose-a-pediatric-dentist-for-my-child/", "to": "/en/service/family-dentistry/"},
+    {"from": "/fr/emergency-dentist-services-with-same-day-appointments-nearby/", "to": "/fr/service/emergency/"},
+    {"from": "/en/emergency-dentist-services-with-same-day-appointments-nearby/", "to": "/en/service/emergency/"},
+    {"from": "/fr/articles/", "to": "/fr/"},
+    {"from": "/en/articles/", "to": "/en/"},
+    {"from": "/fr/category/uncategorized/", "to": "/fr/"},
+    {"from": "/en/category/uncategorized/", "to": "/en/"},
+    {"from": "/fr/zone-de-service/kirkland-qc/", "to": "/fr/service-area/kirkland-qc/"},
+    {"from": "/fr/zone-de-service/pincourt-qc/", "to": "/fr/service-area/pincourt-qc/"},
+    {"from": "/fr/zone-de-service/l-ile-perrot-qc/", "to": "/fr/service-area/l-ile-perrot-qc/"}
+  ],
+  "hreflang": "Every page has fr-CA and en-CA alternates pointing to each other, plus x-default pointing to the /fr/ version."
+}

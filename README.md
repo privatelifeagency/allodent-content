@@ -1,2 +1,24 @@
-# allodent-content
-AlloDent website content (FR/EN) for the LiFet AI Studio rebuild
+# AlloDent website content
+
+All text for allodent.net, written and checked outside AI Studio. AI Studio uses these files as they are. It does not rewrite, shorten or add text.
+
+## Files
+- site.json: clinic facts (address, phone, hours, dentists, languages, brand colours, reviewer line, legal note).
+- images.json: the logo and favicon (downloaded once during the build), and real clinic photos once they arrive..
+- redirects.json: 301 redirects, host rules and hreflang rule.
+- pages/*.json: one file per page, French and English together.
+
+## Page format
+- routes.fr / routes.en: exact URL, with trailing slash.
+- meta.title, meta.description: use exactly.
+- h1, intro, sections[].h2, sections[].body[] (one paragraph per item), sections[].items[] (cards with h3, body, link, image).
+- faq[]: q and a. Render as a visible FAQ section and as FAQPage structured data with the same text.
+- Links are written [[anchor text|/path/]]. Render as a normal link with that anchor text.
+- reviewedBy: show site.json reviewedBy line under the H1 or at the end of the page.
+- legalNote: show site.json legalNote on every service page.
+- robots: when present, use it as the meta robots value.
+- Keys starting with _ (like _pending, _sources, _note) are notes for the team. Never show them on the site.
+
+## Rules
+- No em dash or en dash anywhere. No "near me". No reviews, ratings or testimonials (Quebec dentist advertising rules).
+- Run `python3 check.py` before every commit.
