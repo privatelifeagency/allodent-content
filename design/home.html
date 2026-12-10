@@ -1,0 +1,204 @@
+<!doctype html>
+<!-- AlloDent HOMEPAGE REFERENCE (French). This is the approved design, rendered with the real content.
+     Build the React page so its HTML structure and class names match this file exactly.
+     Every text comes from the content package: comments show which field. Never type text by hand.
+     Styles: design/allodent.css. Hero image: images/allodent-hero.webp. -->
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dentiste à Pincourt | Clinique dentaire AlloDent</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="allodent.css">
+</head>
+<body>
+
+<!-- HEADER (all pages) -->
+<header class="ad-header">
+<div class="ad-wrap ad-header__row">
+<a class="ad-logo" href="/fr/"><img src="LOGO_URL" alt="Logo AlloDent" width="160" height="44"></a>
+<nav class="ad-nav" aria-label="Menu"><a href="/fr/" aria-current="page">Accueil</a><a href="/fr/services/">Services</a><a href="/fr/service-areas/">Secteurs desservis</a><a href="/fr/about-us/">À propos</a><a href="/fr/contact/">Contact</a></nav>
+<div class="ad-header__actions">
+<a class="ad-lang ad-hide-sm" href="/en/">English</a>
+<a class="ad-btn ad-btn--outline ad-hide-sm" href="/fr/contact/"><!-- site.ctaLabel -->Prendre rendez-vous</a>
+<a class="ad-btn ad-btn--primary ad-btn--sm" href="tel:+15144539810"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span class="ad-hide-sm"><!-- site.callLabel -->Appeler la clinique</span></a>
+<button class="ad-menu-btn" type="button" aria-label="Menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div>
+</div>
+</header>
+
+<main>
+<!-- HERO: background = images/allodent-hero.webp, set as background-image on .ad-hero__bg -->
+<section class="ad-hero">
+<div class="ad-hero__bg" style="background-image:url(../images/allodent-hero.webp)" aria-hidden="true"></div>
+<div class="ad-hero__fade" aria-hidden="true"></div>
+<div class="ad-wrap ad-hero__in">
+<div class="ad-hero__text">
+<div class="ad-badge ad-rise"><!-- uiLabels.newPatientsBadge -->Nouveaux patients bienvenus</div>
+<h1 class="ad-h1 ad-rise"><!-- home.h1 -->Dentiste à Pincourt, sur l'Île-Perrot</h1>
+<p class="ad-hero__intro ad-rise-2"><!-- home.intro -->AlloDent est une clinique dentaire située au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Nos dentistes généralistes soignent les enfants, les adultes et les aînés, de l'examen de routine à l'urgence dentaire. Nous accueillons les nouveaux patients, nous participons au Régime canadien de soins dentaires et la clinique reste ouverte jusqu'à 20 h le mardi et le mercredi.</p>
+<div class="ad-btns ad-rise-3">
+<a class="ad-btn ad-btn--primary" href="/fr/contact/">Prendre rendez-vous</a>
+<a class="ad-btn ad-btn--ghost" href="tel:+15144539810"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>514 453-9810</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- INFO CARD overlapping the hero bottom. "Today" hours are computed from site.hours in America/Toronto time. -->
+<div class="ad-wrap ad-info">
+<div class="ad-info__card">
+<div class="ad-info__item"><span class="ad-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><div>116, boulevard Cardinal-Léger<br>Pincourt (Québec) J7W 3Y5</div></div>
+<div class="ad-info__item"><span class="ad-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></span><div><strong>Aujourd'hui</strong> : 8 h à 17 h<br><span class="ad-info__sub">Mardi et mercredi jusqu'à 20 h</span></div></div>
+<div class="ad-info__item"><span class="ad-ico ad-ico--green"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span><div><strong>514 453-9810</strong><br><span class="ad-info__sub">Urgences le jour même</span></div></div>
+</div>
+<div class="ad-chips"><!-- uiLabels.chips --><div class="ad-chip">Français, anglais, espagnol et roumain</div><div class="ad-chip">Ouvert jusqu'à 20 h mardi et mercredi</div><div class="ad-chip">Stationnement sur place</div><div class="ad-chip">Régime canadien de soins dentaires</div></div>
+</div>
+
+<!-- home.sections[0]: split layout -->
+<section class="ad-band">
+<div class="ad-wrap ad-split ad-reveal">
+<h2 class="ad-h2 ad-split__side">Votre clinique dentaire sur l'Île-Perrot</h2>
+<div class="ad-split__main">
+<p class="ad-p">L'Île-Perrot regroupe quatre villes : Pincourt, L'Île-Perrot, Notre-Dame-de-l'Île-Perrot et Terrasse-Vaudreuil. Notre clinique est à Pincourt, au cœur de l'île, avec du stationnement sur place. Elle est aussi facile d'accès depuis Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'Île.</p>
+<p class="ad-p">Chez nous, vous voyez un dentiste qui prend le temps de vous écouter. Avant chaque traitement, nous vous expliquons ce que nous avons vu, ce que nous proposons et pourquoi. Vous posez vos questions, puis vous décidez.</p>
+<p class="ad-p">Vous venez d'une autre ville de la région? Consultez nos <a href="/fr/service-areas/">secteurs desservis autour de l'Île-Perrot</a>.</p>
+</div>
+</div>
+</section>
+
+<!-- home.sections[1]: head with body[0], 6 featured cards (site.homeFeaturedServices, text from services.json items), then body[1..4] -->
+<section class="ad-band ad-band--white">
+<div class="ad-wrap">
+<div class="ad-services__head ad-reveal">
+<div><h2 class="ad-h2">Nos services dentaires</h2>
+<p class="ad-p">Prévention : le <a href="/fr/service/general-dentistry/">service d'examen dentaire</a>, le <a href="/fr/service/teeth-cleaning/">service de nettoyage dentaire</a> et le <a href="/fr/service/oral-cancer-screening/">service de dépistage du cancer de la bouche</a>. Un examen régulier permet de trouver une carie ou un problème de gencive avant qu'il fasse mal.</p></div>
+<a class="ad-btn ad-btn--outline" href="/fr/services/">Voir les 17 services</a>
+</div>
+<div class="ad-cards">
+<a class="ad-card ad-reveal" href="/fr/service/general-dentistry/"><span class="ad-card__num">01</span><span class="ad-card__title">Service d'examen dentaire</span><span class="ad-card__body">L'examen permet de vérifier vos dents, vos gencives et votre bouche, et de trouver une carie ou un problème avant qu'il fasse mal. C'est le point de départ de tous vos soins.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+<a class="ad-card ad-reveal" href="/fr/service/teeth-cleaning/"><span class="ad-card__num">02</span><span class="ad-card__title">Service de nettoyage dentaire</span><span class="ad-card__body">Le nettoyage enlève la plaque et le tartre que la brosse et la soie dentaire ne peuvent pas retirer. Il aide à garder les gencives en santé.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+<a class="ad-card ad-reveal" href="/fr/service/emergency/"><span class="ad-card__num">03</span><span class="ad-card__title">Service d'urgence dentaire</span><span class="ad-card__body">Rage de dents, dent cassée, plombage tombé ou couronne décollée : nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+<a class="ad-card ad-reveal" href="/fr/service/dental-implants/"><span class="ad-card__num">04</span><span class="ad-card__title">Service d'implant dentaire</span><span class="ad-card__body">Un implant remplace la racine d'une dent manquante. Une couronne est ensuite fixée dessus pour remplacer la dent visible.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+<a class="ad-card ad-reveal" href="/fr/service/dentures/"><span class="ad-card__num">05</span><span class="ad-card__title">Service de prothèse dentaire</span><span class="ad-card__body">Une prothèse partielle ou complète remplace des dents manquantes pour vous aider à manger, à parler et à sourire.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+<a class="ad-card ad-reveal" href="/fr/service/teeth-whitening/"><span class="ad-card__num">06</span><span class="ad-card__title">Service de blanchiment des dents</span><span class="ad-card__body">Le blanchiment éclaircit la couleur des dents tachées par le café, le thé ou le temps. Le dentiste vérifie d'abord que vos dents et vos gencives sont en santé.</span><span class="ad-card__more">En savoir plus <span aria-hidden="true">&#8594;</span></span></a>
+</div>
+<div class="ad-services__more">
+<p class="">Traitements : le <a href="/fr/service/cavity-filling/">service d'obturation (plombage)</a>, le <a href="/fr/service/root-canal-treatment/">service de traitement de canal</a>, le <a href="/fr/service/dental-crowns/">service de couronne dentaire</a>, le <a href="/fr/service/extractions/">service d'extraction de dent</a>, le <a href="/fr/service/wisdom-teeth-removal/">service d'extraction des dents de sagesse</a> et le <a href="/fr/service/periodontist/">service de traitement des gencives</a>.</p>
+<p class="">Remplacer une dent : le <a href="/fr/service/dentures/">service de prothèse dentaire</a> et le <a href="/fr/service/dental-implants/">service d'implant dentaire</a>.</p>
+<p class="">Votre sourire : le <a href="/fr/service/teeth-whitening/">service de blanchiment des dents</a>, le <a href="/fr/service/cosmetic-dentistry/">service de dentisterie esthétique</a> et le <a href="/fr/service/invisalign-orthodontics/">service d'orthodontie</a>.</p>
+<p class="">Vous êtes anxieux chez le dentiste? Parlez-nous du <a href="/fr/service/sedation-dentistry/">service de sédation dentaire</a>. Toute la liste se trouve sur la page <a href="/fr/services/">services dentaires à l'Île-Perrot</a>.</p>
+</div>
+</div>
+</section>
+
+<!-- home.sections[2]: dark band. body[0] then call button, body[1..2] in the notice box. Photo on the right (images.photos.emergency, placeholder while null) -->
+<section class="ad-dark">
+<div class="ad-wrap ad-split ad-split--center">
+<div style="flex:1 1 460px;min-width:0" class="ad-reveal">
+<div class="ad-eyebrow">Urgence dentaire</div>
+<h2 class="ad-h2" style="margin-bottom:20px">Urgence dentaire à Pincourt : rendez-vous le jour même</h2>
+<p class="ad-p" style="margin-bottom:28px">Une rage de dents, une dent cassée, un plombage tombé, une couronne décollée ou une dent sortie de sa place après un coup : appelez-nous dès que possible. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture. Plus vous appelez tôt dans la journée, plus il est facile de vous trouver une place.</p>
+<a class="ad-btn ad-btn--primary ad-btn--big" href="tel:+15144539810"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.18 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.1 9.9a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Appeler le 514 453-9810</a>
+<div class="ad-notice">
+<div class="ad-notice__title">Clinique fermée?</div>
+<p class="ad-p">Si la clinique est fermée, vous pouvez joindre Info-Santé en composant le 811 pour obtenir un conseil. Si votre visage enfle au point de gêner votre respiration ou votre déglutition, ou si vous avez une forte fièvre avec une enflure, allez à l'urgence de l'hôpital ou composez le 911.</p>
+<p class="ad-p">Pour savoir quoi faire en attendant votre rendez-vous, lisez notre page sur le <a href="/fr/service/emergency/">service d'urgence dentaire à l'Île-Perrot</a>.</p>
+</div>
+</div>
+<div class="ad-photo ad-reveal" aria-hidden="true"><!-- when a photo exists: <img src alt> --></div>
+</div>
+</section>
+
+<!-- home.sections[3]: split with hours table from site.hours (Tue/Wed highlighted) -->
+<section class="ad-band">
+<div class="ad-wrap ad-split ad-split--center">
+<div style="flex:1 1 420px;min-width:0" class="ad-reveal"><h2 class="ad-h2" style="margin-bottom:18px">Un dentiste ouvert le soir, deux jours par semaine</h2>
+<p class="ad-p">Difficile de quitter le travail ou l'école pour un rendez-vous? La clinique est ouverte jusqu'à 20 h le mardi et le mercredi. Le lundi, nous sommes ouverts de 9 h à 15 h, le jeudi de 8 h à 17 h et le vendredi de 8 h à 16 h 30. La clinique est fermée le samedi et le dimanche.</p></div>
+<div class="ad-hours ad-reveal"><div class="ad-hours__row"><span>Lundi</span><span>9 h à 15 h</span></div><div class="ad-hours__row is-evening"><span>Mardi</span><span>8 h à 20 h</span></div><div class="ad-hours__row is-evening"><span>Mercredi</span><span>8 h à 20 h</span></div><div class="ad-hours__row"><span>Jeudi</span><span>8 h à 17 h</span></div><div class="ad-hours__row"><span>Vendredi</span><span>8 h à 16 h 30</span></div><div class="ad-hours__row is-closed"><span>Samedi</span><span>Fermé</span></div><div class="ad-hours__row is-closed"><span>Dimanche</span><span>Fermé</span></div></div>
+</div>
+</section>
+
+<!-- home.sections[4]: body[0..2] as numbered steps, body[3] as green callout -->
+<section class="ad-band ad-band--white">
+<div class="ad-wrap">
+<h2 class="ad-h2 ad-reveal" style="max-width:720px">Nouveaux patients : comment se passe la première visite</h2>
+<div class="ad-steps">
+<div class="ad-step ad-reveal"><span class="ad-step__n">1</span><p>Nous acceptons les nouveaux patients de tous les âges. Pour prendre rendez-vous, appelez-nous au 514 453-9810 ou remplissez le formulaire de notre <a href="/fr/contact/">page de contact</a>.</p></div>
+<div class="ad-step ad-reveal"><span class="ad-step__n">2</span><p>Apportez la liste de vos médicaments, les renseignements de votre assurance dentaire si vous en avez une, ou votre carte de membre du Régime canadien de soins dentaires.</p></div>
+<div class="ad-step ad-reveal"><span class="ad-step__n">3</span><p>À votre première visite, nous passons en revue votre santé générale, nous examinons vos dents et vos gencives, puis nous vous expliquons ce que nous avons vu. Ensemble, nous établissons un plan de soins qui suit vos priorités.</p></div>
+</div>
+<div class="ad-callout ad-reveal"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite.</div>
+</div>
+</section>
+
+<!-- home.sections[5]: tinted panel -->
+<section class="ad-band">
+<div class="ad-wrap">
+<div class="ad-panel ad-reveal">
+<div style="flex:1 1 300px"><span class="ad-panel__icon"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></span><h2 class="ad-h2">Régime canadien de soins dentaires (RCSD)</h2></div>
+<div style="flex:2 1 480px;min-width:0">
+<p class="ad-p">AlloDent participe au Régime canadien de soins dentaires. Ce régime fédéral aide les résidents canadiens qui n'ont pas accès à une assurance dentaire et dont le revenu familial net ajusté est inférieur à 90 000 $. Il est géré par Santé Canada et administré par la Sun Life.</p>
+<p class="ad-p">Selon votre revenu familial, le régime peut couvrir une partie ou la totalité du coût des services couverts. Sous 70 000 $, il n'y a pas de quote-part. Entre 70 000 $ et 89 999 $, une quote-part s'applique. Des frais peuvent aussi s'ajouter si un soin coûte plus que le tarif établi par le régime.</p>
+<p class="ad-p">Apportez votre carte de membre à votre rendez-vous. Pour en savoir plus, visitez notre page sur le <a href="/fr/canadian-dental-care-plan/">Régime canadien de soins dentaires à Pincourt</a>.</p>
+</div>
+</div>
+</div>
+</section>
+
+<!-- home.sections[6]: background photo band (images.photos.about40, placeholder colour while null). "40+" is display text. -->
+<section class="ad-photoband">
+<div class="ad-photoband__img" aria-hidden="true"><!-- when a photo exists: <img src alt=""> --></div>
+<div class="ad-photoband__shade" aria-hidden="true"></div>
+<div class="ad-wrap ad-split ad-split--center ad-reveal">
+<div style="flex:1 1 300px"><div class="ad-big">40+</div><div class="ad-big__label">ans au service des familles</div></div>
+<div class="ad-split__main"><h2 class="ad-h2" style="margin-bottom:18px">Une clinique de quartier depuis plus de 40 ans</h2>
+<p class="ad-p">La clinique soigne les familles de Pincourt et de l'Île-Perrot depuis plus de 40 ans. Aujourd'hui, la Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene y reçoivent leurs patients.</p>
+<p class="ad-p">Notre équipe parle français, anglais, espagnol et roumain. Les enfants ont leur coin de jeu dans la salle d'attente, et le stationnement est sur place.</p>
+<p class="ad-p">Pour en savoir plus sur l'équipe, visitez la page <a href="/fr/about-us/">À propos d'AlloDent</a>.</p></div>
+</div>
+</section>
+
+<!-- FAQ: home.faq, all 10 questions. FAQPage JSON-LD with the same text. -->
+<section class="ad-band">
+<div class="ad-wrap ad-split" style="align-items:flex-start">
+<div class="ad-faq__aside"><h2 class="ad-h2">Questions fréquentes</h2>
+<div class="ad-faq__box"><div class="ad-faq__box-title">Une autre question?</div><a class="ad-btn ad-btn--primary ad-btn--sm" href="tel:+15144539810">Appeler la clinique</a></div></div>
+<div class="ad-faq__list">
+<details class="ad-faq__item"><summary>Est-ce que vous acceptez les nouveaux patients?</summary><p>Oui. AlloDent accepte les nouveaux patients de tous les âges. Appelez-nous au 514 453-9810 ou remplissez le formulaire de notre page de contact. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite.</p></details>
+<details class="ad-faq__item"><summary>Avez-vous des rendez-vous d'urgence dentaire le jour même?</summary><p>Oui. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture. Appelez la clinique le plus tôt possible dans la journée.</p></details>
+<details class="ad-faq__item"><summary>Que faire si j'ai une urgence dentaire quand la clinique est fermée?</summary><p>Composez le 811 pour joindre Info-Santé et obtenir un conseil. Si une enflure gêne votre respiration ou votre déglutition, allez à l'urgence de l'hôpital ou composez le 911. Appelez-nous dès l'ouverture suivante.</p></details>
+<details class="ad-faq__item"><summary>Êtes-vous ouverts le soir?</summary><p>Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi.</p></details>
+<details class="ad-faq__item"><summary>Quelles sont vos heures d'ouverture?</summary><p>Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. La clinique est fermée le samedi et le dimanche.</p></details>
+<details class="ad-faq__item"><summary>Est-ce que vous acceptez le Régime canadien de soins dentaires?</summary><p>Oui. AlloDent participe au Régime canadien de soins dentaires (RCSD). Apportez votre carte de membre de la Sun Life à votre rendez-vous.</p></details>
+<details class="ad-faq__item"><summary>Qui a droit au Régime canadien de soins dentaires?</summary><p>Les résidents canadiens aux fins de l'impôt qui n'ont pas accès à une assurance dentaire et dont le revenu familial net ajusté est inférieur à 90 000 $. Il faut aussi avoir produit sa déclaration de revenus. L'admissibilité est confirmée par le gouvernement fédéral, pas par la clinique.</p></details>
+<details class="ad-faq__item"><summary>Où est située la clinique?</summary><p>Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place.</p></details>
+<details class="ad-faq__item"><summary>Quelles langues parle votre équipe?</summary><p>Notre équipe parle français, anglais, espagnol et roumain.</p></details>
+<details class="ad-faq__item"><summary>Est-ce que vous soignez les enfants?</summary><p>Oui. Nos dentistes soignent toute la famille, enfants compris, et un coin de jeu attend les enfants dans la salle d'attente.</p></details>
+</div>
+</div>
+</section>
+
+<!-- CTA band: heading = contact.json fr.h1 -->
+<section class="ad-cta">
+<div class="ad-wrap ad-cta__row">
+<h2 class="ad-h2">Prendre rendez-vous chez AlloDent à Pincourt</h2>
+<div class="ad-btns" style="margin-top:0"><a class="ad-btn ad-btn--white" href="/fr/contact/">Prendre rendez-vous</a><a class="ad-btn ad-btn--line-white" href="tel:+15144539810">Appeler la clinique</a></div>
+</div>
+</section>
+</main>
+
+<!-- FOOTER (all pages) -->
+<footer class="ad-footer">
+<div class="ad-wrap ad-footer__grid">
+<div><a class="ad-footer__logo" href="/fr/"><img src="LOGO_URL" alt="Logo AlloDent" width="150" height="40"></a><p style="margin:14px 0 0">116, boulevard Cardinal-Léger<br>Pincourt (Québec) J7W 3Y5<br><a href="tel:+15144539810" style="color:#fff">514 453-9810</a></p></div>
+<div><div class="ad-footer__title">Heures d'ouverture</div><!-- site.hours, one line per day --></div>
+<div><div class="ad-footer__title">Services</div><!-- links to the 6 homeFeaturedServices (fr.h1) + Services hub --></div>
+<div><div class="ad-footer__title">Liens</div><!-- service-areas, canadian-dental-care-plan, the-interim-federal-health-program, privacy-policy, terms-and-conditions (each page's fr.h1) --></div>
+</div>
+<div class="ad-wrap ad-footer__bottom"><span><!-- site.legalNote -->Les soins sont offerts par des dentistes généralistes.</span><span>© 2026 AlloDent</span></div>
+</footer>
+<!-- LiFet credit bar: a SIBLING of <footer>, never inside it. Last element in <body>. Same on every page and both languages. -->
+<div class="ad-credit"><a href="https://www.lifet.ca/" target="_blank" rel="noopener"><span>Design with</span><span class="ad-credit__heart">&#9829;</span><span>by</span><img src="https://storage.googleapis.com/msgsndr/cX1M8OeAIwbNsIlBSIsj/media/67ed7cef3792944237f35def.png" alt="LiFet"></a></div>
+</body>
+</html>
