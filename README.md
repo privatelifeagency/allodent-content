@@ -31,3 +31,12 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 - site.json homeFeaturedServices: the 6 service cards on the homepage.
 - The reviewedBy line goes at the bottom of the About page and at the bottom of every service page, never in a hero.
 - The LiFet credit bar (.ad-credit) is a sibling right after the footer on every page, never inside it.
+
+## Ready-made page components (use these, do not rebuild pages by hand)
+dist/allodent-site.js exports React components that render every page exactly as approved, with all text already wired to the JSON files:
+- SitePage({ lang, pageName, heroSrc }): picks the right page. lang is "fr" or "en". pageName is a page file name (home, contact, emergency, area-hudson-qc...). heroSrc is the imported hero image URL (home only).
+- findPage(path): returns { name, lang, page } for a URL path with trailing slash, or null (404).
+- PAGES, SERVICE_PAGES, site, images, redirects: the content, for SEO tags and routing.
+- HomePage, ContactPage, ContentPage, SiteLayout, SiteHeader, SiteFooter: the parts, if needed.
+The components include the header, mobile menu, footer and LiFet credit bar, the scroll reveal, the header shadow, today's hours, the contact form embed and the map. They do not set <head> tags: the app keeps doing title, meta, canonical, hreflang and JSON-LD.
+Source: src/site.jsx (built with esbuild, React external).

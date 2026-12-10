@@ -212,6 +212,14 @@
       "href": "https://www.lifet.ca/",
       "logo": "https://storage.googleapis.com/msgsndr/cX1M8OeAIwbNsIlBSIsj/media/67ed7cef3792944237f35def.png",
       "logoAlt": "LiFet"
+    },
+    "otherLang": {
+      "fr": "English",
+      "en": "Français"
+    },
+    "close": {
+      "fr": "Fermer",
+      "en": "Close"
     }
   },
   "homeFeaturedServices": [
@@ -221,5 +229,62 @@
     "dental-implants",
     "dentures",
     "teeth-whitening"
-  ]
+  ],
+  "logoUrl": "https://vibe.filesafe.space/1796924019351313598/assets/7931226c-9cc4-472b-8a74-3e99c3eb65af.webp",
+  "mapEmbed": "https://www.google.com/maps?q=116+boulevard+Cardinal-L%C3%A9ger,+Pincourt,+QC+J7W+3Y5&output=embed",
+  "formEmbed": {
+    "src": "https://api.leadconnectorhq.com/widget/survey/g2Qkthm5GJMjUt7xM8PZ",
+    "id": "g2Qkthm5GJMjUt7xM8PZ",
+    "script": "https://link.msgsndr.com/js/form_embed.js",
+    "title": {
+      "fr": "Demande de rendez-vous",
+      "en": "Appointment request"
+    }
+  },
+  "nav": {
+    "fr": [
+      [
+        "Accueil",
+        "/fr/"
+      ],
+      [
+        "Services",
+        "/fr/services/"
+      ],
+      [
+        "Secteurs desservis",
+        "/fr/service-areas/"
+      ],
+      [
+        "À propos",
+        "/fr/about-us/"
+      ],
+      [
+        "Contact",
+        "/fr/contact/"
+      ]
+    ],
+    "en": [
+      [
+        "Home",
+        "/en/"
+      ],
+      [
+        "Services",
+        "/en/services/"
+      ],
+      [
+        "Areas we serve",
+        "/en/service-areas/"
+      ],
+      [
+        "About",
+        "/en/about-us/"
+      ],
+      [
+        "Contact",
+        "/en/contact/"
+      ]
+    ]
+  }
 }
