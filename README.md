@@ -22,3 +22,12 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 ## Rules
 - No em dash or en dash anywhere. No "near me". No reviews, ratings or testimonials (Quebec dentist advertising rules).
 - Run `python3 check.py` before every commit.
+
+## Design (approved Dec 10 2026)
+- design/allodent.css: the full design system (colours, type, every component, responsive rules, motion). Import it once in the root layout. Never rewrite it.
+- design/home.html: the approved homepage, rendered with the real French content. Copy its HTML structure and class names exactly. HTML comments name the content field for each text.
+- images/allodent-hero.webp: the home hero background.
+- site.json uiLabels: every interface label (badges, chips, buttons, headings that are not page content), in French and English.
+- site.json homeFeaturedServices: the 6 service cards on the homepage.
+- The reviewedBy line goes at the bottom of the About page and at the bottom of every service page, never in a hero.
+- The LiFet credit bar (.ad-credit) is a sibling right after the footer on every page, never inside it.

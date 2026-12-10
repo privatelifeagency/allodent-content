@@ -1,6 +1,6 @@
 {
   "name": "allodent-content",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "AlloDent website content (FR/EN). Install as a dependency and import the JSON files. Never edit inside node_modules.",
   "license": "UNLICENSED",
   "private": true,
@@ -13,6 +13,8 @@
     "redirects.json",
     "README.md",
     "check.py",
-    "pages/"
+    "pages/",
+    "design/",
+    "images/"
   ]
 }

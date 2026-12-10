@@ -118,5 +118,108 @@
   "reviewedBy": {
     "fr": "Contenu révisé par la Dre Nicoletta Dolea, dentiste généraliste",
     "en": "Content reviewed by Dr. Nicoletta Dolea, general dentist"
-  }
+  },
+  "uiLabels": {
+    "newPatientsBadge": {
+      "fr": "Nouveaux patients bienvenus",
+      "en": "New patients welcome"
+    },
+    "clinicCardTitle": {
+      "fr": "Clinique AlloDent",
+      "en": "AlloDent clinic"
+    },
+    "today": {
+      "fr": "Aujourd'hui",
+      "en": "Today"
+    },
+    "eveningLine": {
+      "fr": "Mardi et mercredi jusqu'à 20 h",
+      "en": "Tuesday and Wednesday until 8 p.m."
+    },
+    "sameDayLine": {
+      "fr": "Urgences le jour même",
+      "en": "Same-day emergencies"
+    },
+    "chips": {
+      "fr": [
+        "Français, anglais, espagnol et roumain",
+        "Ouvert jusqu'à 20 h mardi et mercredi",
+        "Stationnement sur place",
+        "Régime canadien de soins dentaires"
+      ],
+      "en": [
+        "French, English, Spanish and Romanian",
+        "Open until 8 p.m. Tuesday and Wednesday",
+        "On-site parking",
+        "Canadian Dental Care Plan"
+      ]
+    },
+    "allServices": {
+      "fr": "Voir les 17 services",
+      "en": "See all 17 services"
+    },
+    "learnMore": {
+      "fr": "En savoir plus",
+      "en": "Learn more"
+    },
+    "emergencyEyebrow": {
+      "fr": "Urgence dentaire",
+      "en": "Dental emergency"
+    },
+    "callNumber": {
+      "fr": "Appeler le 514 453-9810",
+      "en": "Call 514 453-9810"
+    },
+    "closedTitle": {
+      "fr": "Clinique fermée?",
+      "en": "Clinic closed?"
+    },
+    "yearsLabel": {
+      "fr": "ans au service des familles",
+      "en": "years caring for families"
+    },
+    "faqTitle": {
+      "fr": "Questions fréquentes",
+      "en": "Frequently asked questions"
+    },
+    "faqBoxTitle": {
+      "fr": "Une autre question?",
+      "en": "Another question?"
+    },
+    "hoursTitle": {
+      "fr": "Heures d'ouverture",
+      "en": "Opening hours"
+    },
+    "servicesTitle": {
+      "fr": "Services",
+      "en": "Services"
+    },
+    "linksTitle": {
+      "fr": "Liens",
+      "en": "Links"
+    },
+    "notFound": {
+      "fr": "Page introuvable",
+      "en": "Page not found"
+    },
+    "menu": {
+      "fr": "Menu",
+      "en": "Menu"
+    },
+    "creditText": {
+      "before": "Design with",
+      "after": "by",
+      "href": "https://www.lifet.ca/",
+      "logo": "https://storage.googleapis.com/msgsndr/cX1M8OeAIwbNsIlBSIsj/media/67ed7cef3792944237f35def.png",
+      "logoAlt": "LiFet"
+    }
+  },
+  "homeFeaturedServices": [
+    "general-dentistry",
+    "teeth-cleaning",
+    "emergency",
+    "dental-implants",
+    "dentures",
+    "teeth-whitening"
+  ]
 }

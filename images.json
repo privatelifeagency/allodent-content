@@ -14,5 +14,18 @@
     "path": "/images/allodent-icon.webp",
     "buildStep": "Download once into public/images, then generate the favicon sizes from it."
   },
-  "photos": {}
+  "photos": {
+    "emergency": null,
+    "about40": null,
+    "_note": "Null = render the placeholder block from design/home.html (tinted box, no text). Replace with real clinic photos later."
+  },
+  "hero": {
+    "repoFile": "images/allodent-hero.webp",
+    "import": "allodent-content/images/allodent-hero.webp",
+    "alt": {
+      "fr": "",
+      "en": ""
+    },
+    "note": "Decorative background on the home hero. Empty alt on purpose."
+  }
 }
