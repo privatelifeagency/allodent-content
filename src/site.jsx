@@ -1063,6 +1063,54 @@ export function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
   );
 }
 
+/* ---------- structured data (JSON-LD) for the <head> ---------- */
+const DAYS = { Monday: 1, Tuesday: 2, Wednesday: 3, Thursday: 4, Friday: 5, Saturday: 6, Sunday: 7 };
+function crumbsFor(name, lang) {
+  const P = PAGES[name]; const c = P[lang]; const homeC = [L("crumbHome", lang), `/${lang}/`];
+  if (name === "home" || name === "offer" || name === "thank-you") return null;
+  if (SERVICE_PAGES.includes(name)) return [homeC, ["Services", services.routes[lang]], [c.h1, P.routes[lang]]];
+  if (TOWN_PAGES.includes(name)) return [homeC, [site.nav[lang][2][0], serviceAreas.routes[lang]], [P.crumb[lang], P.routes[lang]]];
+  return [homeC, [c.h1, P.routes[lang]]];
+}
+/**
+ * JSON-LD for one page, as one object with an @graph. Put it in a single <script type="application/ld+json"> in the head.
+ * Includes: Dentist (the clinic), WebSite, WebPage, BreadcrumbList, FAQPage, and Service (service and city pages) or Offer (offer pages).
+ * No AggregateRating or Review on purpose.
+ * Usage in the route head: scripts: [{ type: "application/ld+json", children: JSON.stringify(jsonLd(match.name, match.lang)) }]
+ */
+export function jsonLd(name, lang) {
+  const P = PAGES[name]; if (!P) return null;
+  const c = P[lang]; const S = site.schema; const base = S.siteUrl;
+  const url = base + P.routes[lang];
+  const clinicId = base + "/#dentist"; const siteId = base + "/#website";
+  const cities = TOWN_PAGES.map((n) => ({ "@type": n === "area-west-island-montreal" ? "Place" : "City", name: PAGES[n].crumb[lang], url: base + PAGES[n].routes[lang] }));
+  const dentist = {
+    "@type": "Dentist", "@id": clinicId, name: site.name || "AlloDent", alternateName: S.alternateName[lang],
+    description: home[lang].meta.description, url: base + home.routes[lang], logo: site.logoUrl, image: site.logoUrl,
+    telephone: "+" + site.phone.tel.replace(/[^0-9]/g, ""),
+    address: { "@type": "PostalAddress", streetAddress: site.address.street, addressLocality: site.address.city, addressRegion: site.address.region, postalCode: site.address.postalCode, addressCountry: site.address.country },
+    geo: { "@type": "GeoCoordinates", latitude: S.geo.latitude, longitude: S.geo.longitude },
+    hasMap: S.hasMap,
+    openingHoursSpecification: site.hours.filter((d) => !d.closed).map((d) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: "https://schema.org/" + d.day, opens: d.open, closes: d.close })),
+    areaServed: cities, knowsLanguage: S.knowsLanguage, currenciesAccepted: S.currenciesAccepted, paymentAccepted: S.paymentAccepted,
+    medicalSpecialty: "https://schema.org/Dentistry", isAcceptingNewPatients: true, sameAs: S.sameAs,
+    employee: site.dentists.map((d) => ({ "@type": "Person", name: d[lang], jobTitle: L("dentistRole", lang) })),
+  };
+  const graph = [dentist,
+    { "@type": "WebSite", "@id": siteId, url: base + "/", name: "AlloDent", inLanguage: [lang === "fr" ? "fr-CA" : "en-CA"], publisher: { "@id": clinicId } }];
+  const page = { "@type": "WebPage", "@id": url + "#webpage", url, name: c.meta ? c.meta.title : c.h1, inLanguage: lang === "fr" ? "fr-CA" : "en-CA", isPartOf: { "@id": siteId }, about: { "@id": clinicId } };
+  if (c.meta && c.meta.description) page.description = c.meta.description;
+  const cr = crumbsFor(name, lang);
+  if (cr) { page.breadcrumb = { "@id": url + "#breadcrumb" };
+    graph.push({ "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: cr.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: base + u })) }); }
+  graph.push(page);
+  if (c.faq && c.faq.length) graph.push({ "@type": "FAQPage", "@id": url + "#faq", mainEntity: c.faq.map((f) => ({ "@type": "Question", name: f.q.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, "$1"), acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, "$1") } })) });
+  if (SERVICE_PAGES.includes(name)) graph.push({ "@type": "Service", "@id": url + "#service", name: c.h1, serviceType: c.h1, description: c.meta ? c.meta.description : c.intro, url, provider: { "@id": clinicId }, areaServed: cities });
+  if (TOWN_PAGES.includes(name)) graph.push({ "@type": "Service", "@id": url + "#service", name: c.h1, serviceType: lang === "fr" ? "Soins dentaires" : "Dental care", url, provider: { "@id": clinicId }, areaServed: { "@type": name === "area-west-island-montreal" ? "Place" : "City", name: P.crumb[lang] } });
+  if (name === "offer") graph.push({ "@type": "Offer", "@id": url + "#offer", name: offer[lang].h1, description: offer[lang].lead, url, offeredBy: { "@id": clinicId }, areaServed: cities });
+  return { "@context": "https://schema.org", "@graph": graph };
+}
+
 /**
  * Pick the right page component for a page name.
  * heroSrc: imported URL of images/allodent-hero.webp (home and offer pages).
