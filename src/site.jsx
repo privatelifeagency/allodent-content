@@ -161,10 +161,24 @@ function useSiteEffects() {
   }, []);
 }
 
+/** Dropdown content for the Services and Cities menu items (null for the other items). */
+function submenu(href, lang) {
+  if (href === services.routes[lang]) {
+    return { kind: "services", allLabel: L("allServices", lang), title: L("navServicesTitle", lang), lead: L("navServicesLead", lang),
+      groups: services[lang].sections.filter((g) => g.items && g.items.length).map((g) => ({ title: g.h2, links: g.items.map((it) => [it.h3, it.link]) })) };
+  }
+  if (href === serviceAreas.routes[lang]) {
+    const links = serviceAreas[lang].sections[3].body.map((t) => /\[\[([^|\]]+)\|([^\]]+)\]\]/.exec(t)).filter(Boolean).map((m) => [m[1], m[2]]);
+    return { kind: "cities", allLabel: L("allCities", lang), title: L("navCitiesTitle", lang), lead: L("navCitiesLead", lang), groups: [{ title: null, links: links.slice(0, Math.ceil(links.length / 2)) }, { title: null, links: links.slice(Math.ceil(links.length / 2)) }] };
+  }
+  return null;
+}
+
 /* ---------- layout ---------- */
 export function SiteHeader({ lang, pageName }) {
   const page = PAGES[pageName] || home;
   const [open, setOpen] = useState(false);
+  const [openSub, setOpenSub] = useState(null);
   const panelRef = useRef(null);
   const path = page.routes[lang];
   const isContact = pageName === "contact";
@@ -187,8 +201,38 @@ export function SiteHeader({ lang, pageName }) {
     <header className="ad-header">
       <div className="ad-wrap ad-header__row">
         <a className="ad-logo" href={`/${lang}/`}><Logo lang={lang} /></a>
-        <nav className="ad-nav" aria-label={L("menu", lang)}>
-          {site.nav[lang].map(([label, href]) => <a key={href} href={href} aria-current={current(href)}>{label}</a>)}
+        <nav className="ad-nav" aria-label={L("menu", lang)} onKeyDown={(e) => { if (e.key === "Escape" && document.activeElement) document.activeElement.blur(); }}>
+          {site.nav[lang].map(([label, href]) => {
+            const sub = submenu(href, lang);
+            if (!sub) return <a key={href} href={href} aria-current={current(href)}>{label}</a>;
+            return (
+              <div key={href} className="ad-nav__item">
+                <a href={href} aria-current={current(href)} aria-haspopup="true">{label}<svg className="ad-nav__chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></a>
+                <div className={"ad-nav__drop ad-nav__drop--" + sub.kind}>
+                  <div className="ad-nav__panel">
+                    <div className="ad-nav__feature">
+                      <span className="ad-nav__fico"><Icon name={sub.kind === "services" ? "shield" : "pin"} size={22} /></span>
+                      <div className="ad-nav__ftitle">{sub.title}</div>
+                      <p className="ad-nav__flead">{sub.lead}</p>
+                      {sub.kind === "cities" && <p className="ad-nav__faddr"><AddressLines lang={lang} /></p>}
+                      <a className="ad-nav__fbtn" href={href}>{sub.allLabel} <span aria-hidden="true">&#8594;</span></a>
+                      {sub.kind === "services"
+                        ? <a className="ad-nav__fline" href={tel}><Icon name="phone" size={16} /><span>{L("sameDayLine", lang)}<br /><strong>{PHONE}</strong></span></a>
+                        : <a className="ad-nav__fline" href={site.directionsUrl} target="_blank" rel="noopener"><Icon name="pin" size={16} />{L("directions", lang)}</a>}
+                    </div>
+                    <div className="ad-nav__cols">
+                      {sub.groups.map((g, i) => (
+                        <div key={i} className="ad-nav__group" style={{ "--i": i }}>
+                          {g.title && <div className="ad-nav__gtitle">{g.title}</div>}
+                          {g.links.map(([t, u]) => <a key={u} href={u} aria-current={u === path ? "page" : undefined}><span>{t}</span><svg className="ad-nav__go" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>)}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            );
+          })}
         </nav>
         <div className="ad-header__actions">
           <a className="ad-lang ad-hide-sm" href={page.routes[other(lang)]} hrefLang={other(lang) + "-CA"}>{L("otherLang", lang)}</a>
@@ -204,7 +248,20 @@ export function SiteHeader({ lang, pageName }) {
             <button className="ad-menu-btn ad-mpanel__close" type="button" aria-label={L("close", lang)} onClick={() => setOpen(false)}><Icon name="x" size={22} /></button>
           </div>
           <nav className="ad-mpanel__nav">
-            {site.nav[lang].map(([label, href]) => <a key={href} href={href} aria-current={current(href)} onClick={() => setOpen(false)}>{label}</a>)}
+            {site.nav[lang].map(([label, href]) => {
+              const sub = submenu(href, lang);
+              if (!sub) return <a key={href} href={href} aria-current={current(href)} onClick={() => setOpen(false)}>{label}</a>;
+              const isOpen = openSub === href;
+              return (
+                <div key={href} className="ad-mpanel__item">
+                  <div className="ad-mpanel__row">
+                    <a href={href} aria-current={current(href)} onClick={() => setOpen(false)}>{label}</a>
+                    <button type="button" className="ad-mpanel__toggle" aria-expanded={isOpen} aria-label={L("openSubmenu", lang) + " : " + label} onClick={() => setOpenSub(isOpen ? null : href)}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg></button>
+                  </div>
+                  {isOpen && <div className="ad-mpanel__sub">{sub.groups.flatMap((g) => g.links).map(([t, u]) => <a key={u} href={u} aria-current={u === path ? "page" : undefined} onClick={() => setOpen(false)}>{t}</a>)}</div>}
+                </div>
+              );
+            })}
             <a href={page.routes[other(lang)]} hrefLang={other(lang) + "-CA"} onClick={() => setOpen(false)}>{L("otherLang", lang)}</a>
           </nav>
           <div className="ad-mpanel__btns">
@@ -687,7 +744,7 @@ export function ContactPage({ lang, onFormSubmit }) {
         <div className="ad-wrap"><div className="ad-notice" style={{ marginTop: 0 }}><div className="ad-notice__title">{S[3].h2}</div><Paras body={S[3].body} /></div></div>
       </section>
       <section className="ad-band" style={{ paddingTop: 72, paddingBottom: 72 }}>
-        <div className="ad-wrap"><iframe className="ad-map" src={site.mapEmbed} title={lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt"} loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe></div>
+        <div className="ad-wrap"><iframe className="ad-map" src={lang === "fr" ? site.mapEmbed : site.mapEmbedEn} title={lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt"} loading="eager" referrerPolicy="no-referrer-when-downgrade"></iframe></div>
       </section>
       <Faq lang={lang} faq={c.faq} />
       <CtaBand lang={lang} hideBooking />
@@ -802,9 +859,9 @@ export function ThankYouPage({ lang }) {
 }
 
 /** Ad landing page (/fr/offer/ and /en/offer/). No navbar, logo not clickable, language switch, sticky call bar. */
-export function OfferPage({ lang, heroSrc, onFormSubmit }) {
+export function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
   useSiteEffects();
-  const T = offer[lang]; const gift = photo("offerGift");
+  const T = offer[lang];
   return (
     <>
       <LpHeader lang={lang} switchTo={offer.routes[other(lang)]} />
@@ -832,8 +889,8 @@ export function OfferPage({ lang, heroSrc, onFormSubmit }) {
         </section>
 
         <section className="ad-band ad-band--white">
-          <div className={"ad-wrap ad-split ad-split--center" + (gift ? "" : " pg-center")}>
-            {gift && <div className="ad-photo"><img src={gift.src} alt={gift.alt[lang]} /></div>}
+          <div className={"ad-wrap ad-split ad-split--center" + (giftSrc ? "" : " pg-center")}>
+            {giftSrc && <div className="lp-gift ad-reveal"><span className="lp-gift__glow" aria-hidden="true"></span><div className="lp-gift__float"><div className="lp-gift__buzz"><img src={giftSrc} alt={images.toothbrush.alt[lang]} width="1500" height="200" /></div></div><span className="lp-gift__ground" aria-hidden="true"></span></div>}
             <div style={{ flex: "1 1 440px", minWidth: 0 }} className="ad-reveal">
               <div className="pg-eyebrow">{T.badge}</div>
               <h2 className="ad-h2" style={{ marginBottom: 16 }}>{T.giftH}</h2>
@@ -864,7 +921,7 @@ export function OfferPage({ lang, heroSrc, onFormSubmit }) {
               <HoursTable lang={lang} />
               <div className="ad-info__item" style={{ marginTop: 24 }}><span className="ad-ico"><Icon name="pin" /></span><div>{T.addr.split("\n").map((l, i) => <span key={i}>{l}<br /></span>)}<span className="ad-info__sub">{T.park}</span></div></div>
             </div>
-            <iframe className="ad-map lp-map" src={site.mapEmbed} title={T.map} loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+            <iframe className="ad-map lp-map" src={lang === "fr" ? site.mapEmbed : site.mapEmbedEn} title={T.map} loading="eager" referrerPolicy="no-referrer-when-downgrade"></iframe>
           </div>
         </section>
 
@@ -886,12 +943,13 @@ export function OfferPage({ lang, heroSrc, onFormSubmit }) {
 /**
  * Pick the right page component for a page name.
  * heroSrc: imported URL of images/allodent-hero.webp (home and offer pages).
+ * giftSrc: imported URL of images/allodent-toothbrush.webp (offer pages).
  * onFormSubmit: async (data) => void, sends the appointment form to the LiFet CRM (contact and offer pages).
  */
-export function SitePage({ lang, pageName, heroSrc, onFormSubmit }) {
+export function SitePage({ lang, pageName, heroSrc, giftSrc, onFormSubmit }) {
   if (pageName === "home") return <HomePage lang={lang} heroSrc={heroSrc} />;
   if (pageName === "contact") return <ContactPage lang={lang} onFormSubmit={onFormSubmit} />;
-  if (pageName === "offer") return <OfferPage lang={lang} heroSrc={heroSrc} onFormSubmit={onFormSubmit} />;
+  if (pageName === "offer") return <OfferPage lang={lang} heroSrc={heroSrc} giftSrc={giftSrc} onFormSubmit={onFormSubmit} />;
   if (pageName === "thank-you") return <ThankYouPage lang={lang} />;
   if (pageName === "services") return <ServicesHubPage lang={lang} />;
   if (pageName === "service-areas") return <AreasHubPage lang={lang} />;
