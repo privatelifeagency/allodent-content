@@ -431,5 +431,13 @@
       "fr": "Clinique dentaire AlloDent",
       "en": "AlloDent Dental Clinic"
     }
+  },
+  "clinicFacts": {
+    "certifiedPeriodontist": false,
+    "certifiedInvisalignProvider": false,
+    "cerec": false,
+    "directInsuranceBilling": true,
+    "financing": false,
+    "_note": "Confirmed by the clinic on Dec 10 2026."
   }
 }
