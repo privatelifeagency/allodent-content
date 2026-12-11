@@ -435,6 +435,14 @@ var site_default = {
       fr: "Clinique dentaire AlloDent",
       en: "AlloDent Dental Clinic"
     }
+  },
+  clinicFacts: {
+    certifiedPeriodontist: false,
+    certifiedInvisalignProvider: false,
+    cerec: false,
+    directInsuranceBilling: true,
+    financing: false,
+    _note: "Confirmed by the clinic on Dec 10 2026."
   }
 };
 
@@ -692,6 +700,10 @@ var home_default = {
         a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life \xE0 votre rendez-vous, et nous vous expliquons ce que le r\xE9gime couvre avant de commencer le traitement."
       },
       {
+        q: "Facturez-vous directement les assurances dentaires?",
+        a: "Oui. AlloDent facture directement votre assureur dentaire pour les soins couverts. Apportez votre carte d'assurance \xE0 votre rendez-vous. Vous payez seulement la partie que votre r\xE9gime ne couvre pas, s'il y a lieu."
+      },
+      {
         q: "Qui a droit au R\xE9gime canadien de soins dentaires?",
         a: "Les r\xE9sidents canadiens aux fins de l'imp\xF4t, sans acc\xE8s \xE0 une assurance dentaire, avec un revenu familial net ajust\xE9 inf\xE9rieur \xE0 90 000 $ et une d\xE9claration de revenus produite. Le gouvernement f\xE9d\xE9ral confirme l'admissibilit\xE9, pas la clinique."
       },
@@ -799,6 +811,10 @@ var home_default = {
       {
         q: "Do you accept the Canadian Dental Care Plan?",
         a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before starting any treatment."
+      },
+      {
+        q: "Do you bill dental insurance directly?",
+        a: "Yes. AlloDent bills your dental insurer directly for covered care. Bring your insurance card to your appointment. You only pay the part your plan does not cover, if there is one."
       },
       {
         q: "Who qualifies for the Canadian Dental Care Plan?",
@@ -1043,7 +1059,7 @@ var contact_default = {
         h2: "Quoi apporter \xE0 votre premier rendez-vous",
         body: [
           "La liste de vos m\xE9dicaments.",
-          "Les renseignements de votre assurance dentaire, si vous en avez une.",
+          "Les renseignements de votre assurance dentaire, si vous en avez une. Nous facturons directement votre assureur.",
           "Votre carte de membre du [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]], si vous y \xEAtes inscrit."
         ]
       }
@@ -1111,7 +1127,7 @@ var contact_default = {
         h2: "What to bring to your first appointment",
         body: [
           "A list of your medications.",
-          "Your dental insurance details, if you have coverage.",
+          "Your dental insurance details, if you have coverage. We bill your insurer directly.",
           "Your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] member card, if you are enrolled."
         ]
       }
@@ -1543,6 +1559,7 @@ var general_dentistry_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -1621,6 +1638,7 @@ var general_dentistry_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -1709,6 +1727,7 @@ var teeth_cleaning_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -1781,6 +1800,7 @@ var teeth_cleaning_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -1867,6 +1887,7 @@ var family_dentistry_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -1945,6 +1966,7 @@ var family_dentistry_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2040,6 +2062,7 @@ var emergency_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2127,6 +2150,7 @@ var emergency_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2222,6 +2246,7 @@ var oral_cancer_screening_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2297,6 +2322,7 @@ var oral_cancer_screening_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2384,6 +2410,7 @@ var cavity_filling_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2459,6 +2486,7 @@ var cavity_filling_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2547,6 +2575,7 @@ var root_canal_treatment_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2623,6 +2652,7 @@ var root_canal_treatment_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2710,6 +2740,7 @@ var dental_crowns_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2785,6 +2816,7 @@ var dental_crowns_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -2818,7 +2850,7 @@ var dental_crowns_default = {
       }
     ]
   },
-  _pending: "CEREC is not mentioned. Add a same-day crown section only if the clinic confirms it has a CEREC machine."
+  _decided: "Clinic confirmed (Dec 10 2026): no CEREC machine. No same-day crown claims."
 };
 
 // ../../repo/pages/extractions.json
@@ -2876,6 +2908,7 @@ var extractions_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -2954,6 +2987,7 @@ var extractions_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3041,6 +3075,7 @@ var wisdom_teeth_removal_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3116,6 +3151,7 @@ var wisdom_teeth_removal_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3205,6 +3241,7 @@ var periodontist_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3282,6 +3319,7 @@ var periodontist_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3315,7 +3353,7 @@ var periodontist_default = {
       }
     ]
   },
-  _pending: "URL keeps /periodontist/ for SEO. Titles say gum treatment. If the clinic confirms a certified periodontist works there, the page can name the specialty."
+  _decided: "Clinic confirmed (Dec 10 2026): no certified periodontist. General dentists, referral for advanced cases."
 };
 
 // ../../repo/pages/dentures.json
@@ -3369,6 +3407,7 @@ var dentures_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3443,6 +3482,7 @@ var dentures_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3531,6 +3571,7 @@ var dental_implants_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3607,6 +3648,7 @@ var dental_implants_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3692,6 +3734,7 @@ var teeth_whitening_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3765,6 +3808,7 @@ var teeth_whitening_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3852,6 +3896,7 @@ var cosmetic_dentistry_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -3923,6 +3968,7 @@ var cosmetic_dentistry_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -3952,7 +3998,7 @@ var cosmetic_dentistry_default = {
       }
     ]
   },
-  _pending: "Veneers are not mentioned. Add them only if the clinic confirms it offers veneers."
+  _decided: "Veneers are not mentioned. Add them only if the clinic confirms it offers veneers."
 };
 
 // ../../repo/pages/invisalign-orthodontics.json
@@ -4005,6 +4051,7 @@ var invisalign_orthodontics_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -4078,6 +4125,7 @@ var invisalign_orthodontics_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -4111,7 +4159,7 @@ var invisalign_orthodontics_default = {
       }
     ]
   },
-  _pending: "'Invisalign' is not named. Add it only if the clinic confirms it is a certified Invisalign provider. Confirm which options (braces, aligners) the clinic offers."
+  _decided: "Clinic confirmed (Dec 10 2026): not a certified Invisalign provider. Do not name Invisalign."
 };
 
 // ../../repo/pages/sedation-dentistry.json
@@ -4164,6 +4212,7 @@ var sedation_dentistry_default = {
         h2: "Co\xFBt et R\xE9gime canadien de soins dentaires",
         body: [
           "AlloDent participe au [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]. Si vous y \xEAtes inscrit, apportez votre carte de membre. La couverture d\xE9pend du service et de votre revenu familial, et certains services demandent une approbation avant le traitement.",
+          "Vous avez une assurance dentaire priv\xE9e? AlloDent facture directement votre assureur pour les soins couverts.",
           "Le co\xFBt d\xE9pend de votre cas. Le dentiste vous explique le plan de traitement et ses co\xFBts avant de commencer."
         ]
       },
@@ -4237,6 +4286,7 @@ var sedation_dentistry_default = {
         h2: "Cost and the Canadian Dental Care Plan",
         body: [
           "AlloDent takes part in the [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]]. If you are enrolled, bring your member card. Coverage depends on the service and your family income, and some services need approval before treatment.",
+          "Have private dental insurance? AlloDent bills your insurer directly for covered care.",
           "The cost depends on your case. The dentist explains the treatment plan and its cost before starting."
         ]
       },
@@ -4270,7 +4320,7 @@ var sedation_dentistry_default = {
       }
     ]
   },
-  _pending: "Sedation type is unknown. Once the clinic confirms (nitrous oxide, oral or IV), update the FAQ 'What type of sedation do you offer?' and the 'On the day' section."
+  _decided: "Sedation type is unknown. Once the clinic confirms (nitrous oxide, oral or IV), update the FAQ 'What type of sedation do you offer?' and the 'On the day' section."
 };
 
 // ../../repo/pages/service-areas.json
