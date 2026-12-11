@@ -61,7 +61,7 @@ a{color:var(--ad-blue-dark)} a:hover{color:#005F87}
 .ad-hero__intro{margin:22px 0 0;font-size:19px}
 .ad-badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #D7ECF6;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600;color:var(--ad-ink);margin-bottom:24px}
 .ad-badge::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ad-green)}
-.ad-info{position:relative;margin-top:-90px}
+.ad-info{position:relative;margin-top:calc(var(--info-h,104px) / -2)}
 .ad-info__card{background:#fff;border-radius:22px;box-shadow:var(--ad-shadow);padding:28px 32px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;font-size:16px}
 .ad-info__item{display:flex;gap:14px} .ad-info__item strong{color:var(--ad-ink)} .ad-info__sub{color:var(--ad-muted)}
 .ad-chips{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
@@ -514,3 +514,38 @@ a{color:var(--ad-blue-dark)} a:hover{color:#005F87}
 @media(max-width:560px){.lp-gift{max-width:320px}}
 @media(prefers-reduced-motion:reduce){.lp-gift__float,.lp-gift__buzz,.lp-gift__ground,.lp-gift__glow{animation:none}.lp-gift__float{transform:rotate(-34deg)}.ad-nav__drop,.ad-nav__group,.ad-nav__chev,.ad-nav__go,.ad-mpanel__toggle svg{transition:none}.ad-mpanel__sub{animation:none}}
 .ad-nav__fline svg{margin-top:2px;flex:0 0 auto}.ad-nav__fline strong{color:#fff;font-weight:600}
+
+/* ===== Reviews, city links, city map, home perks ===== */
+.ad-reviews .ad-reviews__badge{max-width:280px;margin:0 auto}
+.ad-reviews__carousel{width:100%;margin-top:8px}
+.ad-reviews__badge{width:100%;max-width:280px}
+.ad-reviews__inline{margin-top:20px}
+.ad-reviews__inline .ad-reviews__badge{margin:0 auto}
+.ad-reviews__inline--left .ad-reviews__badge{margin:0}
+@media(max-width:1024px){.ad-reviews__inline--left .ad-reviews__badge{margin:0 auto}}
+.ad-cities{background:var(--ad-tint-blue)}
+.ad-cities__grid,.ad-perks{display:flex;flex-wrap:wrap;justify-content:center;container-type:inline-size;--max:4;--g:12px;gap:var(--g);margin-top:32px}
+.ad-cities__grid>*,.ad-perks>*{--n:1;box-sizing:border-box;flex:0 0 calc((100% - (var(--n) - 1) * var(--g)) / var(--n));min-width:0}
+@container (min-width:480px){.ad-cities__grid>*,.ad-perks>*{--n:2}}
+@container (min-width:760px){.ad-cities__grid>*,.ad-perks>*{--n:3}}
+@container (min-width:960px){.ad-cities__grid>*,.ad-perks>*{--n:4}}
+.ad-city{display:flex;align-items:center;gap:12px;padding:14px 16px;background:#fff;border:1px solid var(--ad-line);border-radius:14px;color:var(--ad-ink);font-weight:600;text-decoration:none;transition:border-color .18s,color .18s,transform .18s cubic-bezier(.22,1,.36,1)}
+.ad-city__ico{display:inline-flex;width:34px;height:34px;flex:0 0 34px;align-items:center;justify-content:center;border-radius:10px;background:var(--ad-tint-blue);color:var(--ad-blue)}
+.ad-city__go{margin-left:auto;color:var(--ad-blue);opacity:0;transform:translateX(-6px);transition:opacity .18s,transform .18s cubic-bezier(.22,1,.36,1)}
+.ad-city:hover{border-color:var(--ad-blue);color:var(--ad-blue-dark);transform:translateY(-2px)}
+.ad-city:hover .ad-city__go{opacity:1;transform:none}
+.ad-perk{display:flex;align-items:center;gap:12px;padding:16px 18px;background:#fff;border:1px solid var(--ad-line);border-radius:14px;color:var(--ad-ink);font-weight:500;font-size:15px}
+.ad-perk__ico{display:inline-flex;width:32px;height:32px;flex:0 0 32px;align-items:center;justify-content:center;border-radius:50%;background:var(--ad-tint-green);color:var(--ad-green-dark)}
+.ad-townmap{display:flex;flex-wrap:wrap;gap:24px;align-items:stretch}
+.ad-townmap .ad-map{flex:2 1 520px;width:auto;min-width:0;height:auto;min-height:420px}
+.ad-townmap__card{flex:1 1 300px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;background:#fff;border:1px solid var(--ad-line);border-radius:18px;padding:28px}
+.ad-townmap__card .ad-btn{width:100%}
+.ad-townmap__name{font-family:var(--ad-head);font-size:20px;font-weight:700;color:var(--ad-ink)}
+@media(max-width:1024px){.ad-townmap__card{align-items:center;text-align:center}.ad-townmap .ad-map{min-height:360px}.ad-perk,.ad-city{justify-content:center}.ad-city__go{display:none}}
+@media(max-width:760px){.ad-townmap .ad-map{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.ad-city,.ad-city__go{transition:none}}
+/* The hero always leaves room for the lower half of the info card, so the card never covers the buttons */
+.ad-hero--home .ad-hero__in{padding-bottom:max(150px,calc(var(--info-h,104px) / 2 + 48px))}
+@media(max-width:760px){.ad-hero--home .ad-hero__in{padding-bottom:calc(var(--info-h,250px) / 2 + 40px)}}
+.ad-townmap__card .ad-btn{white-space:normal;text-align:center;height:auto;min-height:48px;padding-top:12px;padding-bottom:12px;line-height:1.3}
+.ad-townmap__card{min-width:0}.ad-townmap .ad-map{max-width:100%}
