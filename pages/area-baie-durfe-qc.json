@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Baie-D'Urfé",
     "en": "Baie-D'Urfé"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "emergency",
+      "extractions",
+      "wisdom-teeth-removal",
+      "root-canal-treatment",
+      "general-dentistry",
+      "teeth-cleaning"
+    ],
+    "fr": "À quelques minutes du pont Galipeault, les résidents de Baie-D'Urfé peuvent appeler tôt pour une urgence, une extraction ou une dent de sagesse qui fait mal.",
+    "en": "A few minutes from the Galipeault Bridge, Baie-D'Urfé residents can call early for an emergency, an extraction or a painful wisdom tooth."
+  },
+  "mapOrigin": "Baie-D'Urfé, QC"
 }

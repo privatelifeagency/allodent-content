@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Ouest-de-l'Île",
     "en": "West Island"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "emergency",
+      "general-dentistry",
+      "teeth-cleaning",
+      "cosmetic-dentistry",
+      "teeth-whitening",
+      "sedation-dentistry"
+    ],
+    "fr": "Pour les gens qui travaillent dans l'Ouest-de-l'Île, la clinique ouvre jusqu'à 20 h le mardi et le mercredi. Un examen ou un nettoyage peut se faire après le travail.",
+    "en": "For people who work in the West Island, the clinic is open until 8 p.m. on Tuesday and Wednesday. A checkup or a cleaning can fit after work."
+  },
+  "mapOrigin": "West Island, Montreal, QC"
 }

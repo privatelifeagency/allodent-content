@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Vaudreuil-Dorion",
     "en": "Vaudreuil-Dorion"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "emergency",
+      "dental-implants",
+      "dentures",
+      "extractions",
+      "invisalign-orthodontics"
+    ],
+    "fr": "Juste après le pont Taschereau, les résidents de Vaudreuil-Dorion trouvent à Pincourt les examens, les urgences et le remplacement de dents au même endroit.",
+    "en": "Just past the Taschereau Bridge, Vaudreuil-Dorion residents find checkups, emergencies and tooth replacement in one place in Pincourt."
+  },
+  "mapOrigin": "Vaudreuil-Dorion, QC"
 }

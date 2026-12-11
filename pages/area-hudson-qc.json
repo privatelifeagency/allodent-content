@@ -163,5 +163,18 @@
   "crumb": {
     "fr": "Hudson",
     "en": "Hudson"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "dentures",
+      "dental-implants",
+      "periodontist",
+      "emergency",
+      "teeth-cleaning"
+    ],
+    "fr": "Depuis Hudson, en voiture ou par la ligne exo Vaudreuil-Hudson, la clinique offre les examens, les prothèses et les implants à Pincourt.",
+    "en": "From Hudson, by car or on the exo Vaudreuil-Hudson line, the clinic offers checkups, dentures and implants in Pincourt."
+  },
+  "mapOrigin": "Hudson, QC"
 }

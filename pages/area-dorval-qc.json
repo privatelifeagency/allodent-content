@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Dorval",
     "en": "Dorval"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "teeth-cleaning",
+      "dentures",
+      "dental-implants",
+      "oral-cancer-screening",
+      "cavity-filling"
+    ],
+    "fr": "Les patients de Dorval inscrits au Régime canadien de soins dentaires viennent pour les examens, les nettoyages et les prothèses, avec la couverture expliquée avant le traitement.",
+    "en": "Dorval patients enrolled in the Canadian Dental Care Plan come in for checkups, cleanings and dentures, with coverage explained before treatment."
+  },
+  "mapOrigin": "Dorval, QC"
 }

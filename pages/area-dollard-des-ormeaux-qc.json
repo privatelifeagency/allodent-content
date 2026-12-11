@@ -153,5 +153,18 @@
   "crumb": {
     "fr": "Dollard-des-Ormeaux",
     "en": "Dollard-des-Ormeaux"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "family-dentistry",
+      "teeth-cleaning",
+      "invisalign-orthodontics",
+      "emergency",
+      "cavity-filling",
+      "sedation-dentistry"
+    ],
+    "fr": "Pour les familles de Dollard-des-Ormeaux, un coin de jeu attend les enfants et la clinique reste ouverte le soir deux jours par semaine.",
+    "en": "For Dollard-des-Ormeaux families, a play area waits for the kids and the clinic stays open in the evening two days a week."
+  },
+  "mapOrigin": "Dollard-des-Ormeaux, QC"
 }

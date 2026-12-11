@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Beaconsfield",
     "en": "Beaconsfield"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "periodontist",
+      "dental-implants",
+      "dental-crowns",
+      "root-canal-treatment",
+      "sedation-dentistry"
+    ],
+    "fr": "Notre équipe parle anglais et français, ce qui aide les patients de Beaconsfield à bien comprendre un traitement de canal, un implant ou un traitement des gencives.",
+    "en": "Our team speaks English and French, which helps Beaconsfield patients fully understand a root canal, an implant or gum treatment."
+  },
+  "mapOrigin": "Beaconsfield, QC"
 }

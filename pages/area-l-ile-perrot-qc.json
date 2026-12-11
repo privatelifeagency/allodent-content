@@ -147,5 +147,18 @@
   "crumb": {
     "fr": "L'Île-Perrot",
     "en": "L'Île-Perrot"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "family-dentistry",
+      "teeth-cleaning",
+      "emergency",
+      "dental-crowns",
+      "root-canal-treatment",
+      "dentures"
+    ],
+    "fr": "Les résidents de L'Île-Perrot partagent la même île que la clinique. Un nettoyage, une couronne ou une urgence se règle à quelques minutes de la maison.",
+    "en": "L'Île-Perrot residents share the same island as the clinic. A cleaning, a crown or an emergency is handled a few minutes from home."
+  },
+  "mapOrigin": "L'Île-Perrot, QC"
 }

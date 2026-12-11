@@ -155,5 +155,18 @@
   "crumb": {
     "fr": "Pointe-Claire",
     "en": "Pointe-Claire"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "teeth-whitening",
+      "cosmetic-dentistry",
+      "dental-crowns",
+      "general-dentistry",
+      "periodontist",
+      "emergency"
+    ],
+    "fr": "Depuis Pointe-Claire, en voiture ou par le train exo, la clinique offre les soins esthétiques, les couronnes et le suivi des gencives sous un même toit.",
+    "en": "From Pointe-Claire, by car or by exo train, the clinic offers cosmetic care, crowns and gum care under one roof."
+  },
+  "mapOrigin": "Pointe-Claire, QC"
 }

@@ -153,5 +153,18 @@
   "crumb": {
     "fr": "Kirkland",
     "en": "Kirkland"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "family-dentistry",
+      "invisalign-orthodontics",
+      "teeth-cleaning",
+      "cavity-filling",
+      "wisdom-teeth-removal",
+      "oral-cancer-screening"
+    ],
+    "fr": "Les familles de Kirkland traversent le pont Galipeault pour des soins qui suivent chaque âge : nettoyages des enfants, orthodontie des ados et suivi des adultes.",
+    "en": "Kirkland families cross the Galipeault Bridge for care that follows every age: cleanings for kids, orthodontics for teens and regular care for adults."
+  },
+  "mapOrigin": "Kirkland, QC"
 }

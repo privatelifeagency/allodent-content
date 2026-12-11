@@ -153,5 +153,18 @@
   "crumb": {
     "fr": "Pierrefonds",
     "en": "Pierrefonds"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "emergency",
+      "root-canal-treatment",
+      "dentures",
+      "extractions",
+      "teeth-whitening"
+    ],
+    "fr": "Notre équipe parle français, anglais, espagnol et roumain. Les patients de Pierrefonds peuvent poser leurs questions sur un examen, une urgence ou une prothèse dans leur langue.",
+    "en": "Our team speaks French, English, Spanish and Romanian. Pierrefonds patients can ask about a checkup, an emergency or a denture in their own language."
+  },
+  "mapOrigin": "Pierrefonds, QC"
 }

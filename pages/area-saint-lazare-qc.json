@@ -161,5 +161,18 @@
   "crumb": {
     "fr": "Saint-Lazare",
     "en": "Saint-Lazare"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "family-dentistry",
+      "teeth-cleaning",
+      "dental-implants",
+      "dentures",
+      "emergency",
+      "oral-cancer-screening"
+    ],
+    "fr": "En passant par Vaudreuil-Dorion, les familles de Saint-Lazare rejoignent Pincourt pour les nettoyages, le remplacement de dents et les urgences.",
+    "en": "Through Vaudreuil-Dorion, Saint-Lazare families reach Pincourt for cleanings, tooth replacement and emergencies."
+  },
+  "mapOrigin": "Saint-Lazare, QC"
 }

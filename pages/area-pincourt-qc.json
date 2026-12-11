@@ -147,5 +147,18 @@
   "crumb": {
     "fr": "Pincourt",
     "en": "Pincourt"
-  }
+  },
+  "townServices": {
+    "picks": [
+      "general-dentistry",
+      "teeth-cleaning",
+      "family-dentistry",
+      "emergency",
+      "cavity-filling",
+      "teeth-whitening"
+    ],
+    "fr": "À Pincourt, AlloDent est la clinique du quartier. Les familles y viennent pour les examens et les nettoyages, et les urgences sont reçues le jour même pendant les heures d'ouverture.",
+    "en": "In Pincourt, AlloDent is the neighbourhood clinic. Families come in for checkups and cleanings, and emergencies are seen the same day during opening hours."
+  },
+  "mapOrigin": "Pincourt, QC"
 }
