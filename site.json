@@ -290,8 +290,8 @@
       "en": "The clinic on the map"
     },
     "directionsFrom": {
-      "fr": "Itinéraire depuis {city}",
-      "en": "Directions from {city}"
+      "fr": "Itinéraire depuis votre position",
+      "en": "Directions from your location"
     },
     "perksTitle": {
       "fr": "Pratique pour toute la famille",
