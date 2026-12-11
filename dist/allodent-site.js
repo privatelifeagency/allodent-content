@@ -410,7 +410,32 @@ var site_default = {
     _note: "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
   },
   mapEmbedEn: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sen!2sca!4v1765400000000!5m2!1sen!2sca",
-  directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5"
+  directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5",
+  schema: {
+    _note: "Facts used by jsonLd(). Ratings and reviews are left out on purpose: Google does not show stars for a business rating itself, and reviews copied from Google cannot be marked up as the site own reviews.",
+    siteUrl: "https://allodent.net",
+    geo: {
+      latitude: 45.3815652,
+      longitude: -73.9912202
+    },
+    hasMap: "https://maps.google.com/?cid=15314173148408495546",
+    sameAs: [
+      "https://www.facebook.com/cliniquedentairedolea/",
+      "https://maps.google.com/?cid=15314173148408495546"
+    ],
+    paymentAccepted: "Cash, Credit Card",
+    currenciesAccepted: "CAD",
+    knowsLanguage: [
+      "fr",
+      "en",
+      "es",
+      "ro"
+    ],
+    alternateName: {
+      fr: "Clinique dentaire AlloDent",
+      en: "AlloDent Dental Clinic"
+    }
+  }
 };
 
 // ../../repo/images.json
@@ -8815,6 +8840,66 @@ function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
     /* @__PURE__ */ jsx(CreditBar, {})
   ] });
 }
+function crumbsFor(name, lang) {
+  const P = PAGES[name];
+  const c = P[lang];
+  const homeC = [L("crumbHome", lang), `/${lang}/`];
+  if (name === "home" || name === "offer" || name === "thank-you") return null;
+  if (SERVICE_PAGES.includes(name)) return [homeC, ["Services", services_default.routes[lang]], [c.h1, P.routes[lang]]];
+  if (TOWN_PAGES.includes(name)) return [homeC, [site_default.nav[lang][2][0], service_areas_default.routes[lang]], [P.crumb[lang], P.routes[lang]]];
+  return [homeC, [c.h1, P.routes[lang]]];
+}
+function jsonLd(name, lang) {
+  const P = PAGES[name];
+  if (!P) return null;
+  const c = P[lang];
+  const S = site_default.schema;
+  const base = S.siteUrl;
+  const url = base + P.routes[lang];
+  const clinicId = base + "/#dentist";
+  const siteId = base + "/#website";
+  const cities = TOWN_PAGES.map((n) => ({ "@type": n === "area-west-island-montreal" ? "Place" : "City", name: PAGES[n].crumb[lang], url: base + PAGES[n].routes[lang] }));
+  const dentist = {
+    "@type": "Dentist",
+    "@id": clinicId,
+    name: site_default.name || "AlloDent",
+    alternateName: S.alternateName[lang],
+    description: home_default[lang].meta.description,
+    url: base + home_default.routes[lang],
+    logo: site_default.logoUrl,
+    image: site_default.logoUrl,
+    telephone: "+" + site_default.phone.tel.replace(/[^0-9]/g, ""),
+    address: { "@type": "PostalAddress", streetAddress: site_default.address.street, addressLocality: site_default.address.city, addressRegion: site_default.address.region, postalCode: site_default.address.postalCode, addressCountry: site_default.address.country },
+    geo: { "@type": "GeoCoordinates", latitude: S.geo.latitude, longitude: S.geo.longitude },
+    hasMap: S.hasMap,
+    openingHoursSpecification: site_default.hours.filter((d) => !d.closed).map((d) => ({ "@type": "OpeningHoursSpecification", dayOfWeek: "https://schema.org/" + d.day, opens: d.open, closes: d.close })),
+    areaServed: cities,
+    knowsLanguage: S.knowsLanguage,
+    currenciesAccepted: S.currenciesAccepted,
+    paymentAccepted: S.paymentAccepted,
+    medicalSpecialty: "https://schema.org/Dentistry",
+    isAcceptingNewPatients: true,
+    sameAs: S.sameAs,
+    employee: site_default.dentists.map((d) => ({ "@type": "Person", name: d[lang], jobTitle: L("dentistRole", lang) }))
+  };
+  const graph = [
+    dentist,
+    { "@type": "WebSite", "@id": siteId, url: base + "/", name: "AlloDent", inLanguage: [lang === "fr" ? "fr-CA" : "en-CA"], publisher: { "@id": clinicId } }
+  ];
+  const page = { "@type": "WebPage", "@id": url + "#webpage", url, name: c.meta ? c.meta.title : c.h1, inLanguage: lang === "fr" ? "fr-CA" : "en-CA", isPartOf: { "@id": siteId }, about: { "@id": clinicId } };
+  if (c.meta && c.meta.description) page.description = c.meta.description;
+  const cr = crumbsFor(name, lang);
+  if (cr) {
+    page.breadcrumb = { "@id": url + "#breadcrumb" };
+    graph.push({ "@type": "BreadcrumbList", "@id": url + "#breadcrumb", itemListElement: cr.map(([n, u], i) => ({ "@type": "ListItem", position: i + 1, name: n, item: base + u })) });
+  }
+  graph.push(page);
+  if (c.faq && c.faq.length) graph.push({ "@type": "FAQPage", "@id": url + "#faq", mainEntity: c.faq.map((f) => ({ "@type": "Question", name: f.q.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, "$1"), acceptedAnswer: { "@type": "Answer", text: f.a.replace(/\[\[([^|\]]+)\|[^\]]+\]\]/g, "$1") } })) });
+  if (SERVICE_PAGES.includes(name)) graph.push({ "@type": "Service", "@id": url + "#service", name: c.h1, serviceType: c.h1, description: c.meta ? c.meta.description : c.intro, url, provider: { "@id": clinicId }, areaServed: cities });
+  if (TOWN_PAGES.includes(name)) graph.push({ "@type": "Service", "@id": url + "#service", name: c.h1, serviceType: lang === "fr" ? "Soins dentaires" : "Dental care", url, provider: { "@id": clinicId }, areaServed: { "@type": name === "area-west-island-montreal" ? "Place" : "City", name: P.crumb[lang] } });
+  if (name === "offer") graph.push({ "@type": "Offer", "@id": url + "#offer", name: offer_default[lang].h1, description: offer_default[lang].lead, url, offeredBy: { "@id": clinicId }, areaServed: cities });
+  return { "@context": "https://schema.org", "@graph": graph };
+}
 function SitePage({ lang, pageName, heroSrc, giftSrc, onFormSubmit }) {
   if (pageName === "home") return /* @__PURE__ */ jsx(HomePage, { lang, heroSrc });
   if (pageName === "contact") return /* @__PURE__ */ jsx(ContactPage, { lang, onFormSubmit });
@@ -8854,6 +8939,7 @@ export {
   findPage,
   fmtHours,
   images_default as images,
+  jsonLd,
   redirects,
   site_default as site
 };
