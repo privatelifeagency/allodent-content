@@ -510,12 +510,119 @@ export function AppointmentForm({ lang, source, onSubmit, idPrefix = "f" }) {
   );
 }
 
+/* ---------- Google reviews (Local Marketing Manager widgets) ---------- */
+const REVIEW_H = 300; // measured content height of the carousel (292 px), no inner scroll
+const BADGE_H = 196;  // measured content height of the badge (193 px)
+function reviewPageSize(width) {
+  if (width < 450) return 1;
+  if (width < 675) return 2;
+  if (width < 918) return 3;
+  if (width < 1144) return 4;
+  return 5;
+}
+/** Carousel of Google reviews. The page size follows the width of its own box, on every screen size. */
+export function ReviewCarousel({ lang }) {
+  const boxRef = useRef(null);
+  const [size, setSize] = useState(0);
+  useEffect(() => {
+    const el = boxRef.current; if (!el) return;
+    const update = () => { const w = el.offsetWidth; if (w) setSize(reviewPageSize(w)); };
+    update();
+    let ro; if ("ResizeObserver" in window) { ro = new ResizeObserver(update); ro.observe(el); } else window.addEventListener("resize", update);
+    return () => { ro ? ro.disconnect() : window.removeEventListener("resize", update); };
+  }, []);
+  return (
+    <div className="ad-reviews__carousel" ref={boxRef} style={{ height: REVIEW_H }}>
+      {size > 0 && <iframe src={images.reviews.carousel + size} title={L("reviewsFrame", lang)} scrolling="no" loading="lazy" style={{ width: "100%", height: REVIEW_H, border: 0, display: "block" }}></iframe>}
+    </div>
+  );
+}
+/** Google rating badge (rating, stars, review count). */
+export function ReviewBadge({ lang }) {
+  return <div className="ad-reviews__badge"><iframe src={images.reviews.badge} title={L("reviewsFrame", lang)} scrolling="no" loading="lazy" style={{ width: "100%", height: BADGE_H, border: 0, display: "block" }}></iframe></div>;
+}
+/** White section with the title, the badge and the carousel. */
+function ReviewsSection({ lang, badge = true }) {
+  return (
+    <section className="ad-band ad-band--white ad-reviews">
+      <div className="ad-wrap">
+        <div className="pg-center ad-reveal"><h2 className="ad-h2" style={{ marginBottom: 8 }}>{L("reviewsTitle", lang)}</h2></div>
+        {badge && <ReviewBadge lang={lang} />}
+        <ReviewCarousel lang={lang} />
+      </div>
+    </section>
+  );
+}
+
+/** City links for every service page. */
+function CitiesBlock({ lang }) {
+  const links = serviceAreas[lang].sections[3].body.map((t) => /\[\[([^|\]]+)\|([^\]]+)\]\]/.exec(t)).filter(Boolean).map((m) => [m[1], m[2]]);
+  return (
+    <section className="ad-band ad-cities">
+      <div className="ad-wrap">
+        <div className="pg-center ad-reveal"><h2 className="ad-h2" style={{ marginBottom: 12 }}>{L("citiesTitle", lang)}</h2><div className="pg-body"><p className="ad-p">{L("citiesLead", lang)}</p></div></div>
+        <div className="ad-cities__grid">{links.map(([t, u]) => <a key={u} className="ad-city ad-reveal" href={u}><span className="ad-city__ico"><Icon name="pin" size={18} /></span><span>{t}</span><svg className="ad-city__go" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>)}</div>
+      </div>
+    </section>
+  );
+}
+
+/** Service cards picked for one city, with its own intro. */
+function TownServices({ lang, page }) {
+  const ts = page.townServices; if (!ts) return null;
+  const city = page.crumb[lang];
+  const cards = ts.picks.map((n) => [n, serviceCard(n, lang)]).filter(([, it]) => it);
+  return (
+    <section className="ad-band ad-band--white">
+      <div className="ad-wrap">
+        <div className="pg-center ad-reveal"><h2 className="ad-h2" style={{ marginBottom: 12 }}>{L("townServicesTitle", lang).replace("{city}", city)}</h2><div className="pg-body"><p className="ad-p">{ts[lang]}</p></div></div>
+        <div className="pg-cards" style={{ marginTop: 32 }}>{cards.map(([n, it]) => <a key={n} className="pg-card ad-reveal" href={it.link}><span className="pg-card__t">{it.h3}</span><span className="pg-card__b">{it.body}</span><span className="pg-card__go">{L("learnMore", lang)} &#8594;</span></a>)}</div>
+        <div className="pg-center" style={{ marginTop: 28 }}><a className="ad-btn ad-btn--outline" href={services.routes[lang]}>{L("allServices", lang)}</a></div>
+      </div>
+    </section>
+  );
+}
+
+/** Google map with the AlloDent place card and directions from the city. */
+function TownMap({ lang, page }) {
+  const city = page.crumb[lang];
+  const dir = site.directionsUrl + "&origin=" + encodeURIComponent(page.mapOrigin || city);
+  return (
+    <section className="ad-band">
+      <div className="ad-wrap">
+        <div className="pg-center ad-reveal"><h2 className="ad-h2" style={{ marginBottom: 28 }}>{L("townMapTitle", lang)}</h2></div>
+        <div className="ad-townmap">
+          <iframe className="ad-map" src={lang === "fr" ? site.mapEmbed : site.mapEmbedEn} title={lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt"} loading="lazy" referrerPolicy="no-referrer-when-downgrade"></iframe>
+          <div className="ad-townmap__card">
+            <span className="ad-ico"><Icon name="pin" /></span>
+            <div className="ad-townmap__name">AlloDent, Pincourt</div>
+            <p className="ad-p" style={{ margin: 0 }}><AddressLines lang={lang} /></p>
+            <a className="ad-btn ad-btn--primary" href={dir} target="_blank" rel="noopener">{L("directionsFrom", lang).replace("{city}", city)}</a>
+            <a className="ad-btn ad-btn--ghost" href={tel}><Icon name="phone" size={18} />{PHONE}</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
 /* ---------- pages ---------- */
 export function HomePage({ lang, heroSrc }) {
   const c = home[lang]; const S = c.sections; const em = photo("emergency"); const band = photo("about40");
+  // The info card sits exactly on the line between the hero and the next section, at every height.
+  const infoRef = useRef(null);
+  useEffect(() => {
+    const el = infoRef.current; if (!el) return;
+    const card = el.firstElementChild;
+    const host = el.parentElement || el;
+    const set = () => host.style.setProperty("--info-h", card.offsetHeight + "px");
+    set();
+    let ro; if ("ResizeObserver" in window) { ro = new ResizeObserver(set); ro.observe(card); } else window.addEventListener("resize", set);
+    return () => { ro ? ro.disconnect() : window.removeEventListener("resize", set); };
+  }, []);
   return (
     <SiteLayout lang={lang} pageName="home">
-      <section className="ad-hero">
+      <section className="ad-hero ad-hero--home">
         <div className="ad-hero__bg" style={heroSrc ? { backgroundImage: `url(${heroSrc})` } : undefined} aria-hidden="true"></div>
         <div className="ad-hero__fade" aria-hidden="true"></div>
         <div className="ad-wrap ad-hero__in">
@@ -528,13 +635,12 @@ export function HomePage({ lang, heroSrc }) {
         </div>
       </section>
 
-      <div className="ad-wrap ad-info">
+      <div className="ad-wrap ad-info" ref={infoRef}>
         <div className="ad-info__card">
           <div className="ad-info__item"><span className="ad-ico"><Icon name="pin" /></span><div><AddressLines lang={lang} /></div></div>
           <TodayHours lang={lang} />
           <div className="ad-info__item"><span className="ad-ico ad-ico--green"><Icon name="phone" /></span><div><a href={tel}><strong>{PHONE}</strong></a><br /><span className="ad-info__sub">{L("sameDayLine", lang)}</span></div></div>
         </div>
-        <div className="ad-chips">{L("chips", lang).map((t) => <div key={t} className="ad-chip">{t}</div>)}</div>
       </div>
 
       <Split s={S[0]} />
@@ -587,6 +693,7 @@ export function HomePage({ lang, heroSrc }) {
             <div style={{ flex: "1 1 300px" }}><span className="ad-panel__icon"><Icon name="shield" size={30} /></span><h2 className="ad-h2">{S[5].h2}</h2></div>
             <div style={{ flex: "2 1 480px", minWidth: 0 }}><Paras body={S[5].body} /></div>
           </div>
+          <div className="ad-perks">{L("chips", lang).map((x) => <div key={x} className="ad-perk ad-reveal"><span className="ad-perk__ico"><Icon name="check" size={18} /></span><span>{x}</span></div>)}</div>
         </div>
       </section>
 
@@ -597,6 +704,7 @@ export function HomePage({ lang, heroSrc }) {
         </div>
       </PhotoBand>
 
+      <ReviewsSection lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       <CtaBand lang={lang} />
     </SiteLayout>
@@ -617,6 +725,7 @@ function ServicesHubPage({ lang }) {
         </section>
       ))}
       {howto && <PhotoBand s={howto} img={photo("clinicBand")} />}
+      <ReviewsSection lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       <CtaBand lang={lang} />
     </SiteLayout>
@@ -637,6 +746,8 @@ function ServicePage({ lang, pageName }) {
         if (i === 1) return <Stacked key={i} s={s} white />;
         return <Split key={i} s={s} white={i === 4} />;
       })}
+      <ReviewsSection lang={lang} />
+      <CitiesBlock lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       {page.reviewedBy && <Reviewed lang={lang} />}
       <CtaBand lang={lang} />
@@ -667,6 +778,7 @@ function AreasHubPage({ lang }) {
         </div>
       </section>
       <PhotoBand img={photo("clinicBand")}><div className="ad-wrap pg-center ad-reveal"><div className="ad-big">{towns.length}</div><div className="ad-big__label">{S[3].h2}</div></div></PhotoBand>
+      <ReviewsSection lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       <CtaBand lang={lang} />
     </SiteLayout>
@@ -681,9 +793,12 @@ function TownPage({ lang, pageName }) {
       <HeroA lang={lang} crumbs={[homeCrumb(lang), [site.nav[lang][2][0], serviceAreas.routes[lang]], [page.crumb[lang], null]]} h1={c.h1} intro={c.intro}
         side={<RouteCard title={S[0].h2} stops={page.route[lang]} />} />
       <Split s={S[0]} white />
+      <TownMap lang={lang} page={page} />
+      <TownServices lang={lang} page={page} />
       <ImgSplit s={S[1]} img={photo("clinicBand")} lang={lang} white={false} />
       <PhotoBand s={S[2]} img={null} />
-      <Stacked s={S[3]} white />
+      <Stacked s={S[3]} white={false} />
+      <ReviewsSection lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       {page.reviewedBy && <Reviewed lang={lang} />}
       <CtaBand lang={lang} />
@@ -709,6 +824,7 @@ function AboutPage({ lang }) {
       <Split s={S[2]} white />
       <Split s={S[4]} />
       <Stacked s={S[5]} white />
+      <ReviewsSection lang={lang} />
       <Faq lang={lang} faq={c.faq} />
       {aboutUs.reviewedBy && <Reviewed lang={lang} />}
       <CtaBand lang={lang} />
@@ -736,6 +852,7 @@ export function ContactPage({ lang, onFormSubmit }) {
               <HoursTable lang={lang} flat />
               <div className="pg-aside__title" style={{ marginTop: 24 }}>{S[4].h2}</div>
               <Checks body={S[4].body} />
+              <div className="ad-reviews__inline"><ReviewBadge lang={lang} /></div>
             </div>
           </div>
         </div>
@@ -746,6 +863,7 @@ export function ContactPage({ lang, onFormSubmit }) {
       <section className="ad-band" style={{ paddingTop: 72, paddingBottom: 72 }}>
         <div className="ad-wrap"><iframe className="ad-map" src={lang === "fr" ? site.mapEmbed : site.mapEmbedEn} title={lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt"} loading="eager" referrerPolicy="no-referrer-when-downgrade"></iframe></div>
       </section>
+      <ReviewsSection lang={lang} badge={false} />
       <Faq lang={lang} faq={c.faq} />
       <CtaBand lang={lang} hideBooking />
     </SiteLayout>
@@ -786,9 +904,11 @@ function InsurancePage({ lang, pageName }) {
             <div className="pg-aside__card"><div className="pg-aside__title">{site.ctaLabel[lang]}</div><a className="ad-btn ad-btn--primary" href={site.bookingPath[lang]}>{site.ctaLabel[lang]}</a><a className="ad-btn ad-btn--ghost" href={tel} style={{ marginTop: 12 }}><Icon name="phone" size={18} />{PHONE}</a></div>
             <div className="pg-aside__card"><div className="pg-aside__title">{bring.h2}</div><Checks body={bring.body.slice(0, 2)} /></div>
             <div className="pg-aside__card"><div className="pg-aside__title">{L("hoursTitle", lang)}</div><HoursTable lang={lang} flat /></div>
+            <div className="pg-aside__card ad-reviews__inline"><ReviewBadge lang={lang} /></div>
           </aside>
         </div>
       </section>
+      <ReviewsSection lang={lang} badge={false} />
       <Faq lang={lang} faq={c.faq} />
       {page.reviewedBy && <Reviewed lang={lang} />}
       <CtaBand lang={lang} />
@@ -896,6 +1016,7 @@ export function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
               <h2 className="ad-h2" style={{ marginBottom: 16 }}>{T.giftH}</h2>
               <div className="pg-body"><p className="ad-p">{T.giftL}</p><Checks body={T.gift} /><p className="pg-legal">{T.terms}</p></div>
               <div className="ad-btns"><a className="ad-btn ad-btn--primary" href="#reserver">{T.claim}</a></div>
+              <div className="ad-reviews__inline ad-reviews__inline--left"><ReviewBadge lang={lang} /></div>
             </div>
           </div>
         </section>
@@ -913,6 +1034,8 @@ export function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
             <div className="pg-timeline lp-why">{T.why.map((x, i) => <div key={i} className="pg-fact ad-reveal"><div className="pg-card__t">{x.h3}</div><div className="pg-fact__t">{x.body}</div></div>)}</div>
           </div>
         </PhotoBand>
+
+        <ReviewsSection lang={lang} badge={false} />
 
         <section className="ad-band">
           <div className="ad-wrap ad-split" style={{ alignItems: "flex-start" }}>
