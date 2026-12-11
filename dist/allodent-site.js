@@ -224,6 +224,22 @@ var site_default = {
     close: {
       fr: "Fermer",
       en: "Close"
+    },
+    dentistRole: {
+      fr: "Dentiste g\xE9n\xE9raliste",
+      en: "General dentist"
+    },
+    crumbHome: {
+      fr: "Accueil",
+      en: "Home"
+    },
+    crumbAria: {
+      fr: "Fil d'Ariane",
+      en: "Breadcrumb"
+    },
+    citiesCount: {
+      fr: "Choisissez votre ville",
+      en: "Choose your city"
     }
   },
   homeFeaturedServices: [
@@ -236,15 +252,6 @@ var site_default = {
   ],
   logoUrl: "https://vibe.filesafe.space/1796924019351313598/assets/7931226c-9cc4-472b-8a74-3e99c3eb65af.webp",
   mapEmbed: "https://www.google.com/maps?q=116+boulevard+Cardinal-L%C3%A9ger,+Pincourt,+QC+J7W+3Y5&output=embed",
-  formEmbed: {
-    src: "https://api.leadconnectorhq.com/widget/survey/g2Qkthm5GJMjUt7xM8PZ",
-    id: "g2Qkthm5GJMjUt7xM8PZ",
-    script: "https://link.msgsndr.com/js/form_embed.js",
-    title: {
-      fr: "Demande de rendez-vous",
-      en: "Appointment request"
-    }
-  },
   nav: {
     fr: [
       [
@@ -256,7 +263,7 @@ var site_default = {
         "/fr/services/"
       ],
       [
-        "Secteurs desservis",
+        "Villes",
         "/fr/service-areas/"
       ],
       [
@@ -290,6 +297,57 @@ var site_default = {
         "/en/contact/"
       ]
     ]
+  },
+  form: {
+    fr: {
+      first: "Pr\xE9nom",
+      last: "Nom",
+      phone: "T\xE9l\xE9phone",
+      email: "Courriel",
+      lang: "Langue pr\xE9f\xE9r\xE9e",
+      langs: [
+        "Fran\xE7ais",
+        "Anglais"
+      ],
+      reason: "Raison de la visite",
+      reasons: [
+        "Examens et nettoyages",
+        "Plombages et couronnes",
+        "Services esth\xE9tiques",
+        "Chirurgie et urgences",
+        "Autre"
+      ],
+      other: "Pr\xE9cisez",
+      send: "Envoyer ma demande",
+      sending: "Envoi en cours",
+      error: "La demande n'a pas pu \xEAtre envoy\xE9e. Appelez la clinique au 514 453-9810.",
+      consent: "En envoyant ce formulaire, vous acceptez que la clinique vous joigne au sujet de votre demande. Voir notre [[politique de confidentialit\xE9|/fr/privacy-policy/]]."
+    },
+    en: {
+      first: "First name",
+      last: "Last name",
+      phone: "Phone",
+      email: "Email",
+      lang: "Preferred language",
+      langs: [
+        "English",
+        "French"
+      ],
+      reason: "Reason for visit",
+      reasons: [
+        "Checkups and cleanings",
+        "Fillings and crowns",
+        "Cosmetic services",
+        "Surgery and emergencies",
+        "Other"
+      ],
+      other: "Please specify",
+      send: "Send my request",
+      sending: "Sending",
+      error: "Your request could not be sent. Please call the clinic at 514 453-9810.",
+      consent: "By sending this form, you agree that the clinic may contact you about your request. See our [[privacy policy|/en/privacy-policy/]]."
+    },
+    _note: "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
   }
 };
 
@@ -311,9 +369,18 @@ var images_default = {
     buildStep: "Download once into public/images, then generate the favicon sizes from it."
   },
   photos: {
+    _note: 'Null = no photo yet. Sections that need one render without it (hero text centered, photo bands use the dark blue colour). Add real clinic photos here as {"src": "/images/x.webp", "alt": {"fr": "", "en": ""}}.',
     emergency: null,
     about40: null,
-    _note: "Null = render the placeholder block from design/home.html (tinted box, no text). Replace with real clinic photos later."
+    servicesHero: null,
+    serviceHero: null,
+    areasHero: null,
+    aboutHero: null,
+    contactHero: null,
+    insuranceHero: null,
+    offerGift: null,
+    clinicBand: null,
+    team: null
   },
   hero: {
     repoFile: "images/allodent-hero.webp",
@@ -330,27 +397,96 @@ var images_default = {
 var redirects_default = {
   _note: "301 permanent redirects. Old URLs from the WordPress sitemap (Dec 10 2026). Every other old URL keeps its exact path on the new site.",
   hostRules: [
-    { from: "http://allodent.net/*", to: "https://allodent.net/*" },
-    { from: "http://www.allodent.net/*", to: "https://allodent.net/*" },
-    { from: "https://www.allodent.net/*", to: "https://allodent.net/*" }
+    {
+      from: "http://allodent.net/*",
+      to: "https://allodent.net/*"
+    },
+    {
+      from: "http://www.allodent.net/*",
+      to: "https://allodent.net/*"
+    },
+    {
+      from: "https://www.allodent.net/*",
+      to: "https://allodent.net/*"
+    },
+    {
+      from: "https://offer.allodent.net/fr",
+      to: "https://allodent.net/fr/offer/"
+    },
+    {
+      from: "https://offer.allodent.net/en",
+      to: "https://allodent.net/en/offer/"
+    },
+    {
+      from: "https://offer.allodent.net/*",
+      to: "https://allodent.net/fr/offer/"
+    }
   ],
   redirects: [
-    { from: "/", to: "/fr/" },
-    { from: "/fr/dental-care-frequently-asked-questions-ile-perrot-qc/", to: "/fr/" },
-    { from: "/en/dental-care-frequently-asked-questions-ile-perrot-qc/", to: "/en/" },
-    { from: "/fr/whats-the-difference-between-an-orthodontist-and-a-dentist/", to: "/fr/service/invisalign-orthodontics/" },
-    { from: "/en/whats-the-difference-between-an-orthodontist-and-a-dentist/", to: "/en/service/invisalign-orthodontics/" },
-    { from: "/fr/how-to-choose-a-pediatric-dentist-for-my-child/", to: "/fr/service/family-dentistry/" },
-    { from: "/en/how-to-choose-a-pediatric-dentist-for-my-child/", to: "/en/service/family-dentistry/" },
-    { from: "/fr/emergency-dentist-services-with-same-day-appointments-nearby/", to: "/fr/service/emergency/" },
-    { from: "/en/emergency-dentist-services-with-same-day-appointments-nearby/", to: "/en/service/emergency/" },
-    { from: "/fr/articles/", to: "/fr/" },
-    { from: "/en/articles/", to: "/en/" },
-    { from: "/fr/category/uncategorized/", to: "/fr/" },
-    { from: "/en/category/uncategorized/", to: "/en/" },
-    { from: "/fr/zone-de-service/kirkland-qc/", to: "/fr/service-area/kirkland-qc/" },
-    { from: "/fr/zone-de-service/pincourt-qc/", to: "/fr/service-area/pincourt-qc/" },
-    { from: "/fr/zone-de-service/l-ile-perrot-qc/", to: "/fr/service-area/l-ile-perrot-qc/" }
+    {
+      from: "/",
+      to: "/fr/"
+    },
+    {
+      from: "/fr/dental-care-frequently-asked-questions-ile-perrot-qc/",
+      to: "/fr/"
+    },
+    {
+      from: "/en/dental-care-frequently-asked-questions-ile-perrot-qc/",
+      to: "/en/"
+    },
+    {
+      from: "/fr/whats-the-difference-between-an-orthodontist-and-a-dentist/",
+      to: "/fr/service/invisalign-orthodontics/"
+    },
+    {
+      from: "/en/whats-the-difference-between-an-orthodontist-and-a-dentist/",
+      to: "/en/service/invisalign-orthodontics/"
+    },
+    {
+      from: "/fr/how-to-choose-a-pediatric-dentist-for-my-child/",
+      to: "/fr/service/family-dentistry/"
+    },
+    {
+      from: "/en/how-to-choose-a-pediatric-dentist-for-my-child/",
+      to: "/en/service/family-dentistry/"
+    },
+    {
+      from: "/fr/emergency-dentist-services-with-same-day-appointments-nearby/",
+      to: "/fr/service/emergency/"
+    },
+    {
+      from: "/en/emergency-dentist-services-with-same-day-appointments-nearby/",
+      to: "/en/service/emergency/"
+    },
+    {
+      from: "/fr/articles/",
+      to: "/fr/"
+    },
+    {
+      from: "/en/articles/",
+      to: "/en/"
+    },
+    {
+      from: "/fr/category/uncategorized/",
+      to: "/fr/"
+    },
+    {
+      from: "/en/category/uncategorized/",
+      to: "/en/"
+    },
+    {
+      from: "/fr/zone-de-service/kirkland-qc/",
+      to: "/fr/service-area/kirkland-qc/"
+    },
+    {
+      from: "/fr/zone-de-service/pincourt-qc/",
+      to: "/fr/service-area/pincourt-qc/"
+    },
+    {
+      from: "/fr/zone-de-service/l-ile-perrot-qc/",
+      to: "/fr/service-area/l-ile-perrot-qc/"
+    }
   ],
   hreflang: "Every page has fr-CA and en-CA alternates pointing to each other, plus x-default pointing to the /fr/ version."
 };
@@ -376,7 +512,7 @@ var home_default = {
         body: [
           "L'\xCEle-Perrot regroupe quatre villes : Pincourt, L'\xCEle-Perrot, Notre-Dame-de-l'\xCEle-Perrot et Terrasse-Vaudreuil. Notre clinique est \xE0 Pincourt, au c\u0153ur de l'\xEEle, avec du stationnement sur place. Elle est aussi facile d'acc\xE8s depuis Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'\xCEle.",
           "Chez nous, vous voyez un dentiste qui prend le temps de vous \xE9couter. Avant chaque traitement, nous vous expliquons ce que nous avons vu, ce que nous proposons et pourquoi. Vous posez vos questions, puis vous d\xE9cidez.",
-          "Vous venez d'une autre ville de la r\xE9gion? Consultez nos [[secteurs desservis autour de l'\xCEle-Perrot|/fr/service-areas/]]."
+          "Vous venez d'une autre ville de la r\xE9gion? Consultez les [[villes desservies autour de l'\xCEle-Perrot|/fr/service-areas/]]."
         ]
       },
       {
@@ -432,19 +568,19 @@ var home_default = {
     faq: [
       {
         q: "Est-ce que vous acceptez les nouveaux patients?",
-        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges. Appelez-nous au 514 453-9810 ou remplissez le formulaire de notre page de contact. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, des enfants aux a\xEEn\xE9s. Appelez le 514 453-9810 ou remplissez le formulaire de contact. \xC0 la premi\xE8re visite, chaque nouveau patient re\xE7oit une brosse \xE0 dents \xE9lectrique gratuite."
       },
       {
         q: "Avez-vous des rendez-vous d'urgence dentaire le jour m\xEAme?",
-        a: "Oui. Nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture. Appelez la clinique le plus t\xF4t possible dans la journ\xE9e."
+        a: "Oui. Nous gardons des places pour les urgences pendant nos heures d'ouverture. Appelez le 514 453-9810 t\xF4t dans la journ\xE9e : une rage de dents, une dent cass\xE9e ou une couronne d\xE9coll\xE9e peut souvent \xEAtre vue le jour m\xEAme."
       },
       {
         q: "Que faire si j'ai une urgence dentaire quand la clinique est ferm\xE9e?",
-        a: "Composez le 811 pour joindre Info-Sant\xE9 et obtenir un conseil. Si une enflure g\xEAne votre respiration ou votre d\xE9glutition, allez \xE0 l'urgence de l'h\xF4pital ou composez le 911. Appelez-nous d\xE8s l'ouverture suivante."
+        a: "Composez le 811 pour joindre Info-Sant\xE9 et obtenir un conseil. Si une enflure g\xEAne votre respiration ou votre d\xE9glutition, allez \xE0 l'urgence de l'h\xF4pital ou composez le 911. Appelez ensuite la clinique d\xE8s l'ouverture suivante."
       },
       {
         q: "\xCAtes-vous ouverts le soir?",
-        a: "Oui. La clinique est ouverte jusqu'\xE0 20 h le mardi et le mercredi."
+        a: "Oui. La clinique reste ouverte jusqu'\xE0 20 h le mardi et le mercredi. Ces soirs sont pratiques pour les travailleurs, les \xE9tudiants et les parents qui ne peuvent pas venir pendant la journ\xE9e."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
@@ -452,23 +588,23 @@ var home_default = {
       },
       {
         q: "Est-ce que vous acceptez le R\xE9gime canadien de soins dentaires?",
-        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires (RCSD). Apportez votre carte de membre de la Sun Life \xE0 votre rendez-vous."
+        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life \xE0 votre rendez-vous, et nous vous expliquons ce que le r\xE9gime couvre avant de commencer le traitement."
       },
       {
         q: "Qui a droit au R\xE9gime canadien de soins dentaires?",
-        a: "Les r\xE9sidents canadiens aux fins de l'imp\xF4t qui n'ont pas acc\xE8s \xE0 une assurance dentaire et dont le revenu familial net ajust\xE9 est inf\xE9rieur \xE0 90 000 $. Il faut aussi avoir produit sa d\xE9claration de revenus. L'admissibilit\xE9 est confirm\xE9e par le gouvernement f\xE9d\xE9ral, pas par la clinique."
+        a: "Les r\xE9sidents canadiens aux fins de l'imp\xF4t, sans acc\xE8s \xE0 une assurance dentaire, avec un revenu familial net ajust\xE9 inf\xE9rieur \xE0 90 000 $ et une d\xE9claration de revenus produite. Le gouvernement f\xE9d\xE9ral confirme l'admissibilit\xE9, pas la clinique."
       },
       {
         q: "O\xF9 est situ\xE9e la clinique?",
-        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt, sur l'\xCEle-Perrot. Le stationnement est sur place."
+        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt, au c\u0153ur de l'\xCEle-Perrot. Le stationnement est sur place, et la clinique est facile d'acc\xE8s par l'autoroute 20 depuis Vaudreuil-Dorion et l'Ouest-de-l'\xCEle. Appelez avant de venir."
       },
       {
         q: "Quelles langues parle votre \xE9quipe?",
-        a: "Notre \xE9quipe parle fran\xE7ais, anglais, espagnol et roumain."
+        a: "Notre \xE9quipe parle fran\xE7ais, anglais, espagnol et roumain. Vous pouvez poser vos questions et comprendre votre plan de soins dans la langue o\xF9 vous \xEAtes le plus \xE0 l'aise. Dites-nous votre langue en appelant."
       },
       {
         q: "Est-ce que vous soignez les enfants?",
-        a: "Oui. Nos dentistes soignent toute la famille, enfants compris, et un coin de jeu attend les enfants dans la salle d'attente."
+        a: "Oui. Nos dentistes soignent toute la famille, des premi\xE8res dents aux soins des a\xEEn\xE9s. Un coin de jeu attend les enfants dans la salle d'attente, ce qui aide \xE0 rendre la visite plus calme."
       }
     ]
   },
@@ -541,19 +677,19 @@ var home_default = {
     faq: [
       {
         q: "Are you accepting new patients?",
-        a: "Yes. AlloDent accepts new patients of all ages. Call us at 514 453-9810 or fill out the form on our contact page. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, from kids to seniors. Call 514 453-9810 or fill out the contact form. At the first visit, every new patient gets a free electric toothbrush from our team."
       },
       {
         q: "Do you offer same-day emergency dental appointments?",
-        a: "Yes. We offer same-day emergency appointments during our opening hours. Call the clinic as early in the day as you can."
+        a: "Yes. We keep room for emergencies during our opening hours. Call 514 453-9810 early in the day: a toothache, a broken tooth or a loose crown can often be seen the same day."
       },
       {
         q: "What should I do if I have a dental emergency when the clinic is closed?",
-        a: "Call Info-Sant\xE9 at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. Call us as soon as we open."
+        a: "Call Info-Sant\xE9 at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. Then call the clinic as soon as it opens again."
       },
       {
         q: "Are you open in the evening?",
-        a: "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+        a: "Yes. The clinic stays open until 8 p.m. on Tuesday and Wednesday. These evenings work well for workers, students and parents who cannot come in during the day. Call ahead to book."
       },
       {
         q: "What are your opening hours?",
@@ -561,23 +697,23 @@ var home_default = {
       },
       {
         q: "Do you accept the Canadian Dental Care Plan?",
-        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan (CDCP). Bring your Sun Life member card to your appointment."
+        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before starting any treatment."
       },
       {
         q: "Who qualifies for the Canadian Dental Care Plan?",
-        a: "Canadian residents for tax purposes who have no access to dental insurance and whose adjusted family net income is under $90,000. You also need to have filed your tax return. Eligibility is confirmed by the federal government, not by the clinic."
+        a: "Canadian residents for tax purposes with no access to dental insurance, an adjusted family net income under $90,000 and a filed tax return. The federal government confirms eligibility, not the clinic."
       },
       {
         q: "Where is the clinic?",
-        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt, on \xCEle-Perrot. Parking is on site."
+        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt, in the middle of \xCEle Perrot. Parking is on site, and the clinic is easy to reach by Highway 20 from Vaudreuil-Dorion and the West Island."
       },
       {
         q: "What languages does your team speak?",
-        a: "Our team speaks French, English, Spanish and Romanian."
+        a: "Our team speaks French, English, Spanish and Romanian. You can ask your questions and understand your care plan in the language you are most comfortable with. Tell us your language when you call, and we plan for it."
       },
       {
         q: "Do you treat children?",
-        a: "Yes. Our dentists care for the whole family, kids included, and there is a play area for children in the waiting room."
+        a: "Yes. Our dentists care for the whole family, from first teeth to senior care. A play area waits for kids in the waiting room, which helps make the visit calmer."
       }
     ]
   },
@@ -646,27 +782,27 @@ var about_us_default = {
     faq: [
       {
         q: "Depuis quand la clinique existe-t-elle?",
-        a: "La clinique soigne les familles de Pincourt et de l'\xCEle-Perrot depuis plus de 40 ans."
+        a: "La clinique soigne les familles de Pincourt et de l'\xCEle-Perrot depuis plus de 40 ans. Aujourd'hui, trois dentistes g\xE9n\xE9ralistes y re\xE7oivent les enfants, les adultes et les a\xEEn\xE9s de toute la r\xE9gion."
       },
       {
         q: "Qui sont les dentistes d'AlloDent?",
-        a: "La Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene. Ce sont des dentistes g\xE9n\xE9ralistes."
+        a: "La Dre Nicoletta Dolea, la Dre Yasmine Bouferguene et la Dre Sabrina Bouferguene. Ce sont des dentistes g\xE9n\xE9ralistes qui offrent les examens, les traitements et les remplacements de dents, et qui dirigent vers un sp\xE9cialiste au besoin."
       },
       {
         q: "Quelles langues parle votre \xE9quipe?",
-        a: "Fran\xE7ais, anglais, espagnol et roumain."
+        a: "Notre \xE9quipe parle fran\xE7ais, anglais, espagnol et roumain. Bien comprendre son traitement aide \xE0 prendre de bonnes d\xE9cisions, alors posez vos questions dans la langue o\xF9 vous \xEAtes le plus \xE0 l'aise."
       },
       {
         q: "Est-ce que la clinique convient aux enfants?",
-        a: "Oui. Nos dentistes soignent toute la famille et un coin de jeu attend les enfants dans la salle d'attente."
+        a: "Oui. Nos dentistes soignent les enfants d\xE8s leurs premi\xE8res dents et prennent le temps de les rassurer. Un coin de jeu dans la salle d'attente aide aussi les plus jeunes \xE0 se sentir \xE0 l'aise."
       },
       {
         q: "J'ai peur du dentiste. Que puis-je faire?",
-        a: "Dites-le-nous quand vous prenez rendez-vous. Nous prenons le temps de tout expliquer avant de commencer, et nous pouvons vous parler de nos options de s\xE9dation dentaire."
+        a: "Dites-le-nous en prenant rendez-vous. Nous expliquons chaque \xE9tape avant de commencer, vous pouvez demander une pause \xE0 tout moment, et le dentiste peut vous parler de la s\xE9dation dentaire si elle convient \xE0 votre cas."
       },
       {
         q: "Y a-t-il du stationnement?",
-        a: "Oui. Le stationnement est sur place."
+        a: "Oui. Le stationnement est sur place, devant la clinique du 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt. C'est pratique pour les familles avec de jeunes enfants et pour les patients \xE0 mobilit\xE9 r\xE9duite."
       }
     ]
   },
@@ -723,27 +859,27 @@ var about_us_default = {
     faq: [
       {
         q: "How long has the clinic been open?",
-        a: "The clinic has cared for families in Pincourt and on \xCEle-Perrot for over 40 years."
+        a: "The clinic has cared for families in Pincourt and on \xCEle Perrot for over 40 years. Today, three general dentists see kids, adults and seniors from across the area. It is a true neighbourhood clinic."
       },
       {
         q: "Who are the dentists at AlloDent?",
-        a: "Dr. Nicoletta Dolea, Dr. Yasmine Bouferguene and Dr. Sabrina Bouferguene. They are general dentists."
+        a: "Dr. Nicoletta Dolea, Dr. Yasmine Bouferguene and Dr. Sabrina Bouferguene. They are general dentists who provide checkups, treatments and tooth replacement, and refer you to a specialist when a case needs one."
       },
       {
         q: "What languages does your team speak?",
-        a: "French, English, Spanish and Romanian."
+        a: "Our team speaks French, English, Spanish and Romanian. Understanding your treatment helps you make good decisions, so ask your questions in the language you are most comfortable with. Tell us your language when you call."
       },
       {
         q: "Is the clinic good for kids?",
-        a: "Yes. Our dentists care for the whole family, and there is a play area for kids in the waiting room."
+        a: "Yes. Our dentists see kids from their first teeth and take time to reassure them. A play area in the waiting room also helps younger children feel at ease. Bring a favourite toy if it helps."
       },
       {
         q: "I am scared of the dentist. What can I do?",
-        a: "Tell us when you book. We take the time to explain everything before we start, and we can talk to you about our sedation dentistry options."
+        a: "Tell us when you book. We explain each step before we start, you can ask for a break at any time, and the dentist can talk to you about sedation dentistry if it fits your case."
       },
       {
         q: "Is there parking?",
-        a: "Yes. Parking is on site."
+        a: "Yes. Parking is on site, in front of the clinic at 116 Cardinal-L\xE9ger Blvd in Pincourt. It is handy for families with young children and for patients with reduced mobility."
       }
     ]
   }
@@ -814,19 +950,19 @@ var contact_default = {
     faq: [
       {
         q: "Comment prendre rendez-vous chez AlloDent?",
-        a: "Appelez la clinique au 514 453-9810 ou remplissez le formulaire de cette page. Nous vous rappelons pour fixer l'heure."
+        a: "Appelez la clinique au 514 453-9810 ou remplissez le formulaire de cette page avec votre nom, votre t\xE9l\xE9phone et la raison de votre visite. Notre \xE9quipe vous rappelle pour fixer l'heure qui vous convient."
       },
       {
         q: "Quel est le moyen le plus rapide pour une urgence?",
-        a: "Appelez directement la clinique au 514 453-9810 le plus t\xF4t possible dans la journ\xE9e. Nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture."
+        a: "Appelez directement le 514 453-9810, le plus t\xF4t possible dans la journ\xE9e. Le t\xE9l\xE9phone est plus rapide que le formulaire, et nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture."
       },
       {
         q: "\xCAtes-vous ouverts la fin de semaine?",
-        a: "Non. La clinique est ferm\xE9e le samedi et le dimanche. Elle est ouverte jusqu'\xE0 20 h le mardi et le mercredi."
+        a: "Non. La clinique est ferm\xE9e le samedi et le dimanche. Pour \xE9viter de manquer le travail, elle reste ouverte jusqu'\xE0 20 h le mardi et le mercredi. La fin de semaine, Info-Sant\xE9 r\xE9pond au 811."
       },
       {
         q: "O\xF9 se trouve la clinique?",
-        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt, sur l'\xCEle-Perrot. Le stationnement est sur place."
+        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt, sur l'\xCEle-Perrot. Le stationnement est sur place. Depuis Vaudreuil-Dorion, prenez le pont Taschereau. Depuis l'Ouest-de-l'\xCEle, prenez le pont Galipeault par l'autoroute 20. C'est \xE0 quelques minutes de la gare exo."
       }
     ]
   },
@@ -882,19 +1018,19 @@ var contact_default = {
     faq: [
       {
         q: "How do I book an appointment at AlloDent?",
-        a: "Call the clinic at 514 453-9810 or fill out the form on this page. We call you back to set a time."
+        a: "Call the clinic at 514 453-9810 or fill out the form on this page with your name, phone number and the reason for your visit. Our team calls you back to set a time that works."
       },
       {
         q: "What is the fastest way to get seen for an emergency?",
-        a: "Call the clinic directly at 514 453-9810 as early in the day as you can. We offer same-day emergency appointments during our opening hours."
+        a: "Call 514 453-9810 directly, as early in the day as you can. The phone is faster than the form, and we offer same-day emergency appointments during our opening hours. Explain what happened when you call."
       },
       {
         q: "Are you open on weekends?",
-        a: "No. The clinic is closed on Saturday and Sunday. It is open until 8 p.m. on Tuesday and Wednesday."
+        a: "No. The clinic is closed on Saturday and Sunday. So you don't miss work, it stays open until 8 p.m. on Tuesday and Wednesday. On weekends, Info-Sant\xE9 answers at 811."
       },
       {
         q: "Where is the clinic?",
-        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt, on \xCEle-Perrot. Parking is on site."
+        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt, on \xCEle Perrot. Parking is on site. From Vaudreuil-Dorion, take the Taschereau Bridge. From the West Island, take the Galipeault Bridge on Highway 20."
       }
     ]
   }
@@ -1065,19 +1201,19 @@ var services_default = {
     faq: [
       {
         q: "Quels services dentaires offrez-vous?",
-        a: "Examens, nettoyages, urgences dentaires, obturations, traitements de canal, couronnes, extractions, dents de sagesse, traitement des gencives, d\xE9pistage du cancer de la bouche, proth\xE8ses, implants, blanchiment, dentisterie esth\xE9tique, orthodontie et s\xE9dation dentaire."
+        a: "Examens, nettoyages, urgences, obturations, traitements de canal, couronnes, extractions, dents de sagesse, traitement des gencives, d\xE9pistage du cancer de la bouche, proth\xE8ses, implants, blanchiment, dentisterie esth\xE9tique, orthodontie et s\xE9dation, tous \xE0 Pincourt."
       },
       {
         q: "Par o\xF9 commencer si je n'ai pas vu de dentiste depuis longtemps?",
-        a: "Par un examen dentaire. Le dentiste v\xE9rifie vos dents et vos gencives, puis vous explique ce qui doit \xEAtre fait en premier."
+        a: "Par un examen dentaire complet. Le dentiste v\xE9rifie vos dents et vos gencives, prend des radiographies au besoin, puis vous explique quoi traiter en premier. Plusieurs patients reviennent apr\xE8s des ann\xE9es, sans jugement."
       },
       {
         q: "Les soins sont-ils offerts par des sp\xE9cialistes?",
-        a: "Non. Les soins sont offerts par des dentistes g\xE9n\xE9ralistes. Quand un cas demande un sp\xE9cialiste, nous vous le disons."
+        a: "Non. Les soins sont offerts par des dentistes g\xE9n\xE9ralistes. Ils traitent la plupart des besoins dentaires de la famille et vous dirigent vers un sp\xE9cialiste, comme un orthodontiste ou un chirurgien buccal, quand un cas le demande."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il ces services?",
-        a: "Le r\xE9gime couvre plusieurs services, mais pas tous, et la couverture d\xE9pend de votre revenu familial. Apportez votre carte de membre et posez-nous la question avant votre traitement."
+        a: "Le r\xE9gime couvre plusieurs services, comme les examens, les nettoyages, les obturations et les proth\xE8ses, mais pas les soins esth\xE9tiques. La part couverte d\xE9pend de votre revenu familial. Apportez votre carte de membre."
       }
     ]
   },
@@ -1237,19 +1373,19 @@ var services_default = {
     faq: [
       {
         q: "What dental services do you offer?",
-        a: "Checkups, cleanings, dental emergencies, fillings, root canals, crowns, extractions, wisdom teeth removal, gum disease treatment, oral cancer screening, dentures, implants, teeth whitening, cosmetic dentistry, orthodontics and sedation dentistry."
+        a: "Checkups, cleanings, emergencies, fillings, root canals, crowns, extractions, wisdom teeth, gum treatment, oral cancer screening, dentures, implants, whitening, cosmetic dentistry, orthodontics and sedation, all in Pincourt. Each service has its own page with details and answers."
       },
       {
         q: "Where do I start if I have not seen a dentist in a long time?",
-        a: "With a checkup. The dentist checks your teeth and gums, then explains what needs to be done first."
+        a: "With a complete dental checkup. The dentist checks your teeth and gums, takes X-rays if needed, then explains what to treat first. Many patients come back after years away, with no judgment."
       },
       {
         q: "Is care provided by specialists?",
-        a: "No. Care is provided by general dentists. When a case needs a specialist, we tell you."
+        a: "No. Care is provided by general dentists. They handle most of a family's dental needs and refer you to a specialist, such as an orthodontist or oral surgeon, when a case calls for it."
       },
       {
         q: "Does the Canadian Dental Care Plan cover these services?",
-        a: "The plan covers many services, but not all, and coverage depends on your family income. Bring your member card and ask us before your treatment."
+        a: "The plan covers many services, such as checkups, cleanings, fillings and dentures, but not cosmetic care. The covered share depends on your family income. Bring your member card. We check coverage with you before treatment."
       }
     ]
   }
@@ -1319,27 +1455,27 @@ var general_dentistry_default = {
     faq: [
       {
         q: "Combien de temps dure un examen dentaire?",
-        a: "Le temps d\xE9pend de votre bouche et de ce qui doit \xEAtre v\xE9rifi\xE9. Demandez-nous la dur\xE9e pr\xE9vue quand vous prenez rendez-vous."
+        a: "Un examen complet prend habituellement entre 30 et 60 minutes, selon vos besoins, les radiographies et le nettoyage fait le m\xEAme jour. Demandez-nous la dur\xE9e pr\xE9vue quand vous prenez rendez-vous."
       },
       {
         q: "\xC0 quelle fr\xE9quence faut-il passer un examen dentaire?",
-        a: "Cela d\xE9pend de votre sant\xE9 dentaire. Le dentiste vous recommande une fr\xE9quence apr\xE8s votre examen."
+        a: "Pour la plupart des gens, un examen tous les six \xE0 douze mois suffit. Si vous avez des caries fr\xE9quentes ou une maladie des gencives, le dentiste peut recommander des visites plus rapproch\xE9es."
       },
       {
         q: "Est-ce que l'examen fait mal?",
-        a: "Non, un examen ne fait habituellement pas mal. Si vos dents ou vos gencives sont sensibles, dites-le au dentiste."
+        a: "Non. L'examen ne fait habituellement pas mal : le dentiste regarde et touche doucement les dents et les gencives. Si une zone est sensible, dites-le, et nous ajustons notre fa\xE7on de faire."
       },
       {
         q: "Faut-il des radiographies \xE0 chaque visite?",
-        a: "Non. Le dentiste d\xE9cide selon votre cas et le temps \xE9coul\xE9 depuis vos derni\xE8res radiographies."
+        a: "Non. Le dentiste d\xE9cide selon votre \xE2ge, votre risque de caries et le temps \xE9coul\xE9 depuis vos derni\xE8res radiographies. Les radiographies num\xE9riques permettent de voir ce qui est cach\xE9 entre les dents et sous les gencives."
       },
       {
         q: "Acceptez-vous les nouveaux patients pour un examen?",
-        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, \xE0 Pincourt sur l'\xCEle-Perrot."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, \xE0 Pincourt sur l'\xCEle-Perrot. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       },
       {
         q: "Quoi apporter \xE0 mon premier examen?",
-        a: "La liste de vos m\xE9dicaments, les renseignements de votre assurance dentaire ou votre carte du R\xE9gime canadien de soins dentaires."
+        a: "Apportez la liste de vos m\xE9dicaments, les renseignements de votre assurance dentaire ou votre carte du R\xE9gime canadien de soins dentaires, et vos anciennes radiographies si vous les avez. Arrivez quelques minutes en avance."
       }
     ]
   },
@@ -1397,27 +1533,27 @@ var general_dentistry_default = {
     faq: [
       {
         q: "How long does a dental checkup take?",
-        a: "It depends on your mouth and what needs to be checked. Ask us how long to plan for when you book."
+        a: "A complete checkup usually takes 30 to 60 minutes, depending on your needs, the X-rays and whether a cleaning is done the same day. Ask us how long to plan for when you book."
       },
       {
         q: "How often should I get a dental checkup?",
-        a: "It depends on your dental health. The dentist recommends how often to come back after your checkup."
+        a: "For most people, a checkup every six to twelve months is enough. If you get frequent cavities or have gum disease, the dentist may recommend more frequent visits. Your mouth sets the pace, not a fixed rule."
       },
       {
         q: "Does a checkup hurt?",
-        a: "No, a checkup usually does not hurt. If your teeth or gums are sensitive, tell the dentist."
+        a: "No. A checkup usually does not hurt: the dentist gently looks at and checks your teeth and gums. If an area is sensitive, tell us and we adjust how we work."
       },
       {
         q: "Do I need X-rays at every visit?",
-        a: "No. The dentist decides based on your case and how long it has been since your last X-rays."
+        a: "No. The dentist decides based on your age, your cavity risk and the time since your last X-rays. Digital X-rays show what is hidden between teeth and under the gums."
       },
       {
         q: "Are you accepting new patients for checkups?",
-        a: "Yes. AlloDent accepts new patients of all ages in Pincourt, on \xCEle-Perrot."
+        a: "Yes. AlloDent accepts new patients of all ages in Pincourt, on \xCEle Perrot. New patients get a free electric toothbrush at their first visit. Call 514 453-9810 to book. Evening visits are possible on Tuesday and Wednesday."
       },
       {
         q: "What should I bring to my first checkup?",
-        a: "A list of your medications, your dental insurance details or your Canadian Dental Care Plan card."
+        a: "Bring a list of your medications, your dental insurance details or your Canadian Dental Care Plan card, and your old X-rays if you have them. Arrive a few minutes early."
       }
     ]
   }
@@ -1485,23 +1621,23 @@ var teeth_cleaning_default = {
     faq: [
       {
         q: "Est-ce qu'un nettoyage dentaire fait mal?",
-        a: "La plupart des patients ne ressentent qu'un l\xE9ger inconfort. Si vos gencives sont sensibles, dites-le et nous ajustons."
+        a: "La plupart des patients ressentent seulement une l\xE9g\xE8re pression ou un peu d'inconfort. Si vos gencives sont sensibles ou si le tartre est important, dites-le, et nous ajustons le rythme pour que vous restiez \xE0 l'aise."
       },
       {
         q: "Pourquoi mes gencives saignent pendant le nettoyage?",
-        a: "Des gencives qui saignent sont souvent irrit\xE9es par la plaque et le tartre. Le dentiste v\xE9rifie si un traitement des gencives est n\xE9cessaire."
+        a: "Des gencives qui saignent sont souvent irrit\xE9es par la plaque et le tartre, un signe de gingivite. Le saignement diminue habituellement avec de bons soins \xE0 la maison. Le dentiste v\xE9rifie si un traitement des gencives est n\xE9cessaire."
       },
       {
         q: "\xC0 quelle fr\xE9quence faut-il un nettoyage?",
-        a: "Cela d\xE9pend de la quantit\xE9 de tartre qui se forme et de la sant\xE9 de vos gencives. Le dentiste vous recommande une fr\xE9quence."
+        a: "Pour la plupart des gens, tous les six \xE0 douze mois. Si le tartre se forme vite ou si vous avez une maladie des gencives, le dentiste peut recommander un nettoyage tous les trois ou quatre mois."
       },
       {
         q: "Le nettoyage blanchit-il les dents?",
-        a: "Il enl\xE8ve des taches de surface, mais il ne change pas la couleur naturelle des dents. Pour cela, voyez notre service de blanchiment des dents."
+        a: "Le nettoyage enl\xE8ve les taches de surface caus\xE9es par le caf\xE9, le th\xE9 ou le tabac, mais il ne change pas la couleur naturelle de l'\xE9mail. Pour \xE9claircir les dents, voyez notre service de blanchiment."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il le nettoyage?",
-        a: "Le nettoyage fait partie des services de pr\xE9vention du r\xE9gime, selon les r\xE8gles et limites du r\xE9gime. Apportez votre carte de membre."
+        a: "Oui. Le nettoyage fait partie des services de pr\xE9vention du r\xE9gime, selon ses r\xE8gles et ses limites de fr\xE9quence. La part couverte d\xE9pend de votre revenu familial. Apportez votre carte de membre de la Sun Life."
       }
     ]
   },
@@ -1557,23 +1693,23 @@ var teeth_cleaning_default = {
     faq: [
       {
         q: "Does a teeth cleaning hurt?",
-        a: "Most patients only feel mild discomfort. If your gums are sensitive, tell us and we adjust."
+        a: "Most patients only feel slight pressure or mild discomfort. If your gums are sensitive or there is a lot of tartar, tell us and we adjust the pace so you stay comfortable."
       },
       {
         q: "Why do my gums bleed during a cleaning?",
-        a: "Bleeding gums are often irritated by plaque and tartar. The dentist checks if gum treatment is needed."
+        a: "Gums that bleed are often irritated by plaque and tartar, a sign of gingivitis. The bleeding usually eases with good home care. The dentist checks whether gum treatment is needed."
       },
       {
         q: "How often do I need a cleaning?",
-        a: "It depends on how much tartar builds up and the health of your gums. The dentist recommends how often."
+        a: "For most people, every six to twelve months. If tartar builds up fast or you have gum disease, the dentist may recommend a cleaning every three or four months. Your gums set the schedule."
       },
       {
         q: "Will a cleaning whiten my teeth?",
-        a: "It removes surface stains, but it does not change the natural colour of your teeth. For that, see our teeth whitening service."
+        a: "A cleaning removes surface stains from coffee, tea or tobacco, but it does not change the natural colour of your enamel. To lighten your teeth, see our teeth whitening service."
       },
       {
         q: "Does the Canadian Dental Care Plan cover cleanings?",
-        a: "Cleanings are part of the plan's preventive services, under the plan's rules and limits. Bring your member card."
+        a: "Yes. Cleanings are part of the plan's preventive services, under its rules and frequency limits. The covered share depends on your family income. Bring your Sun Life member card. We explain any cost before we start."
       }
     ]
   }
@@ -1643,27 +1779,27 @@ var family_dentistry_default = {
     faq: [
       {
         q: "\xC0 quel \xE2ge amener mon enfant chez le dentiste?",
-        a: "T\xF4t, d\xE8s l'apparition des premi\xE8res dents, pour que l'enfant s'habitue. Le dentiste vous conseille ensuite sur la fr\xE9quence des visites."
+        a: "D\xE8s l'apparition de la premi\xE8re dent ou vers l'\xE2ge d'un an. Une visite t\xF4t habitue l'enfant au dentiste avant qu'il ait besoin d'un traitement, et vous recevez des conseils de brossage adapt\xE9s \xE0 son \xE2ge."
       },
       {
         q: "Soignez-vous les enfants anxieux?",
-        a: "Oui. Nous prenons le temps d'expliquer et de rassurer. Dites-nous \xE0 l'avance si votre enfant a peur."
+        a: "Oui. Nous prenons le temps d'expliquer chaque \xE9tape avec des mots simples et de laisser l'enfant s'habituer. Dites-nous \xE0 l'avance si votre enfant a peur, pour que nous pr\xE9voyions plus de temps."
       },
       {
         q: "Peut-on prendre des rendez-vous pour toute la famille le m\xEAme jour?",
-        a: "Souvent, oui. Demandez-le quand vous appelez la clinique."
+        a: "Souvent, oui. Demandez-le en appelant le 514 453-9810. Regrouper les rendez-vous de la famille \xE9vite plusieurs d\xE9placements, surtout le mardi et le mercredi, quand la clinique est ouverte jusqu'\xE0 20 h."
       },
       {
         q: "Y a-t-il un coin de jeu pour les enfants?",
-        a: "Oui, un coin de jeu attend les enfants dans la salle d'attente."
+        a: "Oui. Un coin de jeu attend les enfants dans la salle d'attente. Il aide les plus jeunes \xE0 patienter calmement pendant le rendez-vous d'un fr\xE8re, d'une s\u0153ur ou d'un parent."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il les enfants?",
-        a: "Les enfants admissibles peuvent \xEAtre inscrits au r\xE9gime. Apportez la carte de membre de votre enfant."
+        a: "Oui, si l'enfant est admissible. Les enfants peuvent \xEAtre inscrits au r\xE9gime quand la famille n'a pas d'assurance dentaire et que son revenu familial net ajust\xE9 est inf\xE9rieur \xE0 90 000 $. Apportez sa carte de membre."
       },
       {
         q: "\xCAtes-vous ouverts apr\xE8s l'\xE9cole?",
-        a: "Oui. La clinique est ouverte jusqu'\xE0 20 h le mardi et le mercredi."
+        a: "Oui. La clinique est ouverte jusqu'\xE0 20 h le mardi et le mercredi, ce qui permet de venir apr\xE8s l'\xE9cole ou le travail sans manquer de cours. Les autres jours, elle ferme entre 15 h et 17 h."
       }
     ]
   },
@@ -1721,27 +1857,27 @@ var family_dentistry_default = {
     faq: [
       {
         q: "When should my child first see a dentist?",
-        a: "Early, once the first teeth come in, so your child gets used to it. The dentist then advises how often to come back."
+        a: "When the first tooth comes in, or around age one. An early visit gets your child used to the dentist before they need treatment, and you get brushing tips suited to their age."
       },
       {
         q: "Do you treat nervous kids?",
-        a: "Yes. We take time to explain and reassure. Tell us ahead of time if your child is scared."
+        a: "Yes. We take time to explain each step in simple words and let your child get used to things. Tell us ahead of time if your child is scared, so we can plan more time."
       },
       {
         q: "Can the whole family be seen on the same day?",
-        a: "Often, yes. Ask when you call the clinic."
+        a: "Often, yes. Ask when you call 514 453-9810. Booking the family together saves trips, especially on Tuesday and Wednesday, when the clinic is open until 8 p.m. Tell us how many people need a visit."
       },
       {
         q: "Is there a play area for kids?",
-        a: "Yes, there is a play area for kids in the waiting room."
+        a: "Yes. A play area waits for kids in the waiting room. It helps younger children wait calmly during a brother's, sister's or parent's appointment. Parents can focus on their own visit while kids play nearby."
       },
       {
         q: "Does the Canadian Dental Care Plan cover children?",
-        a: "Eligible children can be enrolled in the plan. Bring your child's member card."
+        a: "Yes, if your child is eligible. Children can be enrolled when the family has no dental insurance and an adjusted family net income under $90,000. Bring their member card."
       },
       {
         q: "Are you open after school?",
-        a: "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+        a: "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday, so you can come after school or work without missing class. On other days, it closes between 3 p.m. and 5 p.m."
       }
     ]
   }
@@ -1816,31 +1952,31 @@ var emergency_default = {
     faq: [
       {
         q: "Avez-vous des rendez-vous d'urgence dentaire le jour m\xEAme?",
-        a: "Oui. AlloDent offre des rendez-vous d'urgence le jour m\xEAme pendant ses heures d'ouverture. Appelez le 514 453-9810 t\xF4t dans la journ\xE9e."
+        a: "Oui. AlloDent offre des rendez-vous d'urgence le jour m\xEAme pendant ses heures d'ouverture. Appelez le 514 453-9810 le plus t\xF4t possible : plus vous appelez t\xF4t, plus il est facile de vous trouver une place."
       },
       {
         q: "Y a-t-il un dentiste d'urgence ouvert le soir \xE0 l'\xCEle-Perrot?",
-        a: "AlloDent est ouvert jusqu'\xE0 20 h le mardi et le mercredi. Les autres jours, la clinique ferme entre 15 h et 17 h selon le jour."
+        a: "AlloDent est ouvert jusqu'\xE0 20 h le mardi et le mercredi, \xE0 Pincourt sur l'\xCEle-Perrot. Les autres jours de semaine, la clinique ferme entre 15 h et 17 h. Appelez avant de venir."
       },
       {
         q: "Que faire si j'ai une urgence dentaire la fin de semaine?",
-        a: "La clinique est ferm\xE9e le samedi et le dimanche. Composez le 811 pour un conseil d'Info-Sant\xE9. En cas d'enflure qui g\xEAne la respiration, allez \xE0 l'urgence de l'h\xF4pital ou composez le 911."
+        a: "La clinique est ferm\xE9e le samedi et le dimanche. Composez le 811 pour un conseil d'Info-Sant\xE9. Si une enflure g\xEAne la respiration ou si la fi\xE8vre est forte, allez \xE0 l'urgence de l'h\xF4pital ou composez le 911."
       },
       {
         q: "Que faire si une dent est sortie apr\xE8s un coup?",
-        a: "Tenez la dent par la couronne, gardez-la dans du lait ou remettez-la doucement en place, et appelez un dentiste imm\xE9diatement."
+        a: "Tenez la dent par la couronne, jamais par la racine, et ne la frottez pas. Remettez-la doucement en place ou gardez-la dans du lait, puis appelez imm\xE9diatement. Une dent replac\xE9e dans l'heure a plus de chances d'\xEAtre sauv\xE9e."
       },
       {
         q: "Une rage de dents peut-elle partir toute seule?",
-        a: "La douleur peut diminuer, mais la cause reste souvent pr\xE9sente, comme une infection. Faites examiner la dent m\xEAme si la douleur baisse."
+        a: "La douleur peut diminuer, mais la cause reste souvent pr\xE9sente, comme une carie profonde ou une infection. Une infection non trait\xE9e peut s'\xE9tendre. Faites examiner la dent m\xEAme si la douleur baisse."
       },
       {
         q: "Acceptez-vous les urgences de nouveaux patients?",
-        a: "Oui. Vous n'avez pas besoin d'\xEAtre d\xE9j\xE0 patient chez AlloDent pour une urgence."
+        a: "Oui. Vous n'avez pas besoin d'\xEAtre d\xE9j\xE0 patient chez AlloDent pour une urgence. Apportez la liste de vos m\xE9dicaments et, si vous l'avez, votre carte d'assurance ou du R\xE9gime canadien de soins dentaires."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il les urgences?",
-        a: "Plusieurs soins d'urgence font partie des services du r\xE9gime, selon ses r\xE8gles. Apportez votre carte de membre."
+        a: "Plusieurs soins d'urgence, comme l'examen, les radiographies, l'extraction ou le soulagement de la douleur, font partie des services du r\xE9gime, selon ses r\xE8gles. La part couverte d\xE9pend de votre revenu familial."
       }
     ]
   },
@@ -1903,31 +2039,31 @@ var emergency_default = {
     faq: [
       {
         q: "Do you offer same-day emergency dental appointments?",
-        a: "Yes. AlloDent offers same-day emergency appointments during opening hours. Call 514 453-9810 early in the day."
+        a: "Yes. AlloDent offers same-day emergency appointments during opening hours. Call 514 453-9810 as early as you can: the earlier you call, the easier it is to find you a spot."
       },
       {
         q: "Is there an emergency dentist open in the evening in Pincourt?",
-        a: "AlloDent is open until 8 p.m. on Tuesday and Wednesday. On other weekdays, the clinic closes between 3 p.m. and 5 p.m. depending on the day."
+        a: "AlloDent is open until 8 p.m. on Tuesday and Wednesday in Pincourt, on \xCEle Perrot. On other weekdays, the clinic closes between 3 p.m. and 5 p.m. Call before coming in."
       },
       {
         q: "What if I have a dental emergency on the weekend?",
-        a: "The clinic is closed on Saturday and Sunday. Call Info-Sant\xE9 at 811 for advice. If swelling makes it hard to breathe, go to the hospital emergency room or call 911."
+        a: "The clinic is closed on Saturday and Sunday. Call Info-Sant\xE9 at 811 for advice. If swelling makes breathing hard or the fever is high, go to the hospital emergency room or call 911."
       },
       {
         q: "What should I do if a tooth gets knocked out?",
-        a: "Hold it by the crown, keep it in milk or gently put it back in place, and call a dentist right away."
+        a: "Hold the tooth by the crown, never the root, and don't scrub it. Gently put it back in place or keep it in milk, then call right away. A tooth replaced within the hour has a better chance."
       },
       {
         q: "Can a toothache go away on its own?",
-        a: "The pain may ease, but the cause, such as an infection, is often still there. Have the tooth checked even if the pain goes down."
+        a: "The pain may ease, but the cause is often still there, such as a deep cavity or an infection. An untreated infection can spread. Have the tooth checked even if the pain goes down."
       },
       {
         q: "Do you see emergencies for new patients?",
-        a: "Yes. You don't need to be an AlloDent patient already to come in for an emergency."
+        a: "Yes. You don't need to be an AlloDent patient already to come in for an emergency. Bring a list of your medications and, if you have one, your insurance or Canadian Dental Care Plan card."
       },
       {
         q: "Does the Canadian Dental Care Plan cover emergencies?",
-        a: "Many emergency treatments are part of the plan's services, under its rules. Bring your member card."
+        a: "Many emergency treatments, such as the exam, X-rays, extraction or pain relief, are part of the plan's services, under its rules. The covered share depends on your family income. Bring your member card."
       }
     ]
   }
@@ -1998,23 +2134,23 @@ var oral_cancer_screening_default = {
     faq: [
       {
         q: "Le d\xE9pistage du cancer de la bouche fait-il mal?",
-        a: "Non. C'est un examen visuel et au toucher, sans douleur."
+        a: "Non. Le dentiste regarde et palpe doucement votre bouche, votre langue, vos joues et votre cou. Il n'y a ni aiguille ni instrument douloureux, et l'examen ne demande aucune pr\xE9paration de votre part."
       },
       {
         q: "Combien de temps dure le d\xE9pistage?",
-        a: "Quelques minutes. Il se fait pendant l'examen dentaire."
+        a: "Quelques minutes seulement. Le d\xE9pistage se fait pendant votre examen dentaire r\xE9gulier, sans rendez-vous s\xE9par\xE9. C'est une fa\xE7on simple de rep\xE9rer t\xF4t un changement qui m\xE9rite d'\xEAtre surveill\xE9. Elle se fait \xE0 chaque examen."
       },
       {
         q: "Qui devrait passer un d\xE9pistage?",
-        a: "Tous les adultes. C'est encore plus important si vous fumez, si vous buvez de l'alcool r\xE9guli\xE8rement ou si vous avez plus de 40 ans."
+        a: "Tous les adultes, \xE0 chaque examen. Le d\xE9pistage est encore plus important si vous fumez, si vous buvez de l'alcool r\xE9guli\xE8rement, si vous avez plus de 40 ans ou si vous passez beaucoup de temps au soleil."
       },
       {
         q: "Une plaie dans la bouche, est-ce grave?",
-        a: "La plupart des plaies gu\xE9rissent en une \xE0 deux semaines. Une plaie qui ne gu\xE9rit pas apr\xE8s deux semaines doit \xEAtre examin\xE9e par un dentiste."
+        a: "La plupart des plaies gu\xE9rissent seules en une \xE0 deux semaines, apr\xE8s une morsure ou un aliment trop chaud. Une plaie, une tache blanche ou rouge qui dure plus de deux semaines doit \xEAtre vue par un dentiste."
       },
       {
         q: "Que se passe-t-il si le dentiste trouve une zone suspecte?",
-        a: "Il vous explique ce qu'il voit, et peut vous demander de revenir ou vous diriger vers un sp\xE9cialiste pour une \xE9valuation."
+        a: "Le dentiste vous explique ce qu'il voit, sans vous alarmer. Il peut vous demander de revenir dans quelques semaines pour revoir la zone, ou vous diriger vers un sp\xE9cialiste pour une \xE9valuation plus pouss\xE9e."
       }
     ]
   },
@@ -2073,23 +2209,23 @@ var oral_cancer_screening_default = {
     faq: [
       {
         q: "Does oral cancer screening hurt?",
-        a: "No. It is a visual and hands-on check with no pain."
+        a: "No. The dentist gently looks at and feels your mouth, tongue, cheeks and neck. There are no needles or painful tools, and the screening needs no preparation on your part."
       },
       {
         q: "How long does the screening take?",
-        a: "A few minutes. It is done during your dental checkup."
+        a: "Only a few minutes. The screening is done during your regular checkup, with no separate appointment. It is a simple way to spot early a change that deserves a closer look."
       },
       {
         q: "Who should get screened?",
-        a: "All adults. It matters even more if you smoke, drink alcohol regularly or are over 40."
+        a: "All adults, at every checkup. Screening matters even more if you smoke, drink alcohol regularly, are over 40 or spend a lot of time in the sun. Early detection makes treatment simpler."
       },
       {
         q: "Is a mouth sore serious?",
-        a: "Most sores heal in one to two weeks. A sore that doesn't heal after two weeks should be checked by a dentist."
+        a: "Most sores heal on their own in one to two weeks, after a bite or hot food. A sore, or a white or red patch, that lasts more than two weeks should be seen by a dentist."
       },
       {
         q: "What happens if the dentist finds a suspicious area?",
-        a: "They explain what they see, and may ask you to come back or refer you to a specialist for a closer look."
+        a: "The dentist explains what they see, without alarming you. They may ask you to come back in a few weeks to check the area again, or refer you to a specialist for a closer look."
       }
     ]
   }
@@ -2160,23 +2296,23 @@ var cavity_filling_default = {
     faq: [
       {
         q: "Est-ce qu'un plombage fait mal?",
-        a: "La zone est gel\xE9e avant le traitement, donc vous ne devriez pas ressentir de douleur. Vous pouvez sentir une pression ou des vibrations."
+        a: "La zone est gel\xE9e avec une anesth\xE9sie locale avant le traitement, donc vous ne devriez pas ressentir de douleur. Vous pouvez sentir une pression ou des vibrations. Une l\xE9g\xE8re sensibilit\xE9 apr\xE8s quelques jours est normale."
       },
       {
         q: "Combien de temps dure un plombage?",
-        a: "La dur\xE9e d\xE9pend de la taille de la carie et du mat\xE9riau. Le dentiste v\xE9rifie vos obturations \xE0 chaque examen."
+        a: "Une obturation peut durer de nombreuses ann\xE9es, selon sa taille, le mat\xE9riau et vos habitudes, comme le brossage et le grincement des dents. Le dentiste v\xE9rifie l'\xE9tat de vos obturations \xE0 chaque examen."
       },
       {
         q: "Quand puis-je manger apr\xE8s une obturation?",
-        a: "Attendez que la gelure soit partie pour \xE9viter de vous mordre. Le dentiste vous donne les consignes selon le mat\xE9riau utilis\xE9."
+        a: "Attendez que la gelure soit partie, habituellement deux \xE0 trois heures, pour \xE9viter de vous mordre la joue ou la langue. Le dentiste vous dit ensuite s'il faut attendre plus longtemps selon le mat\xE9riau utilis\xE9."
       },
       {
         q: "Une carie peut-elle gu\xE9rir toute seule?",
-        a: "Non. Une carie qui a fait un trou dans la dent ne gu\xE9rit pas. Elle doit \xEAtre trait\xE9e par un dentiste."
+        a: "Non. Une carie qui a fait un trou dans la dent ne gu\xE9rit pas et continue d'avancer vers le nerf. Seule une tache blanche tr\xE8s pr\xE9coce peut parfois \xEAtre frein\xE9e avec du fluorure et un bon brossage."
       },
       {
         q: "Mon plombage est tomb\xE9. Que faire?",
-        a: "Appelez la clinique. \xC9vitez de m\xE2cher de ce c\xF4t\xE9. Nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture."
+        a: "Appelez la clinique au 514 453-9810. \xC9vitez de m\xE2cher de ce c\xF4t\xE9 et gardez la zone propre. Nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture pour prot\xE9ger la dent."
       }
     ]
   },
@@ -2235,23 +2371,23 @@ var cavity_filling_default = {
     faq: [
       {
         q: "Does getting a filling hurt?",
-        a: "The area is frozen before treatment, so you should not feel pain. You may feel pressure or vibration."
+        a: "The area is frozen with local anesthesia before treatment, so you should not feel pain. You may feel pressure or vibration. Mild sensitivity for a few days afterward is normal."
       },
       {
         q: "How long does a filling last?",
-        a: "It depends on the size of the cavity and the material. The dentist checks your fillings at every checkup."
+        a: "A filling can last many years, depending on its size, the material and your habits, such as brushing and teeth grinding. The dentist checks your fillings at every checkup. Small cracks are fixed early."
       },
       {
         q: "When can I eat after a filling?",
-        a: "Wait until the freezing wears off so you don't bite yourself. The dentist gives you instructions based on the material used."
+        a: "Wait until the freezing wears off, usually two to three hours, so you don't bite your cheek or tongue. The dentist tells you if you should wait longer based on the material used."
       },
       {
         q: "Can a cavity heal on its own?",
-        a: "No. A cavity that has made a hole in the tooth does not heal. It needs to be treated by a dentist."
+        a: "No. A cavity that has made a hole in the tooth does not heal and keeps moving toward the nerve. Only a very early white spot can sometimes be stopped with fluoride and good brushing."
       },
       {
         q: "My filling fell out. What should I do?",
-        a: "Call the clinic and avoid chewing on that side. We offer same-day emergency appointments during opening hours."
+        a: "Call the clinic at 514 453-9810. Avoid chewing on that side and keep the area clean. We offer same-day emergency appointments during opening hours to protect the tooth. Bring the filling if you found it."
       }
     ]
   }
@@ -2323,23 +2459,23 @@ var root_canal_treatment_default = {
     faq: [
       {
         q: "Est-ce qu'un traitement de canal fait mal?",
-        a: "La dent est gel\xE9e, donc le traitement ressemble \xE0 une obturation. Il soulage souvent la douleur caus\xE9e par l'infection."
+        a: "La dent est gel\xE9e, donc le traitement ressemble \xE0 une longue obturation. Il soulage souvent la douleur caus\xE9e par l'infection. Une sensibilit\xE9 pendant quelques jours apr\xE8s est normale et se contr\xF4le avec un analg\xE9sique."
       },
       {
         q: "Combien de visites faut-il?",
-        a: "Une ou plusieurs, selon la dent et l'infection. Le dentiste vous le dit apr\xE8s l'examen."
+        a: "Une ou deux visites dans la plupart des cas, selon la dent, le nombre de canaux et l'infection. Le dentiste vous le confirme apr\xE8s l'examen et la radiographie, avant de commencer le traitement."
       },
       {
         q: "Faut-il une couronne apr\xE8s un traitement de canal?",
-        a: "Souvent, surtout pour les dents du fond, car la dent devient plus fragile. Le dentiste vous conseille selon votre cas."
+        a: "Souvent, surtout pour les molaires et les pr\xE9molaires, qui supportent la mastication. Une dent trait\xE9e de canal devient plus fragile et peut se fissurer. La couronne la prot\xE8ge et prolonge sa dur\xE9e de vie."
       },
       {
         q: "Puis-je attendre si la douleur est partie?",
-        a: "Une douleur qui dispara\xEEt ne veut pas dire que l'infection est partie. Faites examiner la dent."
+        a: "Non. Une douleur qui dispara\xEEt peut vouloir dire que le nerf est mort, pas que l'infection est partie. L'infection peut continuer et causer un abc\xE8s. Faites examiner la dent rapidement."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il le traitement de canal?",
-        a: "Le traitement de canal fait partie des services du r\xE9gime, selon ses r\xE8gles. Certains cas demandent une approbation avant le traitement."
+        a: "Oui. Le traitement de canal fait partie des services du r\xE9gime, selon ses r\xE8gles. Certains cas demandent une approbation de la Sun Life avant le traitement, et la part couverte d\xE9pend de votre revenu familial."
       }
     ]
   },
@@ -2399,23 +2535,23 @@ var root_canal_treatment_default = {
     faq: [
       {
         q: "Does a root canal hurt?",
-        a: "The tooth is frozen, so treatment feels much like a filling. It often relieves the pain caused by the infection."
+        a: "The tooth is frozen, so treatment feels much like a long filling. It often relieves the pain caused by the infection. Tenderness for a few days afterward is normal and eased with a pain reliever."
       },
       {
         q: "How many visits does it take?",
-        a: "One or more, depending on the tooth and the infection. The dentist tells you after the exam."
+        a: "One or two visits in most cases, depending on the tooth, the number of canals and the infection. The dentist confirms it after the exam and X-ray, before starting treatment."
       },
       {
         q: "Do I need a crown after a root canal?",
-        a: "Often, especially for back teeth, because the tooth becomes more fragile. The dentist advises you based on your case."
+        a: "Often, especially for molars and premolars, which take the force of chewing. A tooth with a root canal becomes more fragile and can crack. A crown protects it and helps it last longer."
       },
       {
         q: "Can I wait if the pain is gone?",
-        a: "Pain that goes away does not mean the infection is gone. Have the tooth checked."
+        a: "No. Pain that goes away can mean the nerve has died, not that the infection is gone. The infection can keep going and cause an abscess. Have the tooth checked soon."
       },
       {
         q: "Does the Canadian Dental Care Plan cover root canals?",
-        a: "Root canals are part of the plan's services, under its rules. Some cases need approval before treatment."
+        a: "Yes. Root canals are part of the plan's services, under its rules. Some cases need Sun Life approval before treatment, and the covered share depends on your family income. We help you with the request."
       }
     ]
   }
@@ -2486,23 +2622,23 @@ var dental_crowns_default = {
     faq: [
       {
         q: "Est-ce que la pose d'une couronne fait mal?",
-        a: "La dent est gel\xE9e pendant la pr\xE9paration. Une sensibilit\xE9 l\xE9g\xE8re apr\xE8s est possible pendant quelques jours."
+        a: "La dent est gel\xE9e pendant la pr\xE9paration, donc vous sentez surtout de la pression. Une sensibilit\xE9 l\xE9g\xE8re au chaud ou au froid peut durer quelques jours apr\xE8s la pose, puis dispara\xEEt habituellement."
       },
       {
         q: "Combien de temps dure une couronne?",
-        a: "Une couronne bien entretenue peut durer de nombreuses ann\xE9es. Sa dur\xE9e d\xE9pend de vos habitudes et de l'entretien."
+        a: "Une couronne bien entretenue dure souvent de 10 \xE0 15 ans, et parfois plus. Le brossage, la soie dentaire, les examens r\xE9guliers et \xE9viter de croquer des objets durs aident \xE0 la garder longtemps."
       },
       {
         q: "La couronne aura-t-elle la couleur de mes dents?",
-        a: "Selon le mat\xE9riau choisi, la couronne peut \xEAtre faite pour ressembler \xE0 vos dents. Le dentiste vous pr\xE9sente les options."
+        a: "Selon le mat\xE9riau choisi, oui. Les couronnes en c\xE9ramique peuvent \xEAtre faites de la couleur de vos dents. Le dentiste vous pr\xE9sente les options selon la position de la dent et la force de votre morsure."
       },
       {
         q: "Ma couronne s'est d\xE9coll\xE9e. Que faire?",
-        a: "Gardez la couronne, \xE9vitez de m\xE2cher de ce c\xF4t\xE9 et appelez la clinique. Nous offrons des rendez-vous d'urgence le jour m\xEAme pendant nos heures d'ouverture."
+        a: "Gardez la couronne dans un sac propre et \xE9vitez de m\xE2cher de ce c\xF4t\xE9. Ne la recollez pas avec de la colle maison. Appelez le 514 453-9810 : nous offrons des rendez-vous d'urgence le jour m\xEAme."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il les couronnes?",
-        a: "Certaines couronnes font partie des services du r\xE9gime, selon ses r\xE8gles, et demandent une approbation avant le traitement."
+        a: "Certaines couronnes font partie des services du r\xE9gime, selon ses r\xE8gles, et demandent une approbation de la Sun Life avant le traitement. Nous vous aidons \xE0 v\xE9rifier votre couverture avant de commencer."
       }
     ]
   },
@@ -2561,23 +2697,23 @@ var dental_crowns_default = {
     faq: [
       {
         q: "Does getting a crown hurt?",
-        a: "The tooth is frozen while it is prepared. Mild sensitivity for a few days afterward is possible."
+        a: "The tooth is frozen while it is prepared, so you mostly feel pressure. Mild sensitivity to hot or cold may last a few days after the crown is placed, then usually fades."
       },
       {
         q: "How long does a crown last?",
-        a: "A well cared for crown can last many years. How long depends on your habits and care."
+        a: "A well cared for crown often lasts 10 to 15 years, sometimes longer. Brushing, flossing, regular checkups and not chewing hard objects help it last. Grinding your teeth at night can shorten its life."
       },
       {
         q: "Will the crown match my teeth?",
-        a: "Depending on the material, the crown can be made to look like your teeth. The dentist explains the options."
+        a: "Depending on the material, yes. Ceramic crowns can be made to match your teeth. The dentist explains the options based on where the tooth is and how strong your bite is."
       },
       {
         q: "My crown came off. What should I do?",
-        a: "Keep the crown, avoid chewing on that side and call the clinic. We offer same-day emergency appointments during opening hours."
+        a: "Keep the crown in a clean bag and avoid chewing on that side. Don't reattach it with household glue. Call 514 453-9810: we offer same-day emergency appointments. The sooner it is put back, the better."
       },
       {
         q: "Does the Canadian Dental Care Plan cover crowns?",
-        a: "Some crowns are part of the plan's services, under its rules, and need approval before treatment."
+        a: "Some crowns are part of the plan's services, under its rules, and need Sun Life approval before treatment. We help you check your coverage before we start. Bring your member card to your visit."
       }
     ]
   },
@@ -2652,23 +2788,23 @@ var extractions_default = {
     faq: [
       {
         q: "Est-ce qu'une extraction de dent fait mal?",
-        a: "La zone est gel\xE9e, donc vous sentez de la pression mais pas de douleur. Un inconfort apr\xE8s est normal pendant quelques jours."
+        a: "La zone est gel\xE9e avec une anesth\xE9sie locale, donc vous sentez de la pression mais pas de douleur. Un inconfort et une petite enflure sont normaux pendant deux \xE0 trois jours apr\xE8s l'extraction."
       },
       {
         q: "Combien de temps pour gu\xE9rir apr\xE8s une extraction?",
-        a: "La gencive gu\xE9rit en g\xE9n\xE9ral en une \xE0 deux semaines. L'os prend plus de temps. Le dentiste vous dit quoi surveiller."
+        a: "La gencive gu\xE9rit en g\xE9n\xE9ral en une \xE0 deux semaines. L'os prend quelques mois \xE0 se remodeler. Le dentiste vous remet des consignes \xE9crites et vous dit quels signes doivent vous faire rappeler la clinique."
       },
       {
         q: "Qu'est-ce qu'une alv\xE9ole s\xE8che?",
-        a: "C'est quand le caillot se d\xE9tache trop t\xF4t. Elle cause une douleur qui augmente quelques jours apr\xE8s l'extraction. Appelez-nous si cela arrive."
+        a: "C'est quand le caillot se d\xE9tache trop t\xF4t et laisse l'os expos\xE9. La douleur augmente deux \xE0 quatre jours apr\xE8s l'extraction. Ne fumez pas, n'utilisez pas de paille et appelez-nous si cela arrive."
       },
       {
         q: "Puis-je travailler le lendemain?",
-        a: "Souvent oui pour une extraction simple. Le dentiste vous conseille selon votre cas et votre travail."
+        a: "Souvent oui, pour une extraction simple et un travail de bureau. Pour une extraction plus complexe ou un travail physique, pr\xE9voyez une journ\xE9e ou deux de repos. Le dentiste vous conseille selon votre cas."
       },
       {
         q: "Faut-il remplacer une dent extraite?",
-        a: "Souvent, oui, surtout si elle aide \xE0 m\xE2cher. Le dentiste vous explique les options et le bon moment."
+        a: "Souvent, oui, surtout pour une dent qui sert \xE0 m\xE2cher. Un espace vide peut faire bouger les dents voisines et changer votre morsure. Un implant, un pont ou une proth\xE8se peut remplacer la dent."
       }
     ]
   },
@@ -2730,23 +2866,23 @@ var extractions_default = {
     faq: [
       {
         q: "Does a tooth extraction hurt?",
-        a: "The area is frozen, so you feel pressure but no pain. Some discomfort afterward is normal for a few days."
+        a: "The area is frozen with local anesthesia, so you feel pressure but no pain. Some discomfort and mild swelling are normal for two to three days after the extraction. Ice helps with swelling."
       },
       {
         q: "How long does it take to heal after an extraction?",
-        a: "The gum usually heals in one to two weeks. The bone takes longer. The dentist tells you what to watch for."
+        a: "The gum usually heals in one to two weeks. The bone takes a few months to reshape. The dentist gives you written instructions and tells you which signs mean you should call back."
       },
       {
         q: "What is a dry socket?",
-        a: "It happens when the clot comes out too early. It causes pain that gets worse a few days after the extraction. Call us if it happens."
+        a: "It happens when the clot comes out too early and leaves the bone exposed. The pain gets worse two to four days after the extraction. Don't smoke, avoid straws and call us if it happens."
       },
       {
         q: "Can I go to work the next day?",
-        a: "Often yes for a simple extraction. The dentist advises you based on your case and your job."
+        a: "Often yes, for a simple extraction and an office job. For a more complex extraction or physical work, plan a day or two of rest. The dentist advises you based on your case."
       },
       {
         q: "Should I replace an extracted tooth?",
-        a: "Often, yes, especially if it helps you chew. The dentist explains the options and the right timing."
+        a: "Often, yes, especially for a tooth you chew with. A gap can let nearby teeth shift and change your bite. An implant, a bridge or a denture can replace the tooth."
       }
     ]
   }
@@ -2817,23 +2953,23 @@ var wisdom_teeth_removal_default = {
     faq: [
       {
         q: "\xC0 quel \xE2ge enlever les dents de sagesse?",
-        a: "Il n'y a pas d'\xE2ge fixe. Le dentiste surveille leur d\xE9veloppement et recommande l'extraction seulement si elle est utile."
+        a: "Il n'y a pas d'\xE2ge fixe. Le dentiste surveille leur d\xE9veloppement, souvent vers 16 \xE0 20 ans, quand les racines ne sont pas encore compl\xE8tes. L'extraction est recommand\xE9e seulement si elle \xE9vite un probl\xE8me."
       },
       {
         q: "Peut-on enlever les quatre dents de sagesse en m\xEAme temps?",
-        a: "Parfois, oui. Le dentiste vous conseille selon la position des dents et votre sant\xE9."
+        a: "Parfois, oui. Retirer plusieurs dents en une s\xE9ance \xE9vite de revenir plusieurs fois. Le dentiste vous conseille selon la position des dents, votre sant\xE9 et votre confort, ou vous dirige vers un chirurgien buccal."
       },
       {
         q: "Combien de temps pour r\xE9cup\xE9rer?",
-        a: "La plupart des gens reprennent leurs activit\xE9s en quelques jours. La gencive gu\xE9rit en une \xE0 deux semaines."
+        a: "La plupart des gens reprennent leurs activit\xE9s en deux \xE0 trois jours. L'enflure atteint son maximum vers le deuxi\xE8me jour. La gencive gu\xE9rit en une \xE0 deux semaines si vous suivez les consignes."
       },
       {
         q: "Est-ce que je serai endormi?",
-        a: "L'extraction se fait sous anesth\xE9sie locale. Si vous \xEAtes anxieux, demandez-nous quelles options de s\xE9dation sont possibles pour vous."
+        a: "Non, l'extraction se fait sous anesth\xE9sie locale : vous \xEAtes r\xE9veill\xE9, mais vous ne sentez pas de douleur. Si vous \xEAtes anxieux, demandez-nous quelles options de s\xE9dation pourraient vous convenir. Le dentiste vous explique tout avant."
       },
       {
         q: "Ma dent de sagesse me fait mal. Est-ce une urgence?",
-        a: "Si la douleur est forte ou s'il y a une enflure, appelez-nous pour un rendez-vous le jour m\xEAme. Si l'enflure g\xEAne la respiration, allez \xE0 l'urgence de l'h\xF4pital."
+        a: "Si la douleur est forte, si la gencive est enfl\xE9e ou si vous avez de la fi\xE8vre, appelez le 514 453-9810 pour un rendez-vous le jour m\xEAme. Si l'enflure g\xEAne la respiration, allez \xE0 l'urgence."
       }
     ]
   },
@@ -2892,23 +3028,23 @@ var wisdom_teeth_removal_default = {
     faq: [
       {
         q: "At what age should wisdom teeth be removed?",
-        a: "There is no set age. The dentist monitors them and recommends removal only when it helps."
+        a: "There is no set age. The dentist watches them develop, often around 16 to 20, before the roots are complete. Removal is recommended only when it prevents a problem. X-rays show their position."
       },
       {
         q: "Can all four wisdom teeth come out at once?",
-        a: "Sometimes, yes. The dentist advises you based on the position of the teeth and your health."
+        a: "Sometimes, yes. Removing several teeth in one visit saves extra trips. The dentist advises you based on the teeth's position, your health and your comfort, or refers you to an oral surgeon."
       },
       {
         q: "How long is recovery?",
-        a: "Most people get back to their routine within a few days. The gum heals in one to two weeks."
+        a: "Most people get back to their routine in two to three days. Swelling peaks around the second day. The gum heals in one to two weeks if you follow the instructions."
       },
       {
         q: "Will I be asleep?",
-        a: "Removal is done under local anesthesia. If you are nervous, ask us which sedation options may work for you."
+        a: "No, removal is done under local anesthesia: you are awake, but you feel no pain. If you are nervous, ask us which sedation options may work for you. The dentist explains everything first."
       },
       {
         q: "My wisdom tooth hurts. Is it an emergency?",
-        a: "If the pain is strong or there is swelling, call us for a same-day appointment. If swelling makes it hard to breathe, go to the hospital emergency room."
+        a: "If the pain is strong, the gum is swollen or you have a fever, call 514 453-9810 for a same-day appointment. If swelling makes breathing hard, go to the emergency room."
       }
     ]
   }
@@ -2981,23 +3117,23 @@ var periodontist_default = {
     faq: [
       {
         q: "Pourquoi mes gencives saignent-elles?",
-        a: "Le plus souvent, \xE0 cause de la plaque et du tartre qui irritent les gencives. Le dentiste v\xE9rifie s'il s'agit d'une gingivite ou d'une maladie plus avanc\xE9e."
+        a: "Le plus souvent \xE0 cause de la plaque et du tartre qui irritent les gencives, un signe de gingivite. Certains m\xE9dicaments, la grossesse et le diab\xE8te peuvent aussi jouer. Le dentiste v\xE9rifie la cause."
       },
       {
         q: "La maladie des gencives se gu\xE9rit-elle?",
-        a: "La gingivite peut souvent \xEAtre renvers\xE9e. La parodontite se contr\xF4le avec un traitement et un suivi, mais l'os perdu ne revient pas de lui-m\xEAme."
+        a: "La gingivite peut souvent \xEAtre renvers\xE9e avec un nettoyage et de bons soins \xE0 la maison. La parodontite se contr\xF4le avec un traitement et un suivi r\xE9gulier, mais l'os perdu ne revient pas de lui-m\xEAme."
       },
       {
         q: "Est-ce que le nettoyage en profondeur fait mal?",
-        a: "Il se fait souvent sous anesth\xE9sie locale. Une sensibilit\xE9 l\xE9g\xE8re apr\xE8s est possible pendant quelques jours."
+        a: "Il se fait souvent sous anesth\xE9sie locale, zone par zone, donc vous sentez surtout de la pression. Une sensibilit\xE9 au froid peut durer quelques jours apr\xE8s, puis diminue \xE0 mesure que les gencives gu\xE9rissent."
       },
       {
         q: "\xCAtes-vous parodontistes?",
-        a: "Non. Les soins sont offerts par des dentistes g\xE9n\xE9ralistes. Pour un cas avanc\xE9, le dentiste peut vous diriger vers un parodontiste."
+        a: "Non. Les soins sont offerts par des dentistes g\xE9n\xE9ralistes, qui traitent la plupart des maladies des gencives. Pour un cas avanc\xE9, le dentiste vous dirige vers un parodontiste, un dentiste sp\xE9cialiste des gencives."
       },
       {
         q: "Mes gencives reculent. Que faire?",
-        a: "Prenez rendez-vous pour un examen. Le dentiste trouve la cause, comme une maladie des gencives ou un brossage trop fort, et vous conseille."
+        a: "Prenez rendez-vous pour un examen. Le recul peut venir d'une maladie des gencives, d'un brossage trop fort ou du grincement des dents. Le dentiste trouve la cause et vous propose la bonne solution."
       }
     ]
   },
@@ -3058,23 +3194,23 @@ var periodontist_default = {
     faq: [
       {
         q: "Why do my gums bleed?",
-        a: "Most often because plaque and tartar irritate the gums. The dentist checks whether it is gingivitis or a more advanced disease."
+        a: "Most often because plaque and tartar irritate the gums, a sign of gingivitis. Some medications, pregnancy and diabetes can also play a role. The dentist checks the cause. Keep brushing gently, even if they bleed."
       },
       {
         q: "Can gum disease be cured?",
-        a: "Gingivitis can often be reversed. Periodontitis is controlled with treatment and follow-up, but lost bone does not grow back on its own."
+        a: "Gingivitis can often be reversed with a cleaning and good home care. Periodontitis is controlled with treatment and regular follow-up, but lost bone does not grow back on its own."
       },
       {
         q: "Does a deep cleaning hurt?",
-        a: "It is often done under local anesthesia. Mild sensitivity for a few days afterward is possible."
+        a: "It is often done under local anesthesia, one area at a time, so you mostly feel pressure. Sensitivity to cold may last a few days afterward, then eases as the gums heal."
       },
       {
         q: "Are you periodontists?",
-        a: "No. Care is provided by general dentists. For an advanced case, the dentist may refer you to a periodontist."
+        a: "No. Care is provided by general dentists, who treat most gum disease. For an advanced case, the dentist refers you to a periodontist, a dental specialist in gums. We explain the next steps clearly."
       },
       {
         q: "My gums are receding. What should I do?",
-        a: "Book a checkup. The dentist finds the cause, such as gum disease or brushing too hard, and advises you."
+        a: "Book a checkup. Receding gums can come from gum disease, brushing too hard or teeth grinding. The dentist finds the cause and suggests the right fix. A softer brush often helps right away."
       }
     ]
   },
@@ -3145,23 +3281,23 @@ var dentures_default = {
     faq: [
       {
         q: "Combien de temps faut-il pour s'habituer \xE0 une proth\xE8se?",
-        a: "Souvent quelques semaines. Des ajustements peuvent rendre la proth\xE8se plus confortable pendant cette p\xE9riode."
+        a: "Souvent de deux \xE0 quatre semaines. Au d\xE9but, il est normal de saliver plus et d'avoir de petits points sensibles. Des ajustements \xE0 la clinique rendent la proth\xE8se plus confortable pendant cette p\xE9riode."
       },
       {
         q: "Ma proth\xE8se me blesse. Que faire?",
-        a: "Appelez la clinique. Un ajustement r\xE8gle souvent le probl\xE8me. Ne limez pas la proth\xE8se vous-m\xEAme."
+        a: "Appelez la clinique au 514 453-9810. Un petit ajustement r\xE8gle souvent le probl\xE8me en quelques minutes. Ne limez pas la proth\xE8se vous-m\xEAme, car vous pourriez l'ab\xEEmer ou changer votre morsure."
       },
       {
         q: "Faut-il dormir avec sa proth\xE8se?",
-        a: "En g\xE9n\xE9ral, non. Retirer la proth\xE8se la nuit laisse reposer les gencives. Suivez les conseils du dentiste."
+        a: "En g\xE9n\xE9ral, non. Retirer la proth\xE8se la nuit laisse reposer les gencives et r\xE9duit le risque d'infection. Gardez-la dans l'eau ou une solution de trempage pour qu'elle ne s\xE8che pas et ne se d\xE9forme pas."
       },
       {
         q: "Peut-on r\xE9parer une proth\xE8se cass\xE9e?",
-        a: "Souvent, oui. Apportez la proth\xE8se et tous les morceaux \xE0 la clinique."
+        a: "Souvent, oui. Une dent d\xE9coll\xE9e ou une petite fissure peut habituellement \xEAtre r\xE9par\xE9e. Apportez la proth\xE8se et tous les morceaux \xE0 la clinique, et n'utilisez pas de colle maison, qui peut l'ab\xEEmer."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il les proth\xE8ses?",
-        a: "Les proth\xE8ses amovibles font partie des services du r\xE9gime, selon ses r\xE8gles, et demandent une approbation avant le traitement."
+        a: "Oui. Les proth\xE8ses amovibles, partielles ou compl\xE8tes, font partie des services du r\xE9gime, selon ses r\xE8gles. Elles demandent une approbation de la Sun Life avant le traitement, et nous vous aidons \xE0 la demander."
       }
     ]
   },
@@ -3219,23 +3355,23 @@ var dentures_default = {
     faq: [
       {
         q: "How long does it take to get used to dentures?",
-        a: "Often a few weeks. Adjustments can make the denture more comfortable during that time."
+        a: "Often two to four weeks. At first, it is normal to have more saliva and small sore spots. Adjustments at the clinic make the denture more comfortable during that time."
       },
       {
         q: "My denture hurts. What should I do?",
-        a: "Call the clinic. An adjustment often fixes it. Don't file the denture yourself."
+        a: "Call the clinic at 514 453-9810. A small adjustment often fixes it in a few minutes. Don't file the denture yourself, as you could damage it or change your bite."
       },
       {
         q: "Should I sleep with my dentures?",
-        a: "Usually no. Taking dentures out at night lets your gums rest. Follow your dentist's advice."
+        a: "Usually no. Taking your denture out at night lets your gums rest and lowers the risk of infection. Keep it in water or a soaking solution so it doesn't dry out or warp."
       },
       {
         q: "Can a broken denture be repaired?",
-        a: "Often, yes. Bring the denture and all the pieces to the clinic."
+        a: "Often, yes. A loose tooth or a small crack can usually be repaired. Bring the denture and all the pieces to the clinic, and don't use household glue, which can damage it."
       },
       {
         q: "Does the Canadian Dental Care Plan cover dentures?",
-        a: "Removable dentures are part of the plan's services, under its rules, and need approval before treatment."
+        a: "Yes. Removable dentures, partial or complete, are part of the plan's services, under its rules. They need Sun Life approval before treatment, and we help you request it. Bring your member card to your visit."
       }
     ]
   }
@@ -3307,23 +3443,23 @@ var dental_implants_default = {
     faq: [
       {
         q: "Est-ce que la pose d'un implant fait mal?",
-        a: "Elle se fait sous anesth\xE9sie locale. Un inconfort et une enflure pendant quelques jours apr\xE8s sont possibles."
+        a: "La pose se fait sous anesth\xE9sie locale, donc vous ne sentez pas de douleur pendant l'intervention. Un inconfort et une petite enflure pendant quelques jours sont normaux et se contr\xF4lent avec un analg\xE9sique."
       },
       {
         q: "Combien de temps prend le traitement?",
-        a: "Plusieurs mois en tout, surtout \xE0 cause du temps de gu\xE9rison de l'os. Le dentiste vous donne un calendrier pour votre cas."
+        a: "Habituellement de trois \xE0 six mois au total, surtout \xE0 cause du temps que prend l'os pour se souder \xE0 l'implant. Le dentiste vous remet un calendrier pour votre cas apr\xE8s l'\xE9valuation."
       },
       {
         q: "Combien co\xFBte un implant dentaire?",
-        a: "Le co\xFBt d\xE9pend de votre cas, du nombre d'implants et des \xE9tapes n\xE9cessaires. Le dentiste vous remet une estimation apr\xE8s l'\xE9valuation."
+        a: "Le co\xFBt d\xE9pend du nombre d'implants, de la couronne et des \xE9tapes n\xE9cessaires, comme une greffe osseuse. Le dentiste vous remet une estimation \xE9crite apr\xE8s l'\xE9valuation, avant que vous preniez une d\xE9cision."
       },
       {
         q: "Un implant dure-t-il toute la vie?",
-        a: "Un implant bien entretenu peut durer tr\xE8s longtemps, mais aucun traitement ne dure garanti \xE0 vie. Le soin \xE0 la maison et les examens comptent beaucoup."
+        a: "Un implant bien entretenu peut durer tr\xE8s longtemps, souvent des d\xE9cennies, mais aucun traitement n'est garanti \xE0 vie. Le brossage, la soie dentaire, ne pas fumer et les examens r\xE9guliers comptent beaucoup."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il les implants?",
-        a: "Les implants ne font habituellement pas partie des services couverts par le r\xE9gime. V\xE9rifiez votre couverture aupr\xE8s du r\xE9gime."
+        a: "Les implants ne font habituellement pas partie des services couverts par le r\xE9gime. Une proth\xE8se amovible peut l'\xEAtre. Le dentiste vous pr\xE9sente les options couvertes et non couvertes avant le traitement."
       }
     ]
   },
@@ -3383,23 +3519,23 @@ var dental_implants_default = {
     faq: [
       {
         q: "Does getting an implant hurt?",
-        a: "It is done under local anesthesia. Some discomfort and swelling for a few days afterward are possible."
+        a: "Placement is done under local anesthesia, so you feel no pain during the procedure. Some discomfort and mild swelling for a few days are normal and eased with a pain reliever."
       },
       {
         q: "How long does treatment take?",
-        a: "Several months in total, mostly because of bone healing time. The dentist gives you a timeline for your case."
+        a: "Usually three to six months in total, mostly because of the time the bone takes to fuse with the implant. The dentist gives you a timeline for your case after the assessment."
       },
       {
         q: "How much does a dental implant cost?",
-        a: "The cost depends on your case, the number of implants and the steps needed. The dentist gives you an estimate after the assessment."
+        a: "The cost depends on the number of implants, the crown and the steps needed, such as a bone graft. The dentist gives you a written estimate after the assessment, before you decide."
       },
       {
         q: "Does an implant last a lifetime?",
-        a: "A well cared for implant can last a very long time, but no treatment is guaranteed for life. Home care and checkups matter a lot."
+        a: "A well cared for implant can last a very long time, often decades, but no treatment is guaranteed for life. Brushing, flossing, not smoking and regular checkups matter a lot."
       },
       {
         q: "Does the Canadian Dental Care Plan cover implants?",
-        a: "Implants are usually not among the services covered by the plan. Check your coverage with the plan."
+        a: "Implants are usually not among the services covered by the plan. A removable denture may be. The dentist explains the covered and non-covered options before treatment. We compare costs with you clearly."
       }
     ]
   }
@@ -3468,23 +3604,23 @@ var teeth_whitening_default = {
     faq: [
       {
         q: "Le blanchiment ab\xEEme-t-il les dents?",
-        a: "Fait sous la supervision d'un dentiste, avec le bon produit, le blanchiment est consid\xE9r\xE9 s\xE9curitaire pour l'\xE9mail. Une sensibilit\xE9 temporaire est possible."
+        a: "Fait sous la supervision d'un dentiste, avec le bon produit, le blanchiment est consid\xE9r\xE9 s\xE9curitaire pour l'\xE9mail. Une sensibilit\xE9 temporaire au froid est fr\xE9quente et dispara\xEEt habituellement en quelques jours."
       },
       {
         q: "Combien de temps dure le r\xE9sultat?",
-        a: "Le r\xE9sultat varie selon vos habitudes. Le caf\xE9, le th\xE9, le vin et le tabac le font p\xE2lir plus vite."
+        a: "Le r\xE9sultat dure souvent de six mois \xE0 deux ans, selon vos habitudes. Le caf\xE9, le th\xE9, le vin rouge et le tabac le font p\xE2lir plus vite. Des retouches peuvent prolonger l'effet."
       },
       {
         q: "Peut-on blanchir les couronnes et les plombages?",
-        a: "Non. Le blanchiment n'agit que sur l'\xE9mail naturel. Le dentiste vous explique les options si vous avez des restaurations visibles."
+        a: "Non. Le blanchiment agit seulement sur l'\xE9mail naturel. Les couronnes, les plombages et les facettes gardent leur couleur. Le dentiste vous explique les options si vous avez des restaurations visibles \xE0 l'avant."
       },
       {
         q: "Le blanchiment est-il pour tout le monde?",
-        a: "Non. Il peut \xEAtre d\xE9conseill\xE9 pendant la grossesse, en cas de caries non trait\xE9es ou de gencives malades. L'examen le confirme."
+        a: "Non. Il peut \xEAtre d\xE9conseill\xE9 pendant la grossesse, avec des caries non trait\xE9es, des gencives malades ou des dents tr\xE8s sensibles. L'examen dentaire confirme si le blanchiment convient \xE0 votre cas."
       },
       {
         q: "Le R\xE9gime canadien de soins dentaires couvre-t-il le blanchiment?",
-        a: "Non. Le blanchiment est un soin esth\xE9tique qui n'est habituellement pas couvert par le r\xE9gime."
+        a: "Non. Le blanchiment est un soin esth\xE9tique, et le r\xE9gime couvre seulement les soins n\xE9cessaires \xE0 la sant\xE9 dentaire. Le dentiste peut vous en indiquer le co\xFBt avant de commencer."
       }
     ]
   },
@@ -3541,23 +3677,23 @@ var teeth_whitening_default = {
     faq: [
       {
         q: "Does whitening damage teeth?",
-        a: "Done under a dentist's supervision with the right product, whitening is considered safe for enamel. Temporary sensitivity is possible."
+        a: "Done under a dentist's supervision with the right product, whitening is considered safe for enamel. Temporary sensitivity to cold is common and usually goes away in a few days. Sensitive toothpaste helps."
       },
       {
         q: "How long do results last?",
-        a: "It depends on your habits. Coffee, tea, wine and tobacco make results fade faster."
+        a: "Results often last six months to two years, depending on your habits. Coffee, tea, red wine and tobacco make them fade faster. Touch-ups can extend the effect. Rinsing after coffee helps keep results."
       },
       {
         q: "Can crowns and fillings be whitened?",
-        a: "No. Whitening only works on natural enamel. The dentist explains your options if you have visible restorations."
+        a: "No. Whitening only works on natural enamel. Crowns, fillings and veneers keep their colour. The dentist explains your options if you have visible restorations at the front. Matching them may need new restorations."
       },
       {
         q: "Is whitening right for everyone?",
-        a: "No. It may not be advised during pregnancy, with untreated cavities or with gum disease. Your checkup confirms it."
+        a: "No. It may not be advised during pregnancy, with untreated cavities, gum disease or very sensitive teeth. A dental checkup confirms whether whitening fits your case. We suggest a safe alternative when needed."
       },
       {
         q: "Does the Canadian Dental Care Plan cover whitening?",
-        a: "No. Whitening is cosmetic and is usually not covered by the plan."
+        a: "No. Whitening is cosmetic care, and the plan only covers care needed for dental health. The dentist can tell you the cost before you start. Ask about the cost at your checkup."
       }
     ]
   }
@@ -3628,19 +3764,19 @@ var cosmetic_dentistry_default = {
     faq: [
       {
         q: "Par o\xF9 commencer pour am\xE9liorer mon sourire?",
-        a: "Par un examen. Le dentiste v\xE9rifie la sant\xE9 de vos dents et vous pr\xE9sente les options selon ce que vous voulez changer."
+        a: "Par un examen. Le dentiste v\xE9rifie d'abord la sant\xE9 de vos dents et de vos gencives, puis vous pr\xE9sente les options selon ce que vous voulez changer : couleur, forme, petits espaces ou dents ab\xEEm\xE9es."
       },
       {
         q: "Une dent \xE9br\xE9ch\xE9e peut-elle \xEAtre r\xE9par\xE9e?",
-        a: "Souvent, oui, avec une r\xE9sine de la couleur des dents ou une couronne, selon la taille de la cassure."
+        a: "Souvent, oui. Une petite cassure se r\xE9pare avec une r\xE9sine de la couleur des dents, en une seule visite. Une cassure plus grande peut demander une couronne pour prot\xE9ger la dent."
       },
       {
         q: "Les soins esth\xE9tiques sont-ils permanents?",
-        a: "Certains le sont et d'autres non. Le dentiste vous explique la dur\xE9e et l'entretien de chaque option."
+        a: "Certains le sont et d'autres non. Le blanchiment p\xE2lit avec le temps, et la r\xE9sine peut se tacher apr\xE8s quelques ann\xE9es. Le dentiste vous explique la dur\xE9e et l'entretien de chaque option."
       },
       {
         q: "Les soins esth\xE9tiques sont-ils couverts par les assurances?",
-        a: "Les soins purement esth\xE9tiques ne sont habituellement pas couverts. V\xE9rifiez aupr\xE8s de votre assureur."
+        a: "Les soins purement esth\xE9tiques ne sont habituellement pas couverts. Une r\xE9paration qui prot\xE8ge aussi la dent, comme une couronne, peut l'\xEAtre en partie. V\xE9rifiez aupr\xE8s de votre assureur avant le traitement."
       }
     ]
   },
@@ -3699,19 +3835,19 @@ var cosmetic_dentistry_default = {
     faq: [
       {
         q: "Where do I start if I want to improve my smile?",
-        a: "With a checkup. The dentist checks the health of your teeth and explains your options based on what you want to change."
+        a: "With a checkup. The dentist first checks the health of your teeth and gums, then explains your options based on what you want to change: colour, shape, small gaps or damaged teeth."
       },
       {
         q: "Can a chipped tooth be fixed?",
-        a: "Often, yes, with tooth-coloured resin or a crown, depending on the size of the chip."
+        a: "Often, yes. A small chip is repaired with tooth-coloured resin, in a single visit. A larger break may need a crown to protect the tooth. The dentist checks the tooth first to choose the right repair."
       },
       {
         q: "Is cosmetic dental work permanent?",
-        a: "Some is and some is not. The dentist explains how long each option lasts and how to care for it."
+        a: "Some are and some are not. Whitening fades over time, and resin can stain after a few years. The dentist explains how long each option lasts and how to care for it."
       },
       {
         q: "Is cosmetic dentistry covered by insurance?",
-        a: "Purely cosmetic care is usually not covered. Check with your insurer."
+        a: "Purely cosmetic care is usually not covered. A repair that also protects the tooth, such as a crown, may be partly covered. Check with your insurer before treatment. We can give you the treatment codes."
       }
     ]
   },
@@ -3781,23 +3917,23 @@ var invisalign_orthodontics_default = {
     faq: [
       {
         q: "Quelle est la diff\xE9rence entre un dentiste et un orthodontiste?",
-        a: "L'orthodontiste est un dentiste sp\xE9cialiste qui a fait une formation de plus en orthodontie. AlloDent est une clinique de dentistes g\xE9n\xE9ralistes."
+        a: "L'orthodontiste est un dentiste sp\xE9cialiste qui a fait deux \xE0 trois ans de formation de plus en orthodontie. AlloDent est une clinique de dentistes g\xE9n\xE9ralistes, qui dirigent vers un orthodontiste pour les cas complexes."
       },
       {
         q: "Est-il trop tard pour redresser ses dents \xE0 l'\xE2ge adulte?",
-        a: "Non. Les adultes peuvent aussi \xEAtre trait\xE9s si leurs dents et leurs gencives sont en sant\xE9."
+        a: "Non. Les adultes peuvent aussi redresser leurs dents, pourvu que leurs dents et leurs gencives soient en sant\xE9. Le traitement peut \xEAtre un peu plus long qu'\xE0 l'adolescence, car l'os est plus dense."
       },
       {
         q: "Combien de temps dure un traitement d'orthodontie?",
-        a: "Cela d\xE9pend de votre cas. Le dentiste vous donne une dur\xE9e pr\xE9vue apr\xE8s l'\xE9valuation."
+        a: "Souvent de 12 \xE0 24 mois, selon le d\xE9placement \xE0 faire et votre constance. Les cas simples peuvent \xEAtre plus courts. Le dentiste vous donne une dur\xE9e pr\xE9vue apr\xE8s l'\xE9valuation."
       },
       {
         q: "Les aligneurs transparents conviennent-ils \xE0 tout le monde?",
-        a: "Non. Ils conviennent \xE0 plusieurs cas, mais pas \xE0 tous. Le dentiste vous le dit apr\xE8s l'\xE9valuation."
+        a: "Non. Ils conviennent \xE0 plusieurs cas l\xE9gers ou mod\xE9r\xE9s, mais pas \xE0 tous. Ils doivent \xEAtre port\xE9s environ 22 heures par jour pour fonctionner. Le dentiste vous dit apr\xE8s l'\xE9valuation s'ils conviennent."
       },
       {
         q: "L'orthodontie est-elle couverte?",
-        a: "La couverture d\xE9pend de votre assurance et du but du traitement. Les traitements esth\xE9tiques ne sont habituellement pas couverts."
+        a: "La couverture d\xE9pend de votre assurance et du but du traitement. Plusieurs r\xE9gimes couvrent une partie de l'orthodontie des enfants, rarement celle des adultes. Le r\xE9gime f\xE9d\xE9ral couvre seulement certains cas m\xE9dicalement n\xE9cessaires."
       }
     ]
   },
@@ -3854,23 +3990,23 @@ var invisalign_orthodontics_default = {
     faq: [
       {
         q: "What is the difference between a dentist and an orthodontist?",
-        a: "An orthodontist is a dental specialist with extra training in orthodontics. AlloDent is a clinic of general dentists."
+        a: "An orthodontist is a dental specialist with two to three extra years of training in orthodontics. AlloDent is a clinic of general dentists, who refer complex cases to an orthodontist."
       },
       {
         q: "Is it too late to straighten my teeth as an adult?",
-        a: "No. Adults can be treated too if their teeth and gums are healthy."
+        a: "No. Adults can straighten their teeth too, as long as their teeth and gums are healthy. Treatment may take a little longer than in the teen years, because the bone is denser."
       },
       {
         q: "How long does orthodontic treatment take?",
-        a: "It depends on your case. The dentist gives you an expected length after the assessment."
+        a: "Often 12 to 24 months, depending on how much the teeth need to move and how consistent you are. Simple cases can be shorter. The dentist gives you an expected length after the assessment."
       },
       {
         q: "Are clear aligners right for everyone?",
-        a: "No. They work for many cases, but not all. The dentist tells you after the assessment."
+        a: "No. They work for many mild or moderate cases, but not all. They need to be worn about 22 hours a day to work. The dentist tells you after the assessment if they fit."
       },
       {
         q: "Is orthodontics covered?",
-        a: "Coverage depends on your insurance and the purpose of the treatment. Cosmetic treatment is usually not covered."
+        a: "Coverage depends on your insurance and the purpose of treatment. Many plans cover part of children's orthodontics, rarely adults'. The federal plan only covers some medically necessary cases. We help you check your coverage."
       }
     ]
   },
@@ -3940,23 +4076,23 @@ var sedation_dentistry_default = {
     faq: [
       {
         q: "Quel type de s\xE9dation offrez-vous?",
-        a: "Appelez la clinique au 514 453-9810. Le dentiste vous explique l'option offerte et v\xE9rifie si elle vous convient."
+        a: "Appelez la clinique au 514 453-9810. Le dentiste vous explique l'option de s\xE9dation offerte \xE0 AlloDent, comment elle se d\xE9roule et si elle convient \xE0 votre sant\xE9 et au traitement pr\xE9vu."
       },
       {
         q: "Est-ce que je vais dormir?",
-        a: "La s\xE9dation vise \xE0 vous d\xE9tendre. Le dentiste vous explique ce que vous allez ressentir avec l'option offerte."
+        a: "La s\xE9dation vise \xE0 vous d\xE9tendre, pas forc\xE9ment \xE0 vous endormir. Selon le type, vous restez souvent conscient et capable de r\xE9pondre. Le dentiste vous explique ce que vous allez ressentir avant le rendez-vous."
       },
       {
         q: "Puis-je conduire apr\xE8s une s\xE9dation?",
-        a: "Selon le type de s\xE9dation, vous pourriez devoir \xEAtre raccompagn\xE9. Le dentiste vous le confirme avant le rendez-vous."
+        a: "Cela d\xE9pend du type de s\xE9dation. Pour certaines, vous devez \xEAtre raccompagn\xE9 et \xE9viter de conduire le reste de la journ\xE9e. Le dentiste vous le confirme \xE0 l'avance pour que vous puissiez vous organiser."
       },
       {
         q: "La s\xE9dation est-elle s\xE9curitaire?",
-        a: "Le dentiste \xE9value votre sant\xE9 avant de proposer une s\xE9dation et suit les r\xE8gles qui l'encadrent. Posez-lui toutes vos questions."
+        a: "Le dentiste \xE9value votre sant\xE9 g\xE9n\xE9rale, vos m\xE9dicaments et vos allergies avant de proposer une s\xE9dation, et suit les r\xE8gles qui l'encadrent. Posez toutes vos questions pendant l'\xE9valuation. Votre s\xE9curit\xE9 passe en premier."
       },
       {
         q: "J'ai peur du dentiste, mais je ne veux pas de s\xE9dation. Que faire?",
-        a: "Dites-le-nous en prenant rendez-vous. Nous prenons le temps d'expliquer chaque \xE9tape et vous pouvez demander une pause \xE0 tout moment."
+        a: "Dites-le-nous en prenant rendez-vous. Nous expliquons chaque \xE9tape avant de commencer, nous convenons d'un signal pour faire une pause et nous prenons le temps qu'il faut, sans vous presser. Vous gardez le contr\xF4le."
       }
     ]
   },
@@ -4013,23 +4149,23 @@ var sedation_dentistry_default = {
     faq: [
       {
         q: "What type of sedation do you offer?",
-        a: "Call the clinic at 514 453-9810. The dentist explains the option we offer and checks whether it fits you."
+        a: "Call the clinic at 514 453-9810. The dentist explains the sedation option offered at AlloDent, how it works and whether it fits your health and the planned treatment. Ask during your first visit."
       },
       {
         q: "Will I be asleep?",
-        a: "Sedation aims to relax you. The dentist explains what you will feel with the option we offer."
+        a: "Sedation aims to relax you, not necessarily put you to sleep. Depending on the type, you often stay aware and able to respond. The dentist explains what you will feel before the appointment."
       },
       {
         q: "Can I drive after sedation?",
-        a: "Depending on the type of sedation, you may need someone to drive you home. The dentist confirms this before your appointment."
+        a: "It depends on the type of sedation. For some, you need someone to drive you home and should avoid driving for the rest of the day. The dentist confirms this ahead of time so you can plan."
       },
       {
         q: "Is sedation safe?",
-        a: "The dentist assesses your health before suggesting sedation and follows the rules that govern it. Ask all your questions."
+        a: "The dentist reviews your general health, medications and allergies before suggesting sedation, and follows the rules that govern it. Ask all your questions during the assessment. Your safety always comes first."
       },
       {
         q: "I'm scared of the dentist but don't want sedation. What can I do?",
-        a: "Tell us when you book. We take the time to explain each step, and you can ask for a break at any time."
+        a: "Tell us when you book. We explain each step before we start, agree on a signal to take a break and take the time you need, without rushing you. You stay in control."
       }
     ]
   },
@@ -4049,7 +4185,7 @@ var service_areas_default = {
       title: "Dentiste pour l'\xCEle-Perrot et l'Ouest-de-l'\xCEle | AlloDent",
       description: "AlloDent, \xE0 Pincourt, re\xE7oit les patients de l'\xCEle-Perrot, de Vaudreuil-Soulanges et de l'Ouest-de-l'\xCEle. Acc\xE8s par l'autoroute 20 et le train exo."
     },
-    h1: "Secteurs desservis par AlloDent",
+    h1: "Villes desservies par AlloDent",
     intro: "AlloDent est \xE0 Pincourt, au centre de l'\xCEle-Perrot. Gr\xE2ce \xE0 l'autoroute 20 et \xE0 la ligne de train exo Vaudreuil-Hudson, la clinique est facile d'acc\xE8s depuis l'\xEEle, la r\xE9gion de Vaudreuil-Soulanges et l'Ouest-de-l'\xCEle.",
     sections: [
       {
@@ -4092,11 +4228,11 @@ var service_areas_default = {
     faq: [
       {
         q: "Faut-il habiter \xE0 Pincourt pour \xEAtre patient chez AlloDent?",
-        a: "Non. Nous accueillons les patients de toutes les villes."
+        a: "Non. Nous accueillons les patients de toutes les villes. La clinique est facile d'acc\xE8s depuis L'\xCEle-Perrot, Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'\xCEle, par l'autoroute 20 ou le train exo. Le stationnement est sur place."
       },
       {
         q: "Comment se rendre \xE0 la clinique depuis Montr\xE9al?",
-        a: "Prenez l'autoroute 20 vers l'ouest, traversez le pont Galipeault vers l'\xCEle-Perrot et continuez jusqu'\xE0 Pincourt."
+        a: "Prenez l'autoroute 20 vers l'ouest, traversez le pont Galipeault vers l'\xCEle-Perrot et continuez jusqu'\xE0 Pincourt. La ligne de train exo Vaudreuil-Hudson s'arr\xEAte aussi \xE0 la gare Pincourt-Terrasse-Vaudreuil. Le stationnement est sur place \xE0 la clinique."
       }
     ]
   },
@@ -4105,7 +4241,7 @@ var service_areas_default = {
       title: "Dentist for \xCEle-Perrot and the West Island | AlloDent",
       description: "AlloDent in Pincourt sees patients from \xCEle-Perrot, Vaudreuil-Soulanges and the West Island. Easy access by Highway 20 and the exo train."
     },
-    h1: "Areas served by AlloDent",
+    h1: "Cities served by AlloDent",
     intro: "AlloDent is in Pincourt, in the middle of \xCEle Perrot. Thanks to Highway 20 and the exo Vaudreuil-Hudson train line, the clinic is easy to reach from the island, the Vaudreuil-Soulanges area and the West Island.",
     sections: [
       {
@@ -4148,12 +4284,59 @@ var service_areas_default = {
     faq: [
       {
         q: "Do I need to live in Pincourt to be an AlloDent patient?",
-        a: "No. We welcome patients from every town."
+        a: "No. We welcome patients from every town. The clinic is easy to reach from L'\xCEle-Perrot, Vaudreuil-Dorion, Saint-Lazare, Hudson and the West Island, by Highway 20 or the exo train. Parking is on site."
       },
       {
         q: "How do I get to the clinic from Montreal?",
-        a: "Take Highway 20 west, cross the Galipeault Bridge onto \xCEle Perrot and continue to Pincourt."
+        a: "Take Highway 20 west, cross the Galipeault Bridge onto \xCEle Perrot and continue to Pincourt. The exo Vaudreuil-Hudson train line also stops at Pincourt-Terrasse-Vaudreuil station. Parking is on site at the clinic, on Cardinal-L\xE9ger Blvd."
       }
+    ]
+  },
+  routes2: {
+    _note: "Route cards on the cities hub. A null subtitle uses the matching section text.",
+    fr: [
+      [
+        [
+          "Vaudreuil-Dorion",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116, boulevard Cardinal-L\xE9ger"
+        ]
+      ],
+      [
+        [
+          "Sainte-Anne-de-Bellevue",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116, boulevard Cardinal-L\xE9ger"
+        ]
+      ]
+    ],
+    en: [
+      [
+        [
+          "Vaudreuil-Dorion",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116 Cardinal-L\xE9ger Blvd"
+        ]
+      ],
+      [
+        [
+          "Sainte-Anne-de-Bellevue",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116 Cardinal-L\xE9ger Blvd"
+        ]
+      ]
     ]
   }
 };
@@ -4209,15 +4392,15 @@ var area_pincourt_qc_default = {
     faq: [
       {
         q: "O\xF9 est la clinique dentaire AlloDent \xE0 Pincourt?",
-        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt. Le stationnement est sur place."
+        a: "Au 116, boulevard Cardinal-L\xE9ger, \xE0 Pincourt, au c\u0153ur de l'\xCEle-Perrot. Le stationnement est sur place, et la gare exo Pincourt-Terrasse-Vaudreuil est \xE0 quelques minutes de la clinique. Appelez le 514 453-9810 pour r\xE9server."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4263,17 +4446,51 @@ var area_pincourt_qc_default = {
     faq: [
       {
         q: "Where is AlloDent dental clinic in Pincourt?",
-        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt. Parking is on site."
+        a: "At 116 Cardinal-L\xE9ger Blvd in Pincourt, in the middle of \xCEle Perrot. Parking is on site, and Pincourt-Terrasse-Vaudreuil exo station is a few minutes from the clinic. Call 514 453-9810 to book a visit."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Pincourt",
+        "Votre ville"
+      ],
+      [
+        "Gare Pincourt-Terrasse-Vaudreuil",
+        "Ligne exo Vaudreuil-Hudson"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Pincourt",
+        "Your town"
+      ],
+      [
+        "Pincourt-Terrasse-Vaudreuil station",
+        "exo Vaudreuil-Hudson line"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Pincourt",
+    en: "Pincourt"
   }
 };
 
@@ -4328,15 +4545,15 @@ var area_l_ile_perrot_qc_default = {
     faq: [
       {
         q: "Y a-t-il un dentiste pr\xE8s de L'\xCEle-Perrot qui accepte les nouveaux patients?",
-        a: "Oui. AlloDent, \xE0 Pincourt, sur la m\xEAme \xEEle, accepte les nouveaux patients de tous les \xE2ges."
+        a: "Oui. AlloDent, \xE0 Pincourt sur la m\xEAme \xEEle, accepte les nouveaux patients de tous les \xE2ges. Pas besoin de traverser un pont : la clinique est \xE0 quelques minutes par l'autoroute 20 ou les rues locales."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4382,17 +4599,51 @@ var area_l_ile_perrot_qc_default = {
     faq: [
       {
         q: "Is there a dentist on \xCEle Perrot accepting new patients?",
-        a: "Yes. AlloDent in Pincourt, on the same island, accepts new patients of all ages."
+        a: "Yes. AlloDent in Pincourt, on the same island, accepts new patients of all ages. No bridge to cross: the clinic is a few minutes away by Highway 20 or local streets."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "L'\xCEle-Perrot",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ou rues locales",
+        "Sur la m\xEAme \xEEle"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "L'\xCEle-Perrot",
+        "Start"
+      ],
+      [
+        "Highway 20 or local streets",
+        "On the same island"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "L'\xCEle-Perrot",
+    en: "L'\xCEle-Perrot"
   }
 };
 
@@ -4447,15 +4698,15 @@ var area_vaudreuil_dorion_qc_default = {
     faq: [
       {
         q: "Comment aller chez AlloDent depuis Vaudreuil-Dorion?",
-        a: "Prenez l'autoroute 20 vers l'est et traversez le pont Taschereau jusqu'\xE0 Pincourt."
+        a: "Prenez l'autoroute 20 vers l'est et traversez le pont Taschereau, qui m\xE8ne directement \xE0 Pincourt. La clinique est au 116, boulevard Cardinal-L\xE9ger, avec du stationnement sur place. Le trajet est court et direct."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4501,17 +4752,59 @@ var area_vaudreuil_dorion_qc_default = {
     faq: [
       {
         q: "How do I get to AlloDent from Vaudreuil-Dorion?",
-        a: "Take Highway 20 east and cross the Taschereau Bridge into Pincourt."
+        a: "Take Highway 20 east and cross the Taschereau Bridge, which leads straight into Pincourt. The clinic is at 116 Cardinal-L\xE9ger Blvd, with on-site parking. The drive is short and direct from most of the city."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Vaudreuil-Dorion",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 est",
+        ""
+      ],
+      [
+        "Pont Taschereau",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Vaudreuil-Dorion",
+        "Start"
+      ],
+      [
+        "Highway 20 east",
+        ""
+      ],
+      [
+        "Taschereau Bridge",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Vaudreuil-Dorion",
+    en: "Vaudreuil-Dorion"
   }
 };
 
@@ -4566,15 +4859,15 @@ var area_west_island_montreal_default = {
     faq: [
       {
         q: "Y a-t-il un dentiste ouvert le soir pour les gens de l'Ouest-de-l'\xCEle?",
-        a: "AlloDent, \xE0 Pincourt, est ouvert jusqu'\xE0 20 h le mardi et le mercredi, juste apr\xE8s le pont Galipeault."
+        a: "AlloDent, \xE0 Pincourt, est ouvert jusqu'\xE0 20 h le mardi et le mercredi, juste apr\xE8s le pont Galipeault. C'est pratique pour un rendez-vous apr\xE8s le travail dans l'Ouest-de-l'\xCEle. Appelez pour r\xE9server."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4620,17 +4913,59 @@ var area_west_island_montreal_default = {
     faq: [
       {
         q: "Is there a dentist open in the evening for West Island residents?",
-        a: "AlloDent in Pincourt is open until 8 p.m. on Tuesday and Wednesday, just past the Galipeault Bridge."
+        a: "AlloDent in Pincourt is open until 8 p.m. on Tuesday and Wednesday, just past the Galipeault Bridge. It works well for an after-work appointment if you work in the West Island."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Ouest-de-l'\xCEle",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "West Island",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Ouest-de-l'\xCEle",
+    en: "West Island"
   }
 };
 
@@ -4684,15 +5019,15 @@ var area_kirkland_qc_default = {
     faq: [
       {
         q: "Acceptez-vous les patients de Kirkland?",
-        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe la ville o\xF9 ils habitent."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe la ville o\xF9 ils habitent. Depuis Kirkland, prenez l'autoroute 20 vers l'ouest et le pont Galipeault jusqu'\xE0 Pincourt."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4737,17 +5072,59 @@ var area_kirkland_qc_default = {
     faq: [
       {
         q: "Do you accept patients from Kirkland?",
-        a: "Yes. AlloDent accepts new patients of all ages, wherever they live."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. From Kirkland, take Highway 20 west and the Galipeault Bridge to Pincourt. Parking is on site at the clinic, on Cardinal-L\xE9ger Blvd."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Kirkland",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Kirkland",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Kirkland",
+    en: "Kirkland"
   }
 };
 
@@ -4802,15 +5179,15 @@ var area_pointe_claire_qc_default = {
     faq: [
       {
         q: "Peut-on venir chez AlloDent en train depuis Pointe-Claire?",
-        a: "Oui. La ligne exo Vaudreuil-Hudson relie Pointe-Claire \xE0 la gare Pincourt-Terrasse-Vaudreuil."
+        a: "Oui. La ligne exo Vaudreuil-Hudson relie les gares de Pointe-Claire \xE0 la gare Pincourt-Terrasse-Vaudreuil. En voiture, prenez l'autoroute 20 vers l'ouest et le pont Galipeault. Le stationnement est sur place \xE0 la clinique."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4856,17 +5233,59 @@ var area_pointe_claire_qc_default = {
     faq: [
       {
         q: "Can I get to AlloDent by train from Pointe-Claire?",
-        a: "Yes. The exo Vaudreuil-Hudson line links Pointe-Claire to Pincourt-Terrasse-Vaudreuil station."
+        a: "Yes. The exo Vaudreuil-Hudson line links Pointe-Claire's stations to Pincourt-Terrasse-Vaudreuil station. By car, take Highway 20 west and the Galipeault Bridge. Parking is on site at the clinic, on Cardinal-L\xE9ger Blvd."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Pointe-Claire",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Pointe-Claire",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Pointe-Claire",
+    en: "Pointe-Claire"
   }
 };
 
@@ -4921,15 +5340,15 @@ var area_beaconsfield_qc_default = {
     faq: [
       {
         q: "Parlez-vous anglais?",
-        a: "Oui. Notre \xE9quipe parle fran\xE7ais, anglais, espagnol et roumain."
+        a: "Oui. Notre \xE9quipe parle anglais, fran\xE7ais, espagnol et roumain, et r\xE9pond aux questions dans la langue de votre choix, au t\xE9l\xE9phone comme pendant le rendez-vous. Dites-nous votre langue en appelant."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -4975,17 +5394,59 @@ var area_beaconsfield_qc_default = {
     faq: [
       {
         q: "Do you speak English?",
-        a: "Yes. Our team speaks French, English, Spanish and Romanian."
+        a: "Yes. Our team speaks English, French, Spanish and Romanian, and answers your questions in the language you prefer, by phone or during your appointment. Tell us your preferred language when you call."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Beaconsfield",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Beaconsfield",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Beaconsfield",
+    en: "Beaconsfield"
   }
 };
 
@@ -5040,15 +5501,15 @@ var area_baie_durfe_qc_default = {
     faq: [
       {
         q: "Offrez-vous des urgences dentaires le jour m\xEAme?",
-        a: "Oui, pendant nos heures d'ouverture. Appelez le 514 453-9810 t\xF4t dans la journ\xE9e."
+        a: "Oui, pendant nos heures d'ouverture. Appelez le 514 453-9810 t\xF4t dans la journ\xE9e. Depuis Baie-D'Urf\xE9, la clinique est \xE0 quelques minutes par l'autoroute 20 et le pont Galipeault. Expliquez le probl\xE8me en appelant."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5094,17 +5555,59 @@ var area_baie_durfe_qc_default = {
     faq: [
       {
         q: "Do you offer same-day dental emergencies?",
-        a: "Yes, during our opening hours. Call 514 453-9810 early in the day."
+        a: "Yes, during our opening hours. Call 514 453-9810 early in the day. From Baie-D'Urf\xE9, the clinic is a few minutes away by Highway 20 and the Galipeault Bridge. Explain the problem when you call."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Baie-D'Urf\xE9",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Baie-D'Urf\xE9",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Baie-D'Urf\xE9",
+    en: "Baie-D'Urf\xE9"
   }
 };
 
@@ -5159,15 +5662,15 @@ var area_dorval_qc_default = {
     faq: [
       {
         q: "Acceptez-vous le R\xE9gime canadien de soins dentaires?",
-        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre."
+        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life, et nous vous expliquons ce que le r\xE9gime couvre avant le traitement."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5213,17 +5716,59 @@ var area_dorval_qc_default = {
     faq: [
       {
         q: "Do you accept the Canadian Dental Care Plan?",
-        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your member card."
+        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card, and we explain what the plan covers before treatment. Coverage depends on family income."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Dorval",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Dorval",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Dorval",
+    en: "Dorval"
   }
 };
 
@@ -5277,15 +5822,15 @@ var area_dollard_des_ormeaux_qc_default = {
     faq: [
       {
         q: "Soignez-vous les enfants?",
-        a: "Oui. Nos dentistes soignent toute la famille, et un coin de jeu attend les enfants."
+        a: "Oui. Nos dentistes soignent toute la famille, d\xE8s les premi\xE8res dents. Un coin de jeu attend les enfants dans la salle d'attente, et la clinique ouvre jusqu'\xE0 20 h le mardi et le mercredi."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5330,17 +5875,59 @@ var area_dollard_des_ormeaux_qc_default = {
     faq: [
       {
         q: "Do you treat children?",
-        a: "Yes. Our dentists care for the whole family, and there is a play area for kids."
+        a: "Yes. Our dentists care for the whole family, from the first teeth. A play area waits for kids in the waiting room, and the clinic is open until 8 p.m. on Tuesday and Wednesday."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Dollard-des-Ormeaux",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Dollard-des-Ormeaux",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Dollard-des-Ormeaux",
+    en: "Dollard-des-Ormeaux"
   }
 };
 
@@ -5394,15 +5981,15 @@ var area_pierrefonds_qc_default = {
     faq: [
       {
         q: "Quelles langues parle votre \xE9quipe?",
-        a: "Fran\xE7ais, anglais, espagnol et roumain."
+        a: "Fran\xE7ais, anglais, espagnol et roumain. Vous pouvez poser vos questions et comprendre votre plan de soins dans la langue o\xF9 vous \xEAtes le plus \xE0 l'aise, au t\xE9l\xE9phone comme \xE0 la clinique."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5447,17 +6034,59 @@ var area_pierrefonds_qc_default = {
     faq: [
       {
         q: "What languages does your team speak?",
-        a: "French, English, Spanish and Romanian."
+        a: "French, English, Spanish and Romanian. You can ask your questions and understand your care plan in the language you are most comfortable with, by phone or at the clinic. Just tell us when you call."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Pierrefonds",
+        "D\xE9part"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue \xE0 l'\xCEle-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Pierrefonds",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to \xCEle Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Pierrefonds",
+    en: "Pierrefonds"
   }
 };
 
@@ -5511,15 +6140,15 @@ var area_saint_lazare_qc_default = {
     faq: [
       {
         q: "Comment aller chez AlloDent depuis Saint-Lazare?",
-        a: "Rendez-vous \xE0 Vaudreuil-Dorion, puis prenez l'autoroute 20 vers l'est et le pont Taschereau jusqu'\xE0 Pincourt."
+        a: "Rendez-vous \xE0 Vaudreuil-Dorion, puis prenez l'autoroute 20 vers l'est et traversez le pont Taschereau jusqu'\xE0 Pincourt. La clinique est au 116, boulevard Cardinal-L\xE9ger, avec stationnement sur place. Le trajet est court et direct."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5564,17 +6193,67 @@ var area_saint_lazare_qc_default = {
     faq: [
       {
         q: "How do I get to AlloDent from Saint-Lazare?",
-        a: "Head to Vaudreuil-Dorion, then take Highway 20 east and the Taschereau Bridge into Pincourt."
+        a: "Head to Vaudreuil-Dorion, then take Highway 20 east and cross the Taschereau Bridge into Pincourt. The clinic is at 116 Cardinal-L\xE9ger Blvd, with on-site parking. The drive is short and direct."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Saint-Lazare",
+        "D\xE9part"
+      ],
+      [
+        "Vaudreuil-Dorion",
+        ""
+      ],
+      [
+        "Autoroute 20 est",
+        ""
+      ],
+      [
+        "Pont Taschereau",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Saint-Lazare",
+        "Start"
+      ],
+      [
+        "Vaudreuil-Dorion",
+        ""
+      ],
+      [
+        "Highway 20 east",
+        ""
+      ],
+      [
+        "Taschereau Bridge",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Saint-Lazare",
+    en: "Saint-Lazare"
   }
 };
 
@@ -5629,15 +6308,15 @@ var area_hudson_qc_default = {
     faq: [
       {
         q: "Peut-on venir en train depuis Hudson?",
-        a: "Oui. La ligne exo Vaudreuil-Hudson relie la gare Hudson \xE0 la gare Pincourt-Terrasse-Vaudreuil."
+        a: "Oui. La ligne exo Vaudreuil-Hudson relie la gare Hudson \xE0 la gare Pincourt-Terrasse-Vaudreuil, sur l'\xCEle-Perrot. En voiture, passez par Vaudreuil-Dorion et le pont Taschereau. Le stationnement est sur place \xE0 la clinique."
       },
       {
         q: "Quelles sont vos heures d'ouverture?",
-        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h et vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
+        a: "Lundi de 9 h \xE0 15 h, mardi et mercredi de 8 h \xE0 20 h, jeudi de 8 h \xE0 17 h, vendredi de 8 h \xE0 16 h 30. Ferm\xE9 la fin de semaine."
       },
       {
         q: "Acceptez-vous les nouveaux patients?",
-        a: "Oui. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite lors de leur premi\xE8re visite."
+        a: "Oui. AlloDent accepte les nouveaux patients de tous les \xE2ges, peu importe leur ville. Les nouveaux patients re\xE7oivent une brosse \xE0 dents \xE9lectrique gratuite \xE0 leur premi\xE8re visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -5683,17 +6362,67 @@ var area_hudson_qc_default = {
     faq: [
       {
         q: "Can I come by train from Hudson?",
-        a: "Yes. The exo Vaudreuil-Hudson line links Hudson station to Pincourt-Terrasse-Vaudreuil station."
+        a: "Yes. The exo Vaudreuil-Hudson line links Hudson station to Pincourt-Terrasse-Vaudreuil station, on \xCEle Perrot. By car, go through Vaudreuil-Dorion and the Taschereau Bridge. Parking is on site at the clinic, on Cardinal-L\xE9ger Blvd."
       },
       {
         q: "What are your opening hours?",
-        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        a: "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         q: "Are you accepting new patients?",
-        a: "Yes. New patients get a free electric toothbrush at their first visit."
+        a: "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  route: {
+    fr: [
+      [
+        "Hudson",
+        "D\xE9part"
+      ],
+      [
+        "Vaudreuil-Dorion",
+        ""
+      ],
+      [
+        "Autoroute 20 est",
+        ""
+      ],
+      [
+        "Pont Taschereau",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-L\xE9ger"
+      ]
+    ],
+    en: [
+      [
+        "Hudson",
+        "Start"
+      ],
+      [
+        "Vaudreuil-Dorion",
+        ""
+      ],
+      [
+        "Highway 20 east",
+        ""
+      ],
+      [
+        "Taschereau Bridge",
+        ""
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-L\xE9ger Blvd"
+      ]
+    ]
+  },
+  crumb: {
+    fr: "Hudson",
+    en: "Hudson"
   }
 };
 
@@ -5779,31 +6508,31 @@ var canadian_dental_care_plan_default = {
     faq: [
       {
         q: "Est-ce qu'AlloDent accepte le R\xE9gime canadien de soins dentaires?",
-        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre \xE0 votre rendez-vous."
+        a: "Oui. AlloDent participe au R\xE9gime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life \xE0 votre rendez-vous, et nous vous expliquons ce que le r\xE9gime couvre avant le traitement."
       },
       {
         q: "Qui est admissible au R\xE9gime canadien de soins dentaires?",
-        a: "Les r\xE9sidents canadiens aux fins de l'imp\xF4t, sans acc\xE8s \xE0 une assurance dentaire, avec un revenu familial net ajust\xE9 inf\xE9rieur \xE0 90 000 $, qui ont produit leur d\xE9claration de revenus."
+        a: "Les r\xE9sidents canadiens aux fins de l'imp\xF4t, sans acc\xE8s \xE0 une assurance dentaire, avec un revenu familial net ajust\xE9 inf\xE9rieur \xE0 90 000 $. Il faut avoir produit sa d\xE9claration de revenus, et celle du conjoint s'il y a lieu."
       },
       {
         q: "Vais-je payer quelque chose?",
-        a: "Cela d\xE9pend de votre revenu familial et du soin. Sous 70 000 $, il n'y a pas de quote-part, mais des frais peuvent s'appliquer si un soin d\xE9passe le tarif du r\xE9gime ou n'est pas couvert."
+        a: "Sous 70 000 $ de revenu familial, il n'y a pas de quote-part. Des frais peuvent quand m\xEAme s'ajouter si un soin co\xFBte plus que le tarif du r\xE9gime ou n'est pas couvert. Nous vous en parlons avant."
       },
       {
         q: "Est-ce que la clinique peut confirmer mon admissibilit\xE9?",
-        a: "Non. L'admissibilit\xE9 est confirm\xE9e par le gouvernement f\xE9d\xE9ral. Votre carte de membre de la Sun Life indique votre couverture."
+        a: "Non. L'admissibilit\xE9 est confirm\xE9e par le gouvernement f\xE9d\xE9ral, \xE0 partir de vos d\xE9clarations de revenus. Votre carte de membre de la Sun Life et votre compte en ligne indiquent la date de d\xE9but de votre couverture."
       },
       {
         q: "J'ai perdu ma carte de membre. Que faire?",
-        a: "Vous pouvez t\xE9l\xE9charger une carte imprimable dans votre compte Sun Life en ligne."
+        a: "Connectez-vous \xE0 votre compte Sun Life en ligne pour t\xE9l\xE9charger une carte imprimable. Vous pouvez aussi appeler la Sun Life. \xC0 la clinique, nous pouvons souvent retrouver votre couverture avec vos renseignements."
       },
       {
         q: "Le r\xE9gime couvre-t-il les implants ou le blanchiment?",
-        a: "Le blanchiment n'est pas couvert. Les implants ne font habituellement pas partie des services couverts. V\xE9rifiez aupr\xE8s du r\xE9gime."
+        a: "Le blanchiment n'est pas couvert, car c'est un soin esth\xE9tique. Les implants ne font habituellement pas partie des services couverts, mais une proth\xE8se amovible peut l'\xEAtre. Le dentiste vous pr\xE9sente les options."
       },
       {
         q: "Faut-il renouveler sa couverture?",
-        a: "Oui, chaque ann\xE9e. Les dates de renouvellement sont publi\xE9es sur Canada.ca/dentaire."
+        a: "Oui, chaque ann\xE9e. Le renouvellement confirme que vous respectez encore les conditions, comme le revenu et l'absence d'assurance. Les dates de renouvellement sont publi\xE9es sur Canada.ca/dentaire. Sans renouvellement, la couverture prend fin."
       }
     ]
   },
@@ -5874,31 +6603,31 @@ var canadian_dental_care_plan_default = {
     faq: [
       {
         q: "Does AlloDent accept the Canadian Dental Care Plan?",
-        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your member card to your appointment."
+        a: "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before treatment. Coverage starts on the date shown."
       },
       {
         q: "Who qualifies for the Canadian Dental Care Plan?",
-        a: "Canadian residents for tax purposes with no access to dental insurance and an adjusted family net income under $90,000, who have filed their tax return."
+        a: "Canadian residents for tax purposes with no access to dental insurance and an adjusted family net income under $90,000. You must have filed your tax return, and your spouse's if you have one."
       },
       {
         q: "Will I have to pay anything?",
-        a: "It depends on your family income and the treatment. Under $70,000 there is no co-payment, but charges can apply when a treatment costs more than the plan's fee or is not covered."
+        a: "Under $70,000 of family income, there is no co-payment. Charges can still apply when a treatment costs more than the plan's fee or is not covered. We tell you before we start."
       },
       {
         q: "Can the clinic confirm my eligibility?",
-        a: "No. Eligibility is confirmed by the federal government. Your Sun Life member card shows your coverage."
+        a: "No. Eligibility is confirmed by the federal government, based on your tax returns. Your Sun Life member card and online account show the date your coverage starts. Bring the card to each visit."
       },
       {
         q: "I lost my member card. What should I do?",
-        a: "You can download a printable card from your Sun Life online account."
+        a: "Log in to your Sun Life online account to download a printable card. You can also call Sun Life. At the clinic, we can often find your coverage with your personal details."
       },
       {
         q: "Does the plan cover implants or whitening?",
-        a: "Whitening is not covered. Implants are usually not among covered services. Check with the plan."
+        a: "Whitening is not covered, because it is cosmetic. Implants are usually not among covered services, but a removable denture may be. The dentist explains your options. We explain the costs before treatment."
       },
       {
         q: "Do I need to renew my coverage?",
-        a: "Yes, every year. Renewal dates are posted at Canada.ca/dental."
+        a: "Yes, every year. Renewing confirms you still meet the conditions, such as income and having no insurance. Renewal dates are posted at Canada.ca/dental. Without renewal, your coverage ends."
       }
     ]
   }
@@ -5965,19 +6694,19 @@ var the_interim_federal_health_program_default = {
     faq: [
       {
         q: "Est-ce qu'AlloDent accepte le PFSI?",
-        a: "Oui. AlloDent re\xE7oit les patients couverts par le Programme f\xE9d\xE9ral de sant\xE9 int\xE9rimaire. Apportez votre document d'admissibilit\xE9 d'IRCC."
+        a: "Oui. AlloDent re\xE7oit les patients couverts par le Programme f\xE9d\xE9ral de sant\xE9 int\xE9rimaire. Apportez votre document d'admissibilit\xE9 d'IRCC \xE0 chaque rendez-vous pour que nous puissions facturer la Croix Bleue Medavie."
       },
       {
         q: "Vais-je payer pour mes soins dentaires?",
-        a: "Les soins couverts sont factur\xE9s \xE0 la Croix Bleue Medavie. Si un soin n'est pas couvert, nous vous le disons avant de commencer."
+        a: "Les soins couverts sont factur\xE9s directement \xE0 la Croix Bleue Medavie, donc vous ne payez pas ces soins. Si un traitement n'est pas couvert, nous vous le disons et vous expliquons le co\xFBt avant de commencer."
       },
       {
         q: "Tous les soins dentaires sont-ils couverts?",
-        a: "Non. La couverture d\xE9pend de votre groupe d'admissibilit\xE9, et certains soins demandent une approbation avant le traitement."
+        a: "Non. La couverture d\xE9pend de votre groupe d'admissibilit\xE9. Les soins urgents et essentiels sont souvent couverts, et certains traitements demandent une approbation de la Croix Bleue Medavie avant de commencer."
       },
       {
         q: "Pourquoi dois-je signer un formulaire apr\xE8s le traitement?",
-        a: "C'est une \xE9tape normale de la facturation au PFSI aupr\xE8s de la Croix Bleue Medavie."
+        a: "C'est une \xE9tape normale de la facturation au PFSI. Votre signature confirme \xE0 la Croix Bleue Medavie que vous avez bien re\xE7u les soins factur\xE9s. Elle n'entra\xEEne aucun co\xFBt pour vous."
       }
     ]
   },
@@ -6028,19 +6757,19 @@ var the_interim_federal_health_program_default = {
     faq: [
       {
         q: "Does AlloDent accept the IFHP?",
-        a: "Yes. AlloDent sees patients covered by the Interim Federal Health Program. Bring your IRCC eligibility document."
+        a: "Yes. AlloDent sees patients covered by the Interim Federal Health Program. Bring your IRCC eligibility document to every appointment so we can bill Medavie Blue Cross. Our team can help with the paperwork."
       },
       {
         q: "Will I pay for my dental care?",
-        a: "Covered care is billed to Medavie Blue Cross. If a treatment is not covered, we tell you before we start."
+        a: "Covered care is billed directly to Medavie Blue Cross, so you don't pay for it. If a treatment is not covered, we tell you and explain the cost before we start."
       },
       {
         q: "Is all dental care covered?",
-        a: "No. Coverage depends on your eligibility group, and some treatments need approval before they start."
+        a: "No. Coverage depends on your eligibility group. Urgent and essential care is often covered, and some treatments need approval from Medavie Blue Cross before they start. We handle the approval request with you."
       },
       {
         q: "Why do I need to sign a form after treatment?",
-        a: "It is a normal step in IFHP billing with Medavie Blue Cross."
+        a: "It is a normal step in IFHP billing. Your signature confirms to Medavie Blue Cross that you received the care being billed. It does not cost you anything. Ask us if anything is unclear."
       }
     ]
   }
@@ -6097,8 +6826,7 @@ var thank_you_default = {
       {
         h2: "Pendant que vous attendez",
         body: [
-          "Pr\xE9parez la liste de vos m\xE9dicaments et les renseignements de votre assurance dentaire ou votre carte du [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]].",
-          "[[Retour \xE0 l'accueil|/fr/]]"
+          "Pr\xE9parez la liste de vos m\xE9dicaments et les renseignements de votre assurance dentaire ou votre carte du [[R\xE9gime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]."
         ]
       }
     ],
@@ -6115,12 +6843,29 @@ var thank_you_default = {
       {
         h2: "While you wait",
         body: [
-          "Get your list of medications ready, along with your dental insurance details or your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] card.",
-          "[[Back to home|/en/]]"
+          "Get your list of medications ready, along with your dental insurance details or your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] card."
         ]
       }
     ],
     faq: []
+  },
+  labels: {
+    fr: {
+      h1Named: "Merci {name}, votre demande est envoy\xE9e",
+      summary: "Votre demande",
+      reason: "Raison de la visite",
+      lang: "Langue pr\xE9f\xE9r\xE9e",
+      phone: "Nous vous joindrons au",
+      home: "Retour \xE0 l'accueil"
+    },
+    en: {
+      h1Named: "Thank you {name}, your request was sent",
+      summary: "Your request",
+      reason: "Reason for visit",
+      lang: "Preferred language",
+      phone: "We will reach you at",
+      home: "Back to home"
+    }
   }
 };
 
@@ -6403,9 +7148,164 @@ var privacy_policy_default = {
   }
 };
 
+// ../../repo/pages/offer.json
+var offer_default = {
+  page: "offer",
+  template: "offer",
+  routes: {
+    fr: "/fr/offer/",
+    en: "/en/offer/"
+  },
+  robots: "index,follow",
+  _note: "Ad landing page. No navbar, no menu, logo not clickable, language switch, sticky call bar. Old offer.allodent.net/fr and /en redirect here.",
+  fr: {
+    title: "Offre nouveaux patients",
+    badge: "Offre nouveaux patients \xE0 Pincourt",
+    h1: "Votre premier rendez-vous chez AlloDent, avec une brosse \xE0 dents \xE9lectrique en cadeau",
+    lead: "Examen dentaire complet, nettoyage et radiographies intra-orales \xE0 notre clinique de Pincourt, sur l'\xCEle-Perrot. Les nouveaux patients repartent avec une brosse \xE0 dents \xE9lectrique.",
+    claim: "R\xE9clamer mon offre",
+    chips: [
+      "Plus de 40 ans \xE0 Pincourt",
+      "Fran\xE7ais, anglais, espagnol et roumain",
+      "R\xE9gime canadien de soins dentaires",
+      "Stationnement sur place"
+    ],
+    incH: "Ce qui est inclus",
+    incL: "Votre premier rendez-vous comprend trois services. Le dentiste vous explique tout ce qu'il voit, en mots simples.",
+    inc: [
+      {
+        h3: "Service d'examen dentaire complet",
+        body: "Le dentiste v\xE9rifie vos dents, vos gencives et votre bouche, puis vous explique ce qu'il a vu."
+      },
+      {
+        h3: "Service de nettoyage dentaire",
+        body: "Le nettoyage enl\xE8ve la plaque et le tartre que la brosse \xE0 dents ne peut pas atteindre."
+      },
+      {
+        h3: "Service de radiographies intra-orales",
+        body: "Des radiographies num\xE9riques pour voir ce qui est cach\xE9 entre les dents et sous les gencives."
+      }
+    ],
+    price: "Des questions sur le co\xFBt? Appelez-nous avant de r\xE9server, sans engagement.",
+    giftH: "Une brosse \xE0 dents \xE9lectrique en cadeau",
+    giftL: "Chaque nouveau patient qui compl\xE8te son premier rendez-vous repart avec une brosse \xE0 dents \xE9lectrique, offerte par l'\xE9quipe.",
+    gift: [
+      "Remise \xE0 la fin de votre premier rendez-vous",
+      "Une par patient, non transf\xE9rable",
+      "Selon les stocks disponibles",
+      "Ne peut pas \xEAtre jumel\xE9e \xE0 une autre offre"
+    ],
+    terms: "AlloDent peut modifier ou retirer cette offre en tout temps.",
+    formH: "R\xE9servez votre premier rendez-vous",
+    formL: "Remplissez le formulaire et notre \xE9quipe vous rappelle pour confirmer l'heure.",
+    whyH: "Pourquoi AlloDent",
+    why: [
+      {
+        h3: "Plus de 40 ans \xE0 Pincourt",
+        body: "La clinique soigne les familles de Pincourt, de l'\xCEle-Perrot et de l'Ouest-de-l'\xCEle depuis plus de 40 ans."
+      },
+      {
+        h3: "Une \xE9quipe qui parle quatre langues",
+        body: "Fran\xE7ais, anglais, espagnol et roumain, pour que vous compreniez chaque \xE9tape."
+      },
+      {
+        h3: "Pour tous les \xE2ges",
+        body: "Des soins pour les enfants, les adultes et les a\xEEn\xE9s au m\xEAme endroit."
+      },
+      {
+        h3: "R\xE9gime canadien de soins dentaires",
+        body: "AlloDent participe au r\xE9gime. Apportez votre carte de membre."
+      }
+    ],
+    hoursH: "Heures et adresse",
+    addr: "116, boulevard Cardinal-L\xE9ger\nPincourt (Qu\xE9bec) J7W 3Y5",
+    park: "Stationnement sur place",
+    final: "Pr\xEAt pour votre premier rendez-vous?",
+    map: "Carte Google : 116, boulevard Cardinal-L\xE9ger, Pincourt",
+    photo: "Photo : la brosse \xE0 dents \xE9lectrique offerte",
+    meta: {
+      title: "Offre nouveaux patients \xE0 Pincourt | AlloDent",
+      description: "Premier rendez-vous chez AlloDent \xE0 Pincourt : examen, nettoyage et radiographies, avec une brosse \xE0 dents \xE9lectrique offerte aux nouveaux patients."
+    },
+    callShort: "Appeler"
+  },
+  en: {
+    title: "New patient offer",
+    badge: "New patient offer in Pincourt",
+    h1: "Your first visit at AlloDent, with a free electric toothbrush",
+    lead: "A complete dental exam, a cleaning and intraoral X-rays at our clinic in Pincourt, on \xCEle-Perrot. New patients leave with an electric toothbrush.",
+    claim: "Claim my offer",
+    chips: [
+      "Over 40 years in Pincourt",
+      "French, English, Spanish and Romanian",
+      "Canadian Dental Care Plan",
+      "On-site parking"
+    ],
+    incH: "What is included",
+    incL: "Your first visit includes three services. The dentist explains everything they see, in plain words.",
+    inc: [
+      {
+        h3: "Complete dental exam service",
+        body: "The dentist checks your teeth, gums and mouth, then explains what they found."
+      },
+      {
+        h3: "Teeth cleaning service",
+        body: "The cleaning removes the plaque and tartar a toothbrush cannot reach."
+      },
+      {
+        h3: "Intraoral X-ray service",
+        body: "Digital X-rays to see what is hidden between teeth and under the gums."
+      }
+    ],
+    price: "Questions about the cost? Call us before you book, with no commitment.",
+    giftH: "A free electric toothbrush",
+    giftL: "Every new patient who completes their first visit leaves with an electric toothbrush from our team.",
+    gift: [
+      "Given at the end of your first visit",
+      "One per patient, not transferable",
+      "While supplies last",
+      "Cannot be combined with another offer"
+    ],
+    terms: "AlloDent may change or withdraw this offer at any time.",
+    formH: "Book your first visit",
+    formL: "Fill out the form and our team will call you back to confirm the time.",
+    whyH: "Why AlloDent",
+    why: [
+      {
+        h3: "Over 40 years in Pincourt",
+        body: "The clinic has cared for families in Pincourt, on \xCEle-Perrot and in the West Island for over 40 years."
+      },
+      {
+        h3: "A team that speaks four languages",
+        body: "French, English, Spanish and Romanian, so you understand every step."
+      },
+      {
+        h3: "For every age",
+        body: "Care for kids, adults and seniors in one place."
+      },
+      {
+        h3: "Canadian Dental Care Plan",
+        body: "AlloDent takes part in the plan. Bring your member card."
+      }
+    ],
+    hoursH: "Hours and address",
+    addr: "116 Cardinal-L\xE9ger Blvd\nPincourt, QC J7W 3Y5",
+    park: "On-site parking",
+    final: "Ready for your first visit?",
+    map: "Google map: 116 Cardinal-L\xE9ger Blvd, Pincourt",
+    photo: "Photo: the free electric toothbrush",
+    meta: {
+      title: "New patient offer in Pincourt | AlloDent",
+      description: "Your first visit at AlloDent in Pincourt: exam, cleaning and X-rays, with a free electric toothbrush for new patients."
+    },
+    callShort: "Call"
+  }
+};
+
 // ../../repo/src/site.jsx
 import { Fragment, jsx, jsxs } from "react/jsx-runtime";
 var SERVICE_PAGES = ["general-dentistry", "teeth-cleaning", "family-dentistry", "emergency", "oral-cancer-screening", "cavity-filling", "root-canal-treatment", "dental-crowns", "extractions", "wisdom-teeth-removal", "periodontist", "dentures", "dental-implants", "teeth-whitening", "cosmetic-dentistry", "invisalign-orthodontics", "sedation-dentistry"];
+var TOWN_PAGES = ["area-pincourt-qc", "area-l-ile-perrot-qc", "area-vaudreuil-dorion-qc", "area-west-island-montreal", "area-kirkland-qc", "area-pointe-claire-qc", "area-beaconsfield-qc", "area-baie-durfe-qc", "area-dorval-qc", "area-dollard-des-ormeaux-qc", "area-pierrefonds-qc", "area-saint-lazare-qc", "area-hudson-qc"];
 var PAGES = {
   "home": home_default,
   "about-us": about_us_default,
@@ -6447,7 +7347,8 @@ var PAGES = {
   "gallery": gallery_default,
   "thank-you": thank_you_default,
   "terms-and-conditions": terms_and_conditions_default,
-  "privacy-policy": privacy_policy_default
+  "privacy-policy": privacy_policy_default,
+  "offer": offer_default
 };
 var redirects = redirects_default;
 function findPage(path) {
@@ -6457,18 +7358,31 @@ function findPage(path) {
   }
   return null;
 }
+var THANKS_KEY = "allodent_thanks";
 var L = (key, lang) => site_default.uiLabels[key][lang];
 var hasLink = (t) => /\[\[[^\]]+\]\]/.test(t);
+var tel = `tel:${site_default.phone.tel}`;
+var PHONE = site_default.phone.display;
+var other = (lang) => lang === "fr" ? "en" : "fr";
+var photo = (key) => images_default.photos && images_default.photos[key] || null;
 function Rich({ text }) {
   const out = [];
+  let k = 0;
+  const pushText = (s) => {
+    const parts = s.split(PHONE);
+    parts.forEach((p, i) => {
+      if (p) out.push(p);
+      if (i < parts.length - 1) out.push(/* @__PURE__ */ jsx("a", { href: tel, children: PHONE }, "t" + k++));
+    });
+  };
   const re = /\[\[([^|\]]+)\|([^\]]+)\]\]/g;
-  let last = 0, m, i = 0;
+  let last = 0, m;
   while (m = re.exec(text)) {
-    if (m.index > last) out.push(text.slice(last, m.index));
-    out.push(/* @__PURE__ */ jsx("a", { href: m[2], children: m[1] }, i++));
+    if (m.index > last) pushText(text.slice(last, m.index));
+    out.push(/* @__PURE__ */ jsx("a", { href: m[2], children: m[1] }, "l" + k++));
     last = re.lastIndex;
   }
-  if (last < text.length) out.push(text.slice(last));
+  if (last < text.length) pushText(text.slice(last));
   return /* @__PURE__ */ jsx(Fragment, { children: out });
 }
 function fmtTime(hhmm, lang) {
@@ -6501,9 +7415,8 @@ var ICONS = {
   x: /* @__PURE__ */ jsx("path", { d: "M18 6 6 18M6 6l12 12" })
 };
 function Icon({ name, size = 20 }) {
-  return /* @__PURE__ */ jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: ICONS[name] });
+  return /* @__PURE__ */ jsx("svg", { width: size, height: size, viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "1.5", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: ICONS[name] });
 }
-var tel = `tel:${site_default.phone.tel}`;
 function AddressLines({ lang }) {
   const d = lang === "fr" ? site_default.address.displayFr : site_default.address.displayEn;
   const i = d.indexOf(", " + site_default.address.city);
@@ -6513,7 +7426,9 @@ function AddressLines({ lang }) {
     d.slice(i + 2)
   ] });
 }
-var other = (lang) => lang === "fr" ? "en" : "fr";
+function Logo({ lang, width = 160, height = 44 }) {
+  return /* @__PURE__ */ jsx("img", { src: site_default.logoUrl, alt: lang === "fr" ? "Logo AlloDent" : "AlloDent logo", width, height });
+}
 function useSiteEffects() {
   useEffect(() => {
     const doc = document.documentElement;
@@ -6579,10 +7494,10 @@ function SiteHeader({ lang, pageName }) {
       prev && prev.focus && prev.focus();
     };
   }, [open]);
-  const current = (href) => href === path || href !== `/${lang}/` && path.startsWith(href) ? "page" : void 0;
+  const current = (href) => href === path || href !== `/${lang}/` && path.startsWith(href) || href.endsWith("/service-areas/") && path.includes("/service-area/") || href.endsWith("/services/") && path.includes("/service/") ? "page" : void 0;
   return /* @__PURE__ */ jsxs("header", { className: "ad-header", children: [
     /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-header__row", children: [
-      /* @__PURE__ */ jsx("a", { className: "ad-logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx("img", { src: site_default.logoUrl, alt: lang === "fr" ? "Logo AlloDent" : "AlloDent logo", width: "160", height: "44" }) }),
+      /* @__PURE__ */ jsx("a", { className: "ad-logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx(Logo, { lang }) }),
       /* @__PURE__ */ jsx("nav", { className: "ad-nav", "aria-label": L("menu", lang), children: site_default.nav[lang].map(([label, href]) => /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), children: label }, href)) }),
       /* @__PURE__ */ jsxs("div", { className: "ad-header__actions", children: [
         /* @__PURE__ */ jsx("a", { className: "ad-lang ad-hide-sm", href: page.routes[other(lang)], hrefLang: other(lang) + "-CA", children: L("otherLang", lang) }),
@@ -6596,7 +7511,7 @@ function SiteHeader({ lang, pageName }) {
     ] }),
     open && /* @__PURE__ */ jsxs("div", { className: "ad-mpanel", role: "dialog", "aria-modal": "true", "aria-label": L("menu", lang), ref: panelRef, children: [
       /* @__PURE__ */ jsxs("div", { className: "ad-mpanel__top", children: [
-        /* @__PURE__ */ jsx("a", { className: "ad-logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx("img", { src: site_default.logoUrl, alt: lang === "fr" ? "Logo AlloDent" : "AlloDent logo", width: "140", height: "38" }) }),
+        /* @__PURE__ */ jsx("a", { className: "ad-logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx(Logo, { lang, width: 140, height: 38 }) }),
         /* @__PURE__ */ jsx("button", { className: "ad-menu-btn ad-mpanel__close", type: "button", "aria-label": L("close", lang), onClick: () => setOpen(false), children: /* @__PURE__ */ jsx(Icon, { name: "x", size: 22 }) })
       ] }),
       /* @__PURE__ */ jsxs("nav", { className: "ad-mpanel__nav", children: [
@@ -6613,17 +7528,26 @@ function SiteHeader({ lang, pageName }) {
     ] })
   ] });
 }
+function CreditBar() {
+  const c = site_default.uiLabels.creditText;
+  return /* @__PURE__ */ jsx("div", { className: "ad-credit", children: /* @__PURE__ */ jsxs("a", { href: c.href, target: "_blank", rel: "noopener", children: [
+    /* @__PURE__ */ jsx("span", { children: c.before }),
+    /* @__PURE__ */ jsx("span", { className: "ad-credit__heart", children: "\u2665" }),
+    /* @__PURE__ */ jsx("span", { children: c.after }),
+    /* @__PURE__ */ jsx("img", { src: c.logo, alt: c.logoAlt })
+  ] }) });
+}
 function SiteFooter({ lang }) {
   const links = ["service-areas", "canadian-dental-care-plan", "the-interim-federal-health-program", "privacy-policy", "terms-and-conditions"];
   return /* @__PURE__ */ jsxs(Fragment, { children: [
     /* @__PURE__ */ jsxs("footer", { className: "ad-footer", children: [
       /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-footer__grid", children: [
         /* @__PURE__ */ jsxs("div", { children: [
-          /* @__PURE__ */ jsx("a", { className: "ad-footer__logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx("img", { src: site_default.logoUrl, alt: lang === "fr" ? "Logo AlloDent" : "AlloDent logo", width: "150", height: "40" }) }),
+          /* @__PURE__ */ jsx("a", { className: "ad-footer__logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx(Logo, { lang, width: 150, height: 40 }) }),
           /* @__PURE__ */ jsxs("p", { style: { margin: "14px 0 0" }, children: [
             /* @__PURE__ */ jsx(AddressLines, { lang }),
             /* @__PURE__ */ jsx("br", {}),
-            /* @__PURE__ */ jsx("a", { href: tel, style: { color: "#fff" }, children: site_default.phone.display })
+            /* @__PURE__ */ jsx("a", { href: tel, style: { color: "#fff" }, children: PHONE })
           ] })
         ] }),
         /* @__PURE__ */ jsxs("div", { children: [
@@ -6649,12 +7573,7 @@ function SiteFooter({ lang }) {
         /* @__PURE__ */ jsx("span", { children: "\xA9 2026 AlloDent" })
       ] })
     ] }),
-    /* @__PURE__ */ jsx("div", { className: "ad-credit", children: /* @__PURE__ */ jsxs("a", { href: site_default.uiLabels.creditText.href, target: "_blank", rel: "noopener", children: [
-      /* @__PURE__ */ jsx("span", { children: site_default.uiLabels.creditText.before }),
-      /* @__PURE__ */ jsx("span", { className: "ad-credit__heart", children: "\u2665" }),
-      /* @__PURE__ */ jsx("span", { children: site_default.uiLabels.creditText.after }),
-      /* @__PURE__ */ jsx("img", { src: site_default.uiLabels.creditText.logo, alt: site_default.uiLabels.creditText.logoAlt })
-    ] }) })
+    /* @__PURE__ */ jsx(CreditBar, {})
   ] });
 }
 function SiteLayout({ lang, pageName, children }) {
@@ -6666,16 +7585,102 @@ function SiteLayout({ lang, pageName, children }) {
   ] });
 }
 function Paras({ body, className = "ad-p" }) {
-  return body.map((b, i) => /* @__PURE__ */ jsx("p", { className, children: /* @__PURE__ */ jsx(Rich, { text: b }) }, i));
+  return body.map((b, i) => /* @__PURE__ */ jsx("p", { className: className || void 0, children: /* @__PURE__ */ jsx(Rich, { text: b }) }, i));
 }
-function HoursTable({ lang }) {
-  return /* @__PURE__ */ jsx("div", { className: "ad-hours ad-reveal", children: site_default.hours.map((d) => /* @__PURE__ */ jsxs("div", { className: "ad-hours__row" + (d.close === "20:00" ? " is-evening" : "") + (d.closed ? " is-closed" : ""), children: [
+function Checks({ body }) {
+  return /* @__PURE__ */ jsx("div", { className: "ad-checks", children: body.map((b, j) => /* @__PURE__ */ jsxs("div", { className: "ad-check", children: [
+    /* @__PURE__ */ jsx(Icon, { name: "check", size: 18 }),
+    /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx(Rich, { text: b }) })
+  ] }, j)) });
+}
+var isList = (body) => body && body.length >= 3 && body.every((b) => b.length < 140 && !hasLink(b));
+function Body({ body }) {
+  return isList(body) ? /* @__PURE__ */ jsx(Checks, { body }) : /* @__PURE__ */ jsx(Paras, { body });
+}
+function HoursTable({ lang, flat }) {
+  return /* @__PURE__ */ jsx("div", { className: "ad-hours ad-reveal", style: flat ? { border: 0, padding: 0 } : void 0, children: site_default.hours.map((d) => /* @__PURE__ */ jsxs("div", { className: "ad-hours__row" + (d.close === "20:00" ? " is-evening" : "") + (d.closed ? " is-closed" : ""), children: [
     /* @__PURE__ */ jsx("span", { children: d[lang] }),
     /* @__PURE__ */ jsx("span", { children: fmtHours(d, lang) })
   ] }, d.day)) });
 }
+function Crumbs({ lang, items }) {
+  return /* @__PURE__ */ jsx("nav", { className: "pg-crumbs", "aria-label": L("crumbAria", lang), children: items.map(([t, u], i) => /* @__PURE__ */ jsxs("span", { style: { display: "contents" }, children: [
+    i > 0 && /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "/" }),
+    u ? /* @__PURE__ */ jsx("a", { href: u, children: t }) : /* @__PURE__ */ jsx("span", { "aria-current": "page", children: t })
+  ] }, i)) });
+}
+var homeCrumb = (lang) => [L("crumbHome", lang), `/${lang}/`];
+function Btns({ lang, call }) {
+  if (call) return /* @__PURE__ */ jsx("div", { className: "ad-btns", children: /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--primary", href: tel, children: [
+    /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+    site_default.callLabel[lang]
+  ] }) });
+  return /* @__PURE__ */ jsxs("div", { className: "ad-btns", children: [
+    /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] }),
+    /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
+      /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+      PHONE
+    ] })
+  ] });
+}
+function HeroA({ lang, crumbs, h1, intro, extra, img, side, call, ratio = "4 / 5" }) {
+  const solo = !img && !side;
+  return /* @__PURE__ */ jsx("section", { className: "pg-heroA" + (solo ? " pg-heroA--solo" : ""), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+    /* @__PURE__ */ jsx(Crumbs, { lang, items: crumbs }),
+    /* @__PURE__ */ jsxs("div", { className: "pg-heroA__grid", children: [
+      /* @__PURE__ */ jsxs("div", { className: "pg-heroA__text ad-reveal", children: [
+        /* @__PURE__ */ jsx("h1", { className: "ad-h1", children: h1 }),
+        intro && /* @__PURE__ */ jsx("p", { className: "pg-lead", children: /* @__PURE__ */ jsx(Rich, { text: intro }) }),
+        extra,
+        /* @__PURE__ */ jsx(Btns, { lang, call })
+      ] }),
+      img && /* @__PURE__ */ jsx("div", { className: "pg-heroA__media", style: { aspectRatio: ratio }, children: /* @__PURE__ */ jsx("img", { src: img.src, alt: img.alt ? img.alt[lang] : "" }) }),
+      side && /* @__PURE__ */ jsx("div", { className: "pg-heroA__side", children: side })
+    ] })
+  ] }) });
+}
+function Split({ s, white }) {
+  return /* @__PURE__ */ jsx("section", { className: "ad-band" + (white ? " ad-band--white" : ""), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-reveal", children: [
+    /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-split__side", children: s.h2 }),
+    /* @__PURE__ */ jsx("div", { className: "ad-split__main", children: /* @__PURE__ */ jsx(Body, { body: s.body }) })
+  ] }) });
+}
+function Stacked({ s, white = true }) {
+  return /* @__PURE__ */ jsx("section", { className: "ad-band" + (white ? " ad-band--white" : ""), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center ad-reveal", children: [
+    /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 24, maxWidth: 760 }, children: s.h2 }),
+    /* @__PURE__ */ jsx("div", { className: "pg-body", children: /* @__PURE__ */ jsx(Body, { body: s.body }) })
+  ] }) });
+}
+function ImgSplit({ s, img, lang, white }) {
+  if (!img) return /* @__PURE__ */ jsx(Stacked, { s, white });
+  return /* @__PURE__ */ jsx("section", { className: "ad-band" + (white ? " ad-band--white" : ""), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center ad-reveal", children: [
+    /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 440px", minWidth: 0 }, children: [
+      /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 20 }, children: s.h2 }),
+      /* @__PURE__ */ jsx(Body, { body: s.body })
+    ] }),
+    /* @__PURE__ */ jsx("div", { className: "ad-photo", children: /* @__PURE__ */ jsx("img", { src: img.src, alt: img.alt ? img.alt[lang] : "" }) })
+  ] }) });
+}
+function PhotoBand({ s, img, children }) {
+  return /* @__PURE__ */ jsxs("section", { className: "ad-photoband", children: [
+    /* @__PURE__ */ jsx("div", { className: "ad-photoband__img", "aria-hidden": "true", children: img && /* @__PURE__ */ jsx("img", { src: img.src, alt: "" }) }),
+    /* @__PURE__ */ jsx("div", { className: "ad-photoband__shade", "aria-hidden": "true" }),
+    children || /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-reveal", children: [
+      /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-split__side", children: s.h2 }),
+      /* @__PURE__ */ jsx("div", { className: "ad-split__main", children: /* @__PURE__ */ jsx(Body, { body: s.body }) })
+    ] })
+  ] });
+}
 function Faq({ lang, faq }) {
+  const listRef = useRef(null);
   if (!faq || !faq.length) return null;
+  const onToggle = (e) => {
+    const el = e.currentTarget;
+    if (!el.open || !listRef.current) return;
+    listRef.current.querySelectorAll("details[open]").forEach((d) => {
+      if (d !== el) d.open = false;
+    });
+  };
   return /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split", style: { alignItems: "flex-start" }, children: [
     /* @__PURE__ */ jsxs("div", { className: "ad-faq__aside", children: [
       /* @__PURE__ */ jsx("h2", { className: "ad-h2", children: L("faqTitle", lang) }),
@@ -6684,7 +7689,7 @@ function Faq({ lang, faq }) {
         /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary ad-btn--sm", href: tel, children: site_default.callLabel[lang] })
       ] })
     ] }),
-    /* @__PURE__ */ jsx("div", { className: "ad-faq__list", children: faq.map((f, i) => /* @__PURE__ */ jsxs("details", { className: "ad-faq__item", children: [
+    /* @__PURE__ */ jsx("div", { className: "ad-faq__list", ref: listRef, children: faq.map((f, i) => /* @__PURE__ */ jsxs("details", { className: "ad-faq__item", name: "faq", open: i === 0, onToggle, children: [
       /* @__PURE__ */ jsx("summary", { children: /* @__PURE__ */ jsx(Rich, { text: f.q }) }),
       /* @__PURE__ */ jsx("p", { children: /* @__PURE__ */ jsx(Rich, { text: f.a }) })
     ] }, i)) })
@@ -6698,6 +7703,21 @@ function CtaBand({ lang, hideBooking }) {
       /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--line-white", href: tel, children: site_default.callLabel[lang] })
     ] })
   ] }) });
+}
+function Reviewed({ lang }) {
+  return /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("p", { className: "ad-reviewed", children: site_default.reviewedBy[lang] }) });
+}
+function RouteCard({ title, stops }) {
+  return /* @__PURE__ */ jsxs("div", { className: "pg-route", children: [
+    /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: title }),
+    /* @__PURE__ */ jsx("div", { className: "pg-route__line", children: stops.map(([t, b], i) => /* @__PURE__ */ jsxs("div", { className: "pg-stop" + (i === stops.length - 1 ? " is-end" : ""), children: [
+      /* @__PURE__ */ jsx("span", { className: "pg-stop__dot" }),
+      /* @__PURE__ */ jsxs("div", { children: [
+        /* @__PURE__ */ jsx("div", { className: "pg-stop__t", children: t }),
+        b && /* @__PURE__ */ jsx("div", { className: "pg-stop__b", children: b })
+      ] })
+    ] }, i)) })
+  ] });
 }
 function TodayHours({ lang }) {
   const [txt, setTxt] = useState(null);
@@ -6723,9 +7743,85 @@ function serviceCard(name, lang) {
   for (const g of services_default[lang].sections) for (const it of g.items || []) if (it.link === PAGES[name].routes[lang]) return it;
   return null;
 }
+function AppointmentForm({ lang, source, onSubmit, idPrefix = "f" }) {
+  const T = site_default.form[lang];
+  const [state, setState] = useState("idle");
+  const id = (k) => `${idPrefix}-${k}`;
+  const handle = async (e) => {
+    e.preventDefault();
+    const fd = new FormData(e.currentTarget);
+    const data = {
+      firstName: (fd.get("firstName") || "").toString().trim(),
+      lastName: (fd.get("lastName") || "").toString().trim(),
+      phone: (fd.get("phone") || "").toString().trim(),
+      email: (fd.get("email") || "").toString().trim(),
+      language: (fd.get("language") || "").toString(),
+      reason: (fd.get("reason") || "").toString(),
+      reasonOther: (fd.get("reasonOther") || "").toString().trim(),
+      source,
+      pageLang: lang,
+      pagePath: typeof window !== "undefined" ? window.location.pathname : ""
+    };
+    setState("sending");
+    try {
+      if (onSubmit) await onSubmit(data);
+      try {
+        sessionStorage.setItem(THANKS_KEY, JSON.stringify({ name: data.firstName, reason: data.reason === T.reasons[T.reasons.length - 1] && data.reasonOther ? data.reasonOther : data.reason, language: data.language, phone: data.phone }));
+      } catch (_) {
+      }
+      window.location.assign(thank_you_default.routes[lang]);
+    } catch (err) {
+      setState("error");
+    }
+  };
+  const field = (name, label, type, ac) => /* @__PURE__ */ jsxs("label", { className: "pg-field", htmlFor: id(name), children: [
+    /* @__PURE__ */ jsxs("span", { className: "pg-label", children: [
+      label,
+      " ",
+      /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "*" })
+    ] }),
+    /* @__PURE__ */ jsx("input", { className: "pg-input", id: id(name), type, name, autoComplete: ac, required: true })
+  ] });
+  return /* @__PURE__ */ jsxs("form", { className: "pg-form", onSubmit: handle, noValidate: false, children: [
+    field("firstName", T.first, "text", "given-name"),
+    field("lastName", T.last, "text", "family-name"),
+    field("phone", T.phone, "tel", "tel"),
+    field("email", T.email, "email", "email"),
+    /* @__PURE__ */ jsxs("fieldset", { className: "pg-field pg-field--full pg-fieldset", children: [
+      /* @__PURE__ */ jsxs("legend", { className: "pg-label", children: [
+        T.lang,
+        " ",
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "*" })
+      ] }),
+      /* @__PURE__ */ jsx("div", { className: "pg-choices", children: T.langs.map((v, i) => /* @__PURE__ */ jsxs("label", { className: "pg-choice", children: [
+        /* @__PURE__ */ jsx("input", { type: "radio", name: "language", value: v, defaultChecked: i === 0, required: true }),
+        " ",
+        v
+      ] }, v)) })
+    ] }),
+    /* @__PURE__ */ jsxs("fieldset", { className: "pg-field pg-field--full pg-fieldset", children: [
+      /* @__PURE__ */ jsxs("legend", { className: "pg-label", children: [
+        T.reason,
+        " ",
+        /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "*" })
+      ] }),
+      /* @__PURE__ */ jsx("div", { className: "pg-choices", children: T.reasons.map((v) => /* @__PURE__ */ jsxs("label", { className: "pg-choice", children: [
+        /* @__PURE__ */ jsx("input", { type: "radio", name: "reason", value: v, required: true }),
+        " ",
+        v
+      ] }, v)) }),
+      /* @__PURE__ */ jsx("input", { className: "pg-input", type: "text", name: "reasonOther", placeholder: T.other, "aria-label": T.other, style: { marginTop: 8 } })
+    ] }),
+    /* @__PURE__ */ jsx("p", { className: "pg-consent pg-field--full", children: /* @__PURE__ */ jsx(Rich, { text: T.consent }) }),
+    state === "error" && /* @__PURE__ */ jsx("p", { className: "pg-form__error pg-field--full", role: "alert", children: /* @__PURE__ */ jsx(Rich, { text: T.error }) }),
+    /* @__PURE__ */ jsx("button", { className: "ad-btn ad-btn--primary pg-field--full pg-form__send", type: "submit", disabled: state === "sending", children: state === "sending" ? T.sending : T.send })
+  ] });
+}
 function HomePage({ lang, heroSrc }) {
   const c = home_default[lang];
   const S = c.sections;
+  const em = photo("emergency");
+  const band = photo("about40");
   return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName: "home", children: [
     /* @__PURE__ */ jsxs("section", { className: "ad-hero", children: [
       /* @__PURE__ */ jsx("div", { className: "ad-hero__bg", style: heroSrc ? { backgroundImage: `url(${heroSrc})` } : void 0, "aria-hidden": "true" }),
@@ -6734,13 +7830,7 @@ function HomePage({ lang, heroSrc }) {
         /* @__PURE__ */ jsx("div", { className: "ad-badge ad-rise", children: L("newPatientsBadge", lang) }),
         /* @__PURE__ */ jsx("h1", { className: "ad-h1 ad-rise", children: c.h1 }),
         /* @__PURE__ */ jsx("p", { className: "ad-hero__intro ad-rise-2", children: /* @__PURE__ */ jsx(Rich, { text: c.intro }) }),
-        /* @__PURE__ */ jsxs("div", { className: "ad-btns ad-rise-3", children: [
-          /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] }),
-          /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
-            /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
-            site_default.phone.display
-          ] })
-        ] })
+        /* @__PURE__ */ jsx("div", { className: "ad-rise-3", children: /* @__PURE__ */ jsx(Btns, { lang }) })
       ] }) })
     ] }),
     /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-info", children: [
@@ -6753,7 +7843,7 @@ function HomePage({ lang, heroSrc }) {
         /* @__PURE__ */ jsxs("div", { className: "ad-info__item", children: [
           /* @__PURE__ */ jsx("span", { className: "ad-ico ad-ico--green", children: /* @__PURE__ */ jsx(Icon, { name: "phone" }) }),
           /* @__PURE__ */ jsxs("div", { children: [
-            /* @__PURE__ */ jsx("strong", { children: site_default.phone.display }),
+            /* @__PURE__ */ jsx("a", { href: tel, children: /* @__PURE__ */ jsx("strong", { children: PHONE }) }),
             /* @__PURE__ */ jsx("br", {}),
             /* @__PURE__ */ jsx("span", { className: "ad-info__sub", children: L("sameDayLine", lang) })
           ] })
@@ -6761,10 +7851,7 @@ function HomePage({ lang, heroSrc }) {
       ] }),
       /* @__PURE__ */ jsx("div", { className: "ad-chips", children: L("chips", lang).map((t) => /* @__PURE__ */ jsx("div", { className: "ad-chip", children: t }, t)) })
     ] }),
-    /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-reveal", children: [
-      /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-split__side", children: S[0].h2 }),
-      /* @__PURE__ */ jsx("div", { className: "ad-split__main", children: /* @__PURE__ */ jsx(Paras, { body: S[0].body }) })
-    ] }) }),
+    /* @__PURE__ */ jsx(Split, { s: S[0] }),
     /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
       /* @__PURE__ */ jsxs("div", { className: "ad-services__head ad-reveal", children: [
         /* @__PURE__ */ jsxs("div", { children: [
@@ -6788,9 +7875,9 @@ function HomePage({ lang, heroSrc }) {
       }) }),
       /* @__PURE__ */ jsx("div", { className: "ad-services__more", children: /* @__PURE__ */ jsx(Paras, { body: S[1].body.slice(1), className: "" }) })
     ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "ad-dark", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center", children: [
+    /* @__PURE__ */ jsx("section", { className: "ad-dark", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center" + (em ? "" : " pg-center"), children: [
       /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 460px", minWidth: 0 }, className: "ad-reveal", children: [
-        /* @__PURE__ */ jsx("div", { className: "ad-eyebrow", children: L("emergencyEyebrow", lang) }),
+        /* @__PURE__ */ jsx("div", { className: "pg-eyebrow", children: L("emergencyEyebrow", lang) }),
         /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 20 }, children: S[2].h2 }),
         /* @__PURE__ */ jsx("p", { className: "ad-p", style: { marginBottom: 28 }, children: /* @__PURE__ */ jsx(Rich, { text: S[2].body[0] }) }),
         /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--primary ad-btn--big", href: tel, children: [
@@ -6802,7 +7889,7 @@ function HomePage({ lang, heroSrc }) {
           /* @__PURE__ */ jsx(Paras, { body: S[2].body.slice(1) })
         ] })
       ] }),
-      /* @__PURE__ */ jsx("div", { className: "ad-photo ad-reveal", "aria-hidden": images_default.photos.emergency ? void 0 : "true", children: images_default.photos.emergency && /* @__PURE__ */ jsx("img", { src: images_default.photos.emergency.src, alt: images_default.photos.emergency.alt[lang] }) })
+      em && /* @__PURE__ */ jsx("div", { className: "ad-photo ad-reveal", children: /* @__PURE__ */ jsx("img", { src: em.src, alt: em.alt[lang] }) })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center", children: [
       /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 420px", minWidth: 0 }, className: "ad-reveal", children: [
@@ -6811,13 +7898,13 @@ function HomePage({ lang, heroSrc }) {
       ] }),
       /* @__PURE__ */ jsx(HoursTable, { lang })
     ] }) }),
-    /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+    /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center", children: [
       /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-reveal", style: { maxWidth: 720 }, children: S[4].h2 }),
       /* @__PURE__ */ jsx("div", { className: "ad-steps", children: S[4].body.slice(0, 3).map((b, i) => /* @__PURE__ */ jsxs("div", { className: "ad-step ad-reveal", children: [
         /* @__PURE__ */ jsx("span", { className: "ad-step__n", children: i + 1 }),
         /* @__PURE__ */ jsx("p", { children: /* @__PURE__ */ jsx(Rich, { text: b }) })
       ] }, i)) }),
-      S[4].body[3] && /* @__PURE__ */ jsxs("div", { className: "ad-callout ad-reveal", children: [
+      S[4].body[3] && /* @__PURE__ */ jsxs("div", { className: "ad-callout ad-reveal", style: { justifyContent: "center" }, children: [
         /* @__PURE__ */ jsx(Icon, { name: "check", size: 22 }),
         /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx(Rich, { text: S[4].body[3] }) })
       ] })
@@ -6829,52 +7916,184 @@ function HomePage({ lang, heroSrc }) {
       ] }),
       /* @__PURE__ */ jsx("div", { style: { flex: "2 1 480px", minWidth: 0 }, children: /* @__PURE__ */ jsx(Paras, { body: S[5].body }) })
     ] }) }) }),
-    /* @__PURE__ */ jsxs("section", { className: "ad-photoband", children: [
-      /* @__PURE__ */ jsx("div", { className: "ad-photoband__img", "aria-hidden": "true", children: images_default.photos.about40 && /* @__PURE__ */ jsx("img", { src: images_default.photos.about40.src, alt: "" }) }),
-      /* @__PURE__ */ jsx("div", { className: "ad-photoband__shade", "aria-hidden": "true" }),
-      /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center ad-reveal", children: [
-        /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 300px" }, children: [
-          /* @__PURE__ */ jsx("div", { className: "ad-big", children: "40+" }),
-          /* @__PURE__ */ jsx("div", { className: "ad-big__label", children: L("yearsLabel", lang) })
-        ] }),
-        /* @__PURE__ */ jsxs("div", { className: "ad-split__main", children: [
-          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 18 }, children: S[6].h2 }),
-          /* @__PURE__ */ jsx(Paras, { body: S[6].body })
-        ] })
+    /* @__PURE__ */ jsx(PhotoBand, { img: band, children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center ad-reveal", children: [
+      /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 300px" }, children: [
+        /* @__PURE__ */ jsx("div", { className: "ad-big", children: "40+" }),
+        /* @__PURE__ */ jsx("div", { className: "ad-big__label", children: L("yearsLabel", lang) })
+      ] }),
+      /* @__PURE__ */ jsxs("div", { className: "ad-split__main", children: [
+        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 18 }, children: S[6].h2 }),
+        /* @__PURE__ */ jsx(Paras, { body: S[6].body })
       ] })
-    ] }),
+    ] }) }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
     /* @__PURE__ */ jsx(CtaBand, { lang })
   ] });
 }
-function ContactPage({ lang }) {
+function ServicesHubPage({ lang }) {
+  const c = services_default[lang];
+  const groups = c.sections.filter((g) => g.items && g.items.length);
+  const howto = c.sections.find((g) => !g.items || !g.items.length);
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName: "services", children: [
+    /* @__PURE__ */ jsx(HeroA, { lang, crumbs: [homeCrumb(lang), [c.h1Short || "Services", null]], h1: c.h1, intro: c.intro, img: photo("servicesHero") }),
+    groups.map((g, i) => /* @__PURE__ */ jsx("section", { className: "ad-band" + (i % 2 === 0 ? " ad-band--white" : ""), style: { padding: "80px 0" }, children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 32 }, children: g.h2 }) }),
+      /* @__PURE__ */ jsx("div", { className: "pg-cards", children: g.items.map((it) => /* @__PURE__ */ jsxs("a", { className: "pg-card ad-reveal", href: it.link, children: [
+        /* @__PURE__ */ jsx("span", { className: "pg-card__t", children: it.h3 }),
+        /* @__PURE__ */ jsx("span", { className: "pg-card__b", children: it.body }),
+        /* @__PURE__ */ jsxs("span", { className: "pg-card__go", children: [
+          L("learnMore", lang),
+          " \u2192"
+        ] })
+      ] }, it.link)) })
+    ] }) }, i)),
+    howto && /* @__PURE__ */ jsx(PhotoBand, { s: howto, img: photo("clinicBand") }),
+    /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function ServicePage({ lang, pageName }) {
+  const page = PAGES[pageName];
+  const c = page[lang];
+  const S = c.sections;
+  const isEmergency = pageName === "emergency";
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName, children: [
+    /* @__PURE__ */ jsx(
+      HeroA,
+      {
+        lang,
+        crumbs: [homeCrumb(lang), [services_default[lang].h1Short || "Services", services_default.routes[lang]], [c.h1, null]],
+        h1: c.h1,
+        intro: c.intro,
+        extra: /* @__PURE__ */ jsx("p", { className: "pg-legal", children: site_default.legalNote[lang] }),
+        img: photo("serviceHero"),
+        call: false
+      }
+    ),
+    isEmergency && /* @__PURE__ */ jsx("section", { className: "ad-dark", style: { padding: "40px 0" }, children: /* @__PURE__ */ jsx("div", { className: "ad-wrap pg-center", children: /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--primary ad-btn--big", href: tel, children: [
+      /* @__PURE__ */ jsx(Icon, { name: "phone" }),
+      L("callNumber", lang)
+    ] }) }) }),
+    S.map((s, i) => {
+      if (i === 3) return /* @__PURE__ */ jsx(PhotoBand, { s, img: photo("clinicBand") }, i);
+      if (i === 1) return /* @__PURE__ */ jsx(Stacked, { s, white: true }, i);
+      return /* @__PURE__ */ jsx(Split, { s, white: i === 4 }, i);
+    }),
+    /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
+    page.reviewedBy && /* @__PURE__ */ jsx(Reviewed, { lang }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function AreasHubPage({ lang }) {
+  const c = service_areas_default[lang];
+  const S = c.sections;
+  const rt = service_areas_default.routes2[lang];
+  const towns = S[3].body.map((t) => {
+    const m = /\[\[([^|\]]+)\|([^\]]+)\]\]/.exec(t);
+    return m ? [m[1], m[2]] : [t, null];
+  });
+  const stops = (k, sec) => rt[k].map(([t, b]) => [t, b === null ? sec.body[0] : b]);
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName: "service-areas", children: [
+    /* @__PURE__ */ jsx(HeroA, { lang, crumbs: [homeCrumb(lang), [site_default.nav[lang][2][0], null]], h1: c.h1, intro: c.intro, img: photo("areasHero"), ratio: "1 / 1" }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsxs("div", { className: "pg-center ad-reveal", children: [
+        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 20 }, children: S[0].h2 }),
+        /* @__PURE__ */ jsx("div", { className: "pg-body", children: /* @__PURE__ */ jsx("p", { className: "ad-p", children: /* @__PURE__ */ jsx(Rich, { text: S[0].body[0] }) }) })
+      ] }),
+      /* @__PURE__ */ jsxs("div", { className: "pg-regions", style: { marginTop: 40 }, children: [
+        /* @__PURE__ */ jsx(RouteCard, { title: S[1].h2, stops: stops(0, S[1]) }),
+        /* @__PURE__ */ jsx(RouteCard, { title: S[2].h2, stops: stops(1, S[2]) })
+      ] })
+    ] }) }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 32 }, children: S[3].h2 }) }),
+      /* @__PURE__ */ jsx("div", { className: "pg-cards", children: towns.map(([t, u]) => /* @__PURE__ */ jsxs("a", { className: "pg-card ad-reveal", href: u, children: [
+        /* @__PURE__ */ jsx("span", { className: "pg-card__t", children: t }),
+        /* @__PURE__ */ jsxs("span", { className: "pg-card__go", children: [
+          L("learnMore", lang),
+          " \u2192"
+        ] })
+      ] }, u || t)) })
+    ] }) }),
+    /* @__PURE__ */ jsx(PhotoBand, { img: photo("clinicBand"), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center ad-reveal", children: [
+      /* @__PURE__ */ jsx("div", { className: "ad-big", children: towns.length }),
+      /* @__PURE__ */ jsx("div", { className: "ad-big__label", children: S[3].h2 })
+    ] }) }),
+    /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function TownPage({ lang, pageName }) {
+  const page = PAGES[pageName];
+  const c = page[lang];
+  const S = c.sections;
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName, children: [
+    /* @__PURE__ */ jsx(
+      HeroA,
+      {
+        lang,
+        crumbs: [homeCrumb(lang), [site_default.nav[lang][2][0], service_areas_default.routes[lang]], [page.crumb[lang], null]],
+        h1: c.h1,
+        intro: c.intro,
+        side: /* @__PURE__ */ jsx(RouteCard, { title: S[0].h2, stops: page.route[lang] })
+      }
+    ),
+    /* @__PURE__ */ jsx(Split, { s: S[0], white: true }),
+    /* @__PURE__ */ jsx(ImgSplit, { s: S[1], img: photo("clinicBand"), lang, white: false }),
+    /* @__PURE__ */ jsx(PhotoBand, { s: S[2], img: null }),
+    /* @__PURE__ */ jsx(Stacked, { s: S[3], white: true }),
+    /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
+    page.reviewedBy && /* @__PURE__ */ jsx(Reviewed, { lang }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function AboutPage({ lang }) {
+  const c = about_us_default[lang];
+  const S = c.sections;
+  const team = photo("team") || {};
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName: "about-us", children: [
+    /* @__PURE__ */ jsx(HeroA, { lang, crumbs: [homeCrumb(lang), [c.h1Short || site_default.nav[lang][3][0], null]], h1: c.h1, intro: c.intro, img: photo("aboutHero"), ratio: "4 / 3" }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsxs("div", { className: "pg-center ad-reveal", children: [
+        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 12 }, children: S[0].h2 }),
+        /* @__PURE__ */ jsx("div", { className: "pg-body", style: { marginBottom: 40 }, children: /* @__PURE__ */ jsx(Paras, { body: S[0].body }) })
+      ] }),
+      /* @__PURE__ */ jsx("div", { className: "pg-team", children: site_default.dentists.map((d, i) => {
+        const p = team[i];
+        return /* @__PURE__ */ jsxs("div", { className: "pg-person ad-reveal" + (p ? "" : " pg-person--text"), children: [
+          p && /* @__PURE__ */ jsx("img", { src: p.src, alt: d[lang], style: { width: "100%", aspectRatio: "4 / 5", objectFit: "cover", display: "block" } }),
+          /* @__PURE__ */ jsxs("div", { className: "pg-person__body", children: [
+            /* @__PURE__ */ jsx("div", { className: "pg-person__name", children: d[lang] }),
+            /* @__PURE__ */ jsx("div", { className: "pg-person__role", children: L("dentistRole", lang) })
+          ] })
+        ] }, i);
+      }) })
+    ] }) }),
+    /* @__PURE__ */ jsx(Split, { s: S[1] }),
+    /* @__PURE__ */ jsx(PhotoBand, { s: S[3], img: photo("clinicBand") }),
+    /* @__PURE__ */ jsx(Split, { s: S[2], white: true }),
+    /* @__PURE__ */ jsx(Split, { s: S[4] }),
+    /* @__PURE__ */ jsx(Stacked, { s: S[5], white: true }),
+    /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
+    about_us_default.reviewedBy && /* @__PURE__ */ jsx(Reviewed, { lang }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function ContactPage({ lang, onFormSubmit }) {
   const c = contact_default[lang];
   const S = c.sections;
-  const byH2 = (k) => S.find((s) => s.h2 === k);
-  useEffect(() => {
-    if (document.querySelector(`script[src="${site_default.formEmbed.script}"]`)) return;
-    const s = document.createElement("script");
-    s.src = site_default.formEmbed.script;
-    s.async = true;
-    document.body.appendChild(s);
-  }, []);
   return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName: "contact", children: [
-    /* @__PURE__ */ jsx("section", { className: "ad-band", style: { paddingBottom: 48 }, children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-reveal", children: [
-      /* @__PURE__ */ jsx("h1", { className: "ad-h1", style: { maxWidth: 820 }, children: c.h1 }),
-      /* @__PURE__ */ jsx("p", { className: "ad-hero__intro", style: { maxWidth: 720 }, children: /* @__PURE__ */ jsx(Rich, { text: c.intro }) }),
-      /* @__PURE__ */ jsx("div", { className: "ad-btns", children: /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--primary", href: tel, children: [
-        /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
-        site_default.callLabel[lang]
-      ] }) })
-    ] }) }),
-    /* @__PURE__ */ jsx("section", { style: { paddingBottom: 96 }, children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-contact", children: [
+    /* @__PURE__ */ jsx(HeroA, { lang, crumbs: [homeCrumb(lang), [site_default.nav[lang][4][0], null]], h1: c.h1, intro: c.intro, img: photo("contactHero"), ratio: "4 / 3", call: true }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band", style: { paddingTop: 48 }, children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-contact", children: [
       /* @__PURE__ */ jsxs("div", { className: "ad-split__main ad-contact__form", children: [
-        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { fontSize: 28, marginBottom: 12 }, children: S[2].h2 }),
-        /* @__PURE__ */ jsx(Paras, { body: S[2].body }),
-        /* @__PURE__ */ jsx("div", { className: "ad-formcard", children: /* @__PURE__ */ jsx("iframe", { src: site_default.formEmbed.src, style: { border: "none", width: "100%", minHeight: 900 }, scrolling: "no", id: site_default.formEmbed.id, title: site_default.formEmbed.title[lang] }) })
+        /* @__PURE__ */ jsxs("div", { className: "ad-reveal", children: [
+          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { fontSize: 28, marginBottom: 12 }, children: S[2].h2 }),
+          /* @__PURE__ */ jsx(Paras, { body: S[2].body })
+        ] }),
+        /* @__PURE__ */ jsx("div", { className: "ad-formcard", style: { padding: 32 }, children: /* @__PURE__ */ jsx(AppointmentForm, { lang, source: "contact", onSubmit: onFormSubmit, idPrefix: "contact" }) })
       ] }),
-      /* @__PURE__ */ jsx("div", { className: "ad-split__side ad-contact__aside", children: /* @__PURE__ */ jsxs("div", { className: "ad-info__card", style: { display: "block" }, children: [
-        /* @__PURE__ */ jsxs("div", { className: "ad-info__item", style: { marginBottom: 18 }, children: [
+      /* @__PURE__ */ jsx("div", { className: "ad-split__side ad-contact__aside", children: /* @__PURE__ */ jsxs("div", { className: "ad-info__card ad-info__card--stack", children: [
+        /* @__PURE__ */ jsxs("div", { className: "ad-info__item", style: { marginBottom: 16 }, children: [
           /* @__PURE__ */ jsx("span", { className: "ad-ico", children: /* @__PURE__ */ jsx(Icon, { name: "pin" }) }),
           /* @__PURE__ */ jsxs("div", { children: [
             /* @__PURE__ */ jsx("strong", { children: S[0].h2 }),
@@ -6882,20 +8101,14 @@ function ContactPage({ lang }) {
             /* @__PURE__ */ jsx(AddressLines, { lang })
           ] })
         ] }),
-        /* @__PURE__ */ jsxs("div", { className: "ad-info__item", style: { marginBottom: 18 }, children: [
+        /* @__PURE__ */ jsxs("div", { className: "ad-info__item", style: { marginBottom: 16 }, children: [
           /* @__PURE__ */ jsx("span", { className: "ad-ico ad-ico--green", children: /* @__PURE__ */ jsx(Icon, { name: "phone" }) }),
-          /* @__PURE__ */ jsx("div", { children: /* @__PURE__ */ jsx("a", { href: tel, children: /* @__PURE__ */ jsx("strong", { children: site_default.phone.display }) }) })
+          /* @__PURE__ */ jsx("div", { children: /* @__PURE__ */ jsx("a", { href: tel, children: /* @__PURE__ */ jsx("strong", { children: PHONE }) }) })
         ] }),
-        /* @__PURE__ */ jsx("div", { className: "ad-footer__title", style: { color: "#0B2E40", marginTop: 8 }, children: S[1].h2 }),
-        /* @__PURE__ */ jsx("div", { className: "ad-hours", style: { border: 0, padding: 0 }, children: site_default.hours.map((d) => /* @__PURE__ */ jsxs("div", { className: "ad-hours__row" + (d.close === "20:00" ? " is-evening" : "") + (d.closed ? " is-closed" : ""), children: [
-          /* @__PURE__ */ jsx("span", { children: d[lang] }),
-          /* @__PURE__ */ jsx("span", { children: fmtHours(d, lang) })
-        ] }, d.day)) }),
-        /* @__PURE__ */ jsx("div", { className: "ad-footer__title", style: { color: "#0B2E40", marginTop: 24 }, children: S[4].h2 }),
-        /* @__PURE__ */ jsx("div", { className: "ad-checks", children: S[4].body.map((b, i) => /* @__PURE__ */ jsxs("div", { className: "ad-check", children: [
-          /* @__PURE__ */ jsx(Icon, { name: "check", size: 18 }),
-          /* @__PURE__ */ jsx("span", { children: /* @__PURE__ */ jsx(Rich, { text: b }) })
-        ] }, i)) })
+        /* @__PURE__ */ jsx("div", { className: "pg-aside__title", style: { marginTop: 8 }, children: S[1].h2 }),
+        /* @__PURE__ */ jsx(HoursTable, { lang, flat: true }),
+        /* @__PURE__ */ jsx("div", { className: "pg-aside__title", style: { marginTop: 24 }, children: S[4].h2 }),
+        /* @__PURE__ */ jsx(Checks, { body: S[4].body })
       ] }) })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "ad-dark", children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsxs("div", { className: "ad-notice", style: { marginTop: 0 }, children: [
@@ -6907,71 +8120,276 @@ function ContactPage({ lang }) {
     /* @__PURE__ */ jsx(CtaBand, { lang, hideBooking: true })
   ] });
 }
-function ContentPage({ lang, pageName }) {
+function InsurancePage({ lang, pageName }) {
   const page = PAGES[pageName];
   const c = page[lang];
-  const isService = SERVICE_PAGES.includes(pageName);
-  const isQuiet = ["privacy-policy", "terms-and-conditions", "thank-you", "gallery"].includes(pageName);
-  const isList = (body) => body && body.length >= 3 && body.every((b) => b.length < 140 && !hasLink(b));
+  const S = c.sections;
+  const isCdcp = pageName === "canadian-dental-care-plan";
+  const bring = isCdcp ? S[4] : S[1];
+  const articleSecs = isCdcp ? [S[0], S[3], S[4], S[5], S[6]] : S;
+  const pct = ["0 %", "40 %", "60 %"];
   return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName, children: [
-    /* @__PURE__ */ jsx("section", { className: "ad-band ad-pagehero", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-reveal", children: [
-      /* @__PURE__ */ jsx("h1", { className: "ad-h1", style: { maxWidth: 860 }, children: c.h1 }),
-      c.intro && /* @__PURE__ */ jsx("p", { className: "ad-hero__intro", style: { maxWidth: 760 }, children: /* @__PURE__ */ jsx(Rich, { text: c.intro }) }),
-      isService && /* @__PURE__ */ jsx("p", { className: "ad-legal", children: site_default.legalNote[lang] }),
-      !isQuiet && /* @__PURE__ */ jsx("div", { className: "ad-btns", children: pageName === "emergency" ? /* @__PURE__ */ jsxs(Fragment, { children: [
-        /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--primary ad-btn--big", href: tel, children: [
-          /* @__PURE__ */ jsx(Icon, { name: "phone" }),
-          L("callNumber", lang)
-        ] }),
-        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--ghost", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] })
-      ] }) : /* @__PURE__ */ jsxs(Fragment, { children: [
-        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] }),
-        /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
-          /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
-          site_default.phone.display
-        ] })
-      ] }) })
+    /* @__PURE__ */ jsx(HeroA, { lang, crumbs: [homeCrumb(lang), [c.h1, null]], h1: c.h1, intro: c.intro, img: photo("insuranceHero"), ratio: "4 / 3" }),
+    isCdcp && /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center ad-reveal", children: [
+      /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 16 }, children: S[1].h2 }),
+      /* @__PURE__ */ jsxs("div", { className: "pg-body", children: [
+        /* @__PURE__ */ jsx("p", { className: "ad-p", children: /* @__PURE__ */ jsx(Rich, { text: S[1].body[0] }) }),
+        /* @__PURE__ */ jsx(Checks, { body: S[1].body.slice(1, 4) }),
+        /* @__PURE__ */ jsx("p", { className: "ad-p", style: { marginTop: 16 }, children: /* @__PURE__ */ jsx(Rich, { text: S[1].body[4] }) })
+      ] })
     ] }) }),
-    c.sections.map((s, i) => {
-      if (s.items) return /* @__PURE__ */ jsx("section", { className: "ad-band" + (i % 2 === 0 ? " ad-band--white" : ""), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
-        /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-reveal", style: { marginBottom: 36 }, children: s.h2 }),
-        /* @__PURE__ */ jsx("div", { className: "ad-cards", children: s.items.map((it) => /* @__PURE__ */ jsxs("a", { className: "ad-card ad-reveal", href: it.link, children: [
-          /* @__PURE__ */ jsx("span", { className: "ad-card__title", children: it.h3 }),
-          /* @__PURE__ */ jsx("span", { className: "ad-card__body", children: it.body }),
-          /* @__PURE__ */ jsxs("span", { className: "ad-card__more", children: [
-            L("learnMore", lang),
-            " ",
-            /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "\u2192" })
+    isCdcp && /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 32 }, children: S[2].h2 }) }),
+      /* @__PURE__ */ jsx("div", { className: "pg-tiers", children: S[2].body.slice(0, 3).map((b, i) => {
+        const [range, rest] = b.split(" : ");
+        return /* @__PURE__ */ jsxs("div", { className: "pg-tier ad-reveal" + (i === 0 ? " is-main" : ""), children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-tier__range", children: range }),
+          /* @__PURE__ */ jsx("div", { className: "pg-tier__pct", children: pct[i] }),
+          /* @__PURE__ */ jsx("div", { className: "pg-tier__t", children: (rest || "").replace(/\.$/, "") })
+        ] }, i);
+      }) }),
+      /* @__PURE__ */ jsx("div", { className: "pg-center", children: /* @__PURE__ */ jsx("p", { className: "ad-p pg-body", style: { marginTop: 24 }, children: /* @__PURE__ */ jsx(Rich, { text: S[2].body[3] }) }) })
+    ] }) }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-article", children: [
+      /* @__PURE__ */ jsx("div", { className: "pg-article__main", children: articleSecs.map((s, i) => /* @__PURE__ */ jsxs("section", { className: "ad-reveal", children: [
+        /* @__PURE__ */ jsx("h2", { className: "ad-h2", children: s.h2 }),
+        /* @__PURE__ */ jsx(Body, { body: s.body })
+      ] }, i)) }),
+      /* @__PURE__ */ jsxs("aside", { className: "pg-aside", children: [
+        /* @__PURE__ */ jsxs("div", { className: "pg-aside__card", children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: site_default.ctaLabel[lang] }),
+          /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] }),
+          /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, style: { marginTop: 12 }, children: [
+            /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+            PHONE
           ] })
-        ] }, it.link)) })
-      ] }) }, i);
-      const body = isList(s.body) ? /* @__PURE__ */ jsx("div", { className: "ad-checks", children: s.body.map((b, j) => /* @__PURE__ */ jsxs("div", { className: "ad-check", children: [
-        /* @__PURE__ */ jsx(Icon, { name: "check", size: 18 }),
-        /* @__PURE__ */ jsx("span", { children: b })
-      ] }, j)) }) : /* @__PURE__ */ jsx(Paras, { body: s.body });
-      return i % 2 === 0 ? /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-reveal", children: [
-        /* @__PURE__ */ jsx("h2", { className: "ad-h2 ad-split__side", children: s.h2 }),
-        /* @__PURE__ */ jsx("div", { className: "ad-split__main", children: body })
-      ] }) }, i) : /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-reveal", style: { maxWidth: 1200 }, children: [
-        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 22, maxWidth: 760 }, children: s.h2 }),
-        /* @__PURE__ */ jsx("div", { style: { maxWidth: 820 }, children: body })
-      ] }) }, i);
-    }),
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "pg-aside__card", children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: bring.h2 }),
+          /* @__PURE__ */ jsx(Checks, { body: bring.body.slice(0, 2) })
+        ] }),
+        /* @__PURE__ */ jsxs("div", { className: "pg-aside__card", children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: L("hoursTitle", lang) }),
+          /* @__PURE__ */ jsx(HoursTable, { lang, flat: true })
+        ] })
+      ] })
+    ] }) }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
-    page.reviewedBy && /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("p", { className: "ad-reviewed", children: site_default.reviewedBy[lang] }) }),
-    !isQuiet && /* @__PURE__ */ jsx(CtaBand, { lang })
+    page.reviewedBy && /* @__PURE__ */ jsx(Reviewed, { lang }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
   ] });
 }
-function SitePage({ lang, pageName, heroSrc }) {
+function TextPage({ lang, pageName }) {
+  const page = PAGES[pageName];
+  const c = page[lang];
+  return /* @__PURE__ */ jsxs(SiteLayout, { lang, pageName, children: [
+    /* @__PURE__ */ jsx("section", { className: "pg-heroA pg-heroA--solo pg-heroA--quiet", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+      /* @__PURE__ */ jsx(Crumbs, { lang, items: [homeCrumb(lang), [c.h1, null]] }),
+      /* @__PURE__ */ jsx("div", { className: "pg-heroA__grid", children: /* @__PURE__ */ jsxs("div", { className: "pg-heroA__text", children: [
+        /* @__PURE__ */ jsx("h1", { className: "ad-h1", children: c.h1 }),
+        c.intro && /* @__PURE__ */ jsx("p", { className: "pg-lead", children: /* @__PURE__ */ jsx(Rich, { text: c.intro }) })
+      ] }) })
+    ] }) }),
+    c.sections.length > 0 && /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("div", { className: "pg-legaltext", children: c.sections.map((s, i) => /* @__PURE__ */ jsxs("section", { children: [
+      /* @__PURE__ */ jsx("h2", { className: "ad-h2", children: s.h2 }),
+      /* @__PURE__ */ jsx(Body, { body: s.body })
+    ] }, i)) }) }) }),
+    /* @__PURE__ */ jsx(CtaBand, { lang })
+  ] });
+}
+function LpHeader({ lang, switchTo }) {
+  return /* @__PURE__ */ jsx("header", { className: "lp-header", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap lp-header__row", children: [
+    /* @__PURE__ */ jsx("span", {}),
+    /* @__PURE__ */ jsx("span", { className: "lp-logo", children: /* @__PURE__ */ jsx(Logo, { lang }) }),
+    switchTo ? /* @__PURE__ */ jsx("nav", { className: "lp-lang", "aria-label": lang === "fr" ? "Langue" : "Language", children: lang === "fr" ? /* @__PURE__ */ jsxs(Fragment, { children: [
+      /* @__PURE__ */ jsx("span", { "aria-current": "true", children: "FR" }),
+      /* @__PURE__ */ jsx("a", { href: switchTo, hrefLang: "en-CA", children: "EN" })
+    ] }) : /* @__PURE__ */ jsxs(Fragment, { children: [
+      /* @__PURE__ */ jsx("a", { href: switchTo, hrefLang: "fr-CA", children: "FR" }),
+      /* @__PURE__ */ jsx("span", { "aria-current": "true", children: "EN" })
+    ] }) }) : /* @__PURE__ */ jsx("span", {})
+  ] }) });
+}
+function ThankYouPage({ lang }) {
+  const c = thank_you_default[lang];
+  const T = thank_you_default.labels[lang];
+  const [d, setD] = useState(null);
+  useEffect(() => {
+    try {
+      const v = sessionStorage.getItem(THANKS_KEY);
+      if (v) setD(JSON.parse(v));
+    } catch (_) {
+    }
+  }, []);
+  const h1 = d && d.name ? T.h1Named.replace("{name}", d.name) : c.h1;
+  return /* @__PURE__ */ jsxs(Fragment, { children: [
+    /* @__PURE__ */ jsx(LpHeader, { lang }),
+    /* @__PURE__ */ jsx("main", { children: /* @__PURE__ */ jsx("section", { className: "ad-band pg-thanks", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center", children: [
+      /* @__PURE__ */ jsx("span", { className: "pg-thanks__icon", children: /* @__PURE__ */ jsx(Icon, { name: "check", size: 32 }) }),
+      /* @__PURE__ */ jsx("h1", { className: "ad-h1", style: { maxWidth: 780, margin: "0 auto" }, children: h1 }),
+      /* @__PURE__ */ jsx("p", { className: "pg-lead", style: { margin: "20px auto 0" }, children: /* @__PURE__ */ jsx(Rich, { text: c.intro }) }),
+      d && (d.reason || d.language || d.phone) && /* @__PURE__ */ jsxs("div", { className: "pg-aside__card pg-thanks__card", children: [
+        /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: T.summary }),
+        d.reason && /* @__PURE__ */ jsxs("div", { className: "ad-hours__row", children: [
+          /* @__PURE__ */ jsx("span", { children: T.reason }),
+          /* @__PURE__ */ jsx("span", { children: d.reason })
+        ] }),
+        d.language && /* @__PURE__ */ jsxs("div", { className: "ad-hours__row", children: [
+          /* @__PURE__ */ jsx("span", { children: T.lang }),
+          /* @__PURE__ */ jsx("span", { children: d.language })
+        ] }),
+        d.phone && /* @__PURE__ */ jsxs("div", { className: "ad-hours__row", children: [
+          /* @__PURE__ */ jsx("span", { children: T.phone }),
+          /* @__PURE__ */ jsx("span", { children: d.phone })
+        ] })
+      ] }),
+      /* @__PURE__ */ jsx("div", { className: "pg-body", style: { marginTop: 40 }, children: /* @__PURE__ */ jsx(Paras, { body: c.sections[0].body.slice(0, 1) }) }),
+      /* @__PURE__ */ jsxs("div", { className: "ad-btns", style: { justifyContent: "center" }, children: [
+        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: `/${lang}/`, children: T.home }),
+        /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
+          /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+          PHONE
+        ] })
+      ] })
+    ] }) }) }),
+    /* @__PURE__ */ jsx(CreditBar, {})
+  ] });
+}
+function OfferPage({ lang, heroSrc, onFormSubmit }) {
+  useSiteEffects();
+  const T = offer_default[lang];
+  const gift = photo("offerGift");
+  return /* @__PURE__ */ jsxs(Fragment, { children: [
+    /* @__PURE__ */ jsx(LpHeader, { lang, switchTo: offer_default.routes[other(lang)] }),
+    /* @__PURE__ */ jsxs("main", { children: [
+      /* @__PURE__ */ jsxs("section", { className: "ad-hero", children: [
+        /* @__PURE__ */ jsx("div", { className: "ad-hero__bg", style: heroSrc ? { backgroundImage: `url(${heroSrc})` } : void 0, "aria-hidden": "true" }),
+        /* @__PURE__ */ jsx("div", { className: "ad-hero__fade", "aria-hidden": "true" }),
+        /* @__PURE__ */ jsx("div", { className: "ad-wrap ad-hero__in", children: /* @__PURE__ */ jsxs("div", { className: "ad-hero__text", children: [
+          /* @__PURE__ */ jsx("div", { className: "ad-badge ad-rise", children: T.badge }),
+          /* @__PURE__ */ jsx("h1", { className: "ad-h1 ad-rise lp-h1", children: T.h1 }),
+          /* @__PURE__ */ jsx("p", { className: "ad-hero__intro ad-rise-2", children: T.lead }),
+          /* @__PURE__ */ jsxs("div", { className: "ad-btns ad-rise-3", children: [
+            /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: "#reserver", children: T.claim }),
+            /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
+              /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+              PHONE
+            ] })
+          ] })
+        ] }) })
+      ] }),
+      /* @__PURE__ */ jsx("div", { className: "ad-wrap", style: { position: "relative", marginTop: -56 }, children: /* @__PURE__ */ jsx("div", { className: "ad-chips", style: { marginTop: 0 }, children: T.chips.map((x) => /* @__PURE__ */ jsx("div", { className: "ad-chip", children: x }, x)) }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+        /* @__PURE__ */ jsxs("div", { className: "pg-center ad-reveal", children: [
+          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 16 }, children: T.incH }),
+          /* @__PURE__ */ jsx("div", { className: "pg-body", children: /* @__PURE__ */ jsx("p", { className: "ad-p", children: T.incL }) })
+        ] }),
+        /* @__PURE__ */ jsx("div", { className: "pg-cards", style: { marginTop: 40 }, children: T.inc.map((x, i) => /* @__PURE__ */ jsxs("div", { className: "pg-card ad-reveal", children: [
+          /* @__PURE__ */ jsx("span", { className: "ad-card__num", children: i + 1 }),
+          /* @__PURE__ */ jsx("span", { className: "pg-card__t", children: x.h3 }),
+          /* @__PURE__ */ jsx("span", { className: "pg-card__b", children: x.body })
+        ] }, i)) }),
+        /* @__PURE__ */ jsx("div", { className: "pg-center", children: /* @__PURE__ */ jsxs("p", { className: "ad-p", style: { marginTop: 28 }, children: [
+          T.price,
+          " ",
+          /* @__PURE__ */ jsx("a", { href: tel, children: PHONE })
+        ] }) })
+      ] }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center" + (gift ? "" : " pg-center"), children: [
+        gift && /* @__PURE__ */ jsx("div", { className: "ad-photo", children: /* @__PURE__ */ jsx("img", { src: gift.src, alt: gift.alt[lang] }) }),
+        /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 440px", minWidth: 0 }, className: "ad-reveal", children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-eyebrow", children: T.badge }),
+          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 16 }, children: T.giftH }),
+          /* @__PURE__ */ jsxs("div", { className: "pg-body", children: [
+            /* @__PURE__ */ jsx("p", { className: "ad-p", children: T.giftL }),
+            /* @__PURE__ */ jsx(Checks, { body: T.gift }),
+            /* @__PURE__ */ jsx("p", { className: "pg-legal", children: T.terms })
+          ] }),
+          /* @__PURE__ */ jsx("div", { className: "ad-btns", children: /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: "#reserver", children: T.claim }) })
+        ] })
+      ] }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-band", id: "reserver", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+        /* @__PURE__ */ jsxs("div", { className: "pg-center ad-reveal", children: [
+          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 12 }, children: T.formH }),
+          /* @__PURE__ */ jsx("div", { className: "pg-body", children: /* @__PURE__ */ jsx("p", { className: "ad-p", children: T.formL }) })
+        ] }),
+        /* @__PURE__ */ jsx("div", { className: "pg-formwide", style: { maxWidth: 860, margin: "32px auto 0" }, children: /* @__PURE__ */ jsx(AppointmentForm, { lang, source: "offer", onSubmit: onFormSubmit, idPrefix: "offer" }) })
+      ] }) }),
+      /* @__PURE__ */ jsx(PhotoBand, { img: photo("clinicBand"), children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+        /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 40 }, children: T.whyH }) }),
+        /* @__PURE__ */ jsx("div", { className: "pg-timeline lp-why", children: T.why.map((x, i) => /* @__PURE__ */ jsxs("div", { className: "pg-fact ad-reveal", children: [
+          /* @__PURE__ */ jsx("div", { className: "pg-card__t", children: x.h3 }),
+          /* @__PURE__ */ jsx("div", { className: "pg-fact__t", children: x.body })
+        ] }, i)) })
+      ] }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split", style: { alignItems: "flex-start" }, children: [
+        /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 380px", minWidth: 0 }, className: "ad-reveal", children: [
+          /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 20 }, children: T.hoursH }),
+          /* @__PURE__ */ jsx(HoursTable, { lang }),
+          /* @__PURE__ */ jsxs("div", { className: "ad-info__item", style: { marginTop: 24 }, children: [
+            /* @__PURE__ */ jsx("span", { className: "ad-ico", children: /* @__PURE__ */ jsx(Icon, { name: "pin" }) }),
+            /* @__PURE__ */ jsxs("div", { children: [
+              T.addr.split("\n").map((l, i) => /* @__PURE__ */ jsxs("span", { children: [
+                l,
+                /* @__PURE__ */ jsx("br", {})
+              ] }, i)),
+              /* @__PURE__ */ jsx("span", { className: "ad-info__sub", children: T.park })
+            ] })
+          ] })
+        ] }),
+        /* @__PURE__ */ jsx("iframe", { className: "ad-map lp-map", src: site_default.mapEmbed, title: T.map, loading: "lazy", referrerPolicy: "no-referrer-when-downgrade" })
+      ] }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-cta", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center", children: [
+        /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { color: "#fff" }, children: T.final }),
+        /* @__PURE__ */ jsxs("div", { className: "ad-btns", style: { justifyContent: "center" }, children: [
+          /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--white", href: "#reserver", children: T.claim }),
+          /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--line-white", href: tel, children: PHONE })
+        ] })
+      ] }) }),
+      /* @__PURE__ */ jsx("div", { className: "lp-bar", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap lp-bar__row", children: [
+        /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
+          /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
+          T.callShort,
+          " ",
+          PHONE
+        ] }),
+        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: "#reserver", children: T.claim })
+      ] }) })
+    ] }),
+    /* @__PURE__ */ jsx("footer", { className: "ad-footer lp-footer", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-footer__bottom", children: [
+      /* @__PURE__ */ jsx("span", { children: site_default.legalNote[lang] }),
+      /* @__PURE__ */ jsxs("span", { children: [
+        "\xA9 2026 AlloDent \xB7 ",
+        /* @__PURE__ */ jsx("a", { href: privacy_policy_default.routes[lang], children: privacy_policy_default[lang].h1 })
+      ] })
+    ] }) }),
+    /* @__PURE__ */ jsx(CreditBar, {})
+  ] });
+}
+function SitePage({ lang, pageName, heroSrc, onFormSubmit }) {
   if (pageName === "home") return /* @__PURE__ */ jsx(HomePage, { lang, heroSrc });
-  if (pageName === "contact") return /* @__PURE__ */ jsx(ContactPage, { lang });
-  return /* @__PURE__ */ jsx(ContentPage, { lang, pageName });
+  if (pageName === "contact") return /* @__PURE__ */ jsx(ContactPage, { lang, onFormSubmit });
+  if (pageName === "offer") return /* @__PURE__ */ jsx(OfferPage, { lang, heroSrc, onFormSubmit });
+  if (pageName === "thank-you") return /* @__PURE__ */ jsx(ThankYouPage, { lang });
+  if (pageName === "services") return /* @__PURE__ */ jsx(ServicesHubPage, { lang });
+  if (pageName === "service-areas") return /* @__PURE__ */ jsx(AreasHubPage, { lang });
+  if (pageName === "about-us") return /* @__PURE__ */ jsx(AboutPage, { lang });
+  if (pageName === "canadian-dental-care-plan" || pageName === "the-interim-federal-health-program") return /* @__PURE__ */ jsx(InsurancePage, { lang, pageName });
+  if (SERVICE_PAGES.includes(pageName)) return /* @__PURE__ */ jsx(ServicePage, { lang, pageName });
+  if (TOWN_PAGES.includes(pageName)) return /* @__PURE__ */ jsx(TownPage, { lang, pageName });
+  return /* @__PURE__ */ jsx(TextPage, { lang, pageName });
+}
+function ContentPage({ lang, pageName }) {
+  return /* @__PURE__ */ jsx(SitePage, { lang, pageName });
 }
 export {
+  AppointmentForm,
   ContactPage,
   ContentPage,
+  CreditBar,
   HomePage,
   Icon,
+  OfferPage,
   PAGES,
   Rich,
   SERVICE_PAGES,
@@ -6979,6 +8397,9 @@ export {
   SiteHeader,
   SiteLayout,
   SitePage,
+  THANKS_KEY,
+  TOWN_PAGES,
+  ThankYouPage,
   findPage,
   fmtHours,
   images_default as images,
