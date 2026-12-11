@@ -264,6 +264,38 @@
     "directions": {
       "fr": "Itinéraire",
       "en": "Directions"
+    },
+    "reviewsTitle": {
+      "fr": "Ce que nos patients disent de nous",
+      "en": "What our patients say about us"
+    },
+    "reviewsFrame": {
+      "fr": "Avis Google sur AlloDent",
+      "en": "Google reviews of AlloDent"
+    },
+    "citiesTitle": {
+      "fr": "Des patients de toute la région",
+      "en": "Patients from across the region"
+    },
+    "citiesLead": {
+      "fr": "AlloDent, à Pincourt, reçoit des patients de ces 13 villes. Choisissez la vôtre pour voir comment venir à la clinique.",
+      "en": "AlloDent in Pincourt sees patients from these 13 cities. Pick yours to see how to get to the clinic."
+    },
+    "townServicesTitle": {
+      "fr": "Nos services pour les résidents de {city}",
+      "en": "Our services for {city} residents"
+    },
+    "townMapTitle": {
+      "fr": "La clinique sur la carte",
+      "en": "The clinic on the map"
+    },
+    "directionsFrom": {
+      "fr": "Itinéraire depuis {city}",
+      "en": "Directions from {city}"
+    },
+    "perksTitle": {
+      "fr": "Pratique pour toute la famille",
+      "en": "Easy for the whole family"
     }
   },
   "homeFeaturedServices": [

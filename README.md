@@ -27,6 +27,7 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 - design/allodent.css: the full design system (colours, type, every component, every page layout, responsive rules, motion). Import it once in the root layout. Never rewrite it.
 - images/allodent-hero.webp: the hero background on the home page and the offer pages.
 - images/allodent-toothbrush.webp: the AlloDent electric toothbrush on the offer pages.
+- Google reviews: ReviewCarousel and ReviewBadge (Local Marketing Manager iframes, sized to their real content, no inner scroll) appear on home, services hub, every service page, cities hub, every city page, about, contact, CDCP, IFHP and the offer pages, always on a white section. City pages also show a map with directions from the city and their own 6 service cards and intro. Service pages list the 13 cities.
 - The header has Services and Villes dropdowns (hover or keyboard focus opens the list, a click opens the hub). The map is the Google place embed for AlloDent, in the page language, loaded with the page.
 - site.json uiLabels: every interface label, in French and English. site.json form: every appointment form label.
 - images.json photos: all null for now. A section without a photo renders centered and complete. Add real clinic photos there later; the components pick them up.

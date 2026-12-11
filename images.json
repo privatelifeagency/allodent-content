@@ -45,5 +45,10 @@
       "en": "The AlloDent electric toothbrush given to new patients"
     },
     "note": "From the original offer page. Pass the imported URL to SitePage as giftSrc."
+  },
+  "reviews": {
+    "carousel": "https://www.localmarketingmanager.com/api/reviews/allodent-review-widget?pageSize=",
+    "badge": "https://www.localmarketingmanager.com/api/reviews/allodent-review-info-widget?type=badge",
+    "note": "Google review widgets from Local Marketing Manager. Carousel page size follows the container width: under 450 px 1, under 675 px 2, under 918 px 3, under 1144 px 4, else 5. Measured content height: carousel 292 px, badge 193 px."
   }
 }
