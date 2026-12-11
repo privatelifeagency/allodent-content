@@ -294,8 +294,8 @@ var site_default = {
       en: "The clinic on the map"
     },
     directionsFrom: {
-      fr: "Itin\xE9raire depuis {city}",
-      en: "Directions from {city}"
+      fr: "Itin\xE9raire depuis votre position",
+      en: "Directions from your location"
     },
     perksTitle: {
       fr: "Pratique pour toute la famille",
@@ -488,9 +488,9 @@ var images_default = {
     note: "From the original offer page. Pass the imported URL to SitePage as giftSrc."
   },
   reviews: {
-    carousel: "https://www.localmarketingmanager.com/api/reviews/allodent-review-widget?pageSize=",
-    badge: "https://www.localmarketingmanager.com/api/reviews/allodent-review-info-widget?type=badge",
-    note: "Google review widgets from Local Marketing Manager. Carousel page size follows the container width: under 450 px 1, under 675 px 2, under 918 px 3, under 1144 px 4, else 5. Measured content height: carousel 292 px, badge 193 px."
+    widget: "https://hello.allodent.net/reputation/widgets/review_widget/zUDjHAUUBqoqWzWaMo7b",
+    script: "https://hello.allodent.net/reputation/assets/review-widget.js",
+    note: "LiFet reputation review widget. The script sets the iframe height itself. One widget per page."
   }
 };
 
@@ -611,7 +611,7 @@ var home_default = {
       {
         h2: "Votre clinique dentaire sur l'\xCEle-Perrot",
         body: [
-          "L'\xCEle-Perrot regroupe quatre villes : Pincourt, L'\xCEle-Perrot, Notre-Dame-de-l'\xCEle-Perrot et Terrasse-Vaudreuil. Notre clinique est \xE0 Pincourt, au c\u0153ur de l'\xEEle, avec du stationnement sur place. Elle est aussi facile d'acc\xE8s depuis Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'\xCEle.",
+          "L'\xCEle-Perrot regroupe quatre villes : [[Pincourt|/fr/service-area/pincourt-qc/]], [[L'\xCEle-Perrot|/fr/service-area/l-ile-perrot-qc/]], Notre-Dame-de-l'\xCEle-Perrot et Terrasse-Vaudreuil. Notre clinique est \xE0 Pincourt, au c\u0153ur de l'\xEEle, avec du stationnement sur place. Elle est aussi facile d'acc\xE8s depuis [[Vaudreuil-Dorion|/fr/service-area/vaudreuil-dorion-qc/]], [[Saint-Lazare|/fr/service-area/saint-lazare-qc/]], [[Hudson|/fr/service-area/hudson-qc/]] et [[l'Ouest-de-l'\xCEle|/fr/service-area/west-island-montreal/]].",
           "Chez nous, vous voyez un dentiste qui prend le temps de vous \xE9couter. Avant chaque traitement, nous vous expliquons ce que nous avons vu, ce que nous proposons et pourquoi. Vous posez vos questions, puis vous d\xE9cidez.",
           "Vous venez d'une autre ville de la r\xE9gion? Consultez les [[villes desservies autour de l'\xCEle-Perrot|/fr/service-areas/]]."
         ]
@@ -720,7 +720,7 @@ var home_default = {
       {
         h2: "Your dental clinic in Pincourt",
         body: [
-          "\xCEle Perrot is home to four towns: Pincourt, L'\xCEle-Perrot, Notre-Dame-de-l'\xCEle-Perrot and Terrasse-Vaudreuil. Our clinic is in Pincourt, in the middle of the island, with on-site parking. It is also easy to reach from Vaudreuil-Dorion, Saint-Lazare, Hudson and the West Island.",
+          "\xCEle Perrot is home to four towns: [[Pincourt|/en/service-area/pincourt-qc/]], [[L'\xCEle-Perrot|/en/service-area/l-ile-perrot-qc/]], Notre-Dame-de-l'\xCEle-Perrot and Terrasse-Vaudreuil. Our clinic is in Pincourt, in the middle of the island, with on-site parking. It is also easy to reach from [[Vaudreuil-Dorion|/en/service-area/vaudreuil-dorion-qc/]], [[Saint-Lazare|/en/service-area/saint-lazare-qc/]], [[Hudson|/en/service-area/hudson-qc/]] and the [[West Island|/en/service-area/west-island-montreal/]].",
           "Here, you see a dentist who takes the time to listen. Before any treatment, we explain what we found, what we suggest and why. You ask your questions, then you decide.",
           "Coming from another town nearby? See the [[areas we serve around Pincourt|/en/service-areas/]]."
         ]
@@ -875,7 +875,7 @@ var about_us_default = {
       {
         h2: "Venir \xE0 la clinique",
         body: [
-          "La clinique est au c\u0153ur de l'\xCEle-Perrot, \xE0 Pincourt. Elle est facile d'acc\xE8s depuis L'\xCEle-Perrot, Notre-Dame-de-l'\xCEle-Perrot, Terrasse-Vaudreuil, Vaudreuil-Dorion et l'Ouest-de-l'\xCEle.",
+          "La clinique est au c\u0153ur de l'\xCEle-Perrot, \xE0 [[Pincourt|/fr/service-area/pincourt-qc/]]. Elle est facile d'acc\xE8s depuis [[L'\xCEle-Perrot|/fr/service-area/l-ile-perrot-qc/]], Notre-Dame-de-l'\xCEle-Perrot, Terrasse-Vaudreuil, [[Vaudreuil-Dorion|/fr/service-area/vaudreuil-dorion-qc/]] et [[l'Ouest-de-l'\xCEle|/fr/service-area/west-island-montreal/]].",
           "Pour l'adresse, les heures et le formulaire de rendez-vous, visitez notre [[page de contact|/fr/contact/]]."
         ]
       }
@@ -952,7 +952,7 @@ var about_us_default = {
       {
         h2: "Getting to the clinic",
         body: [
-          "The clinic is in the middle of \xCEle-Perrot, in Pincourt. It is easy to reach from L'\xCEle-Perrot, Notre-Dame-de-l'\xCEle-Perrot, Terrasse-Vaudreuil, Vaudreuil-Dorion and the West Island.",
+          "The clinic is in the middle of \xCEle-Perrot, in [[Pincourt|/en/service-area/pincourt-qc/]]. It is easy to reach from [[L'\xCEle-Perrot|/en/service-area/l-ile-perrot-qc/]], Notre-Dame-de-l'\xCEle-Perrot, Terrasse-Vaudreuil, [[Vaudreuil-Dorion|/en/service-area/vaudreuil-dorion-qc/]] and the [[West Island|/en/service-area/west-island-montreal/]].",
           "For the address, hours and booking form, visit our [[contact page|/en/contact/]]."
         ]
       }
@@ -8157,45 +8157,21 @@ function AppointmentForm({ lang, source, onSubmit, idPrefix = "f" }) {
     /* @__PURE__ */ jsx("button", { className: "ad-btn ad-btn--primary pg-field--full pg-form__send", type: "submit", disabled: state === "sending", children: state === "sending" ? T.sending : T.send })
   ] });
 }
-var REVIEW_H = 300;
-var BADGE_H = 196;
-function reviewPageSize(width) {
-  if (width < 450) return 1;
-  if (width < 675) return 2;
-  if (width < 918) return 3;
-  if (width < 1144) return 4;
-  return 5;
-}
-function ReviewCarousel({ lang }) {
-  const boxRef = useRef(null);
-  const [size, setSize] = useState(0);
+function ReviewsWidget({ lang }) {
   useEffect(() => {
-    const el = boxRef.current;
-    if (!el) return;
-    const update = () => {
-      const w = el.offsetWidth;
-      if (w) setSize(reviewPageSize(w));
-    };
-    update();
-    let ro;
-    if ("ResizeObserver" in window) {
-      ro = new ResizeObserver(update);
-      ro.observe(el);
-    } else window.addEventListener("resize", update);
-    return () => {
-      ro ? ro.disconnect() : window.removeEventListener("resize", update);
-    };
+    const src = images_default.reviews.script;
+    if (document.querySelector(`script[src="${src}"]`)) return;
+    const s = document.createElement("script");
+    s.src = src;
+    s.async = true;
+    document.body.appendChild(s);
   }, []);
-  return /* @__PURE__ */ jsx("div", { className: "ad-reviews__carousel", ref: boxRef, style: { height: REVIEW_H }, children: size > 0 && /* @__PURE__ */ jsx("iframe", { src: images_default.reviews.carousel + size, title: L("reviewsFrame", lang), scrolling: "no", loading: "lazy", style: { width: "100%", height: REVIEW_H, border: 0, display: "block" } }) });
+  return /* @__PURE__ */ jsx("iframe", { className: "lc_reviews_widget", src: images_default.reviews.widget, title: L("reviewsFrame", lang), frameBorder: "0", scrolling: "no", style: { minWidth: "100%", width: "100%", border: 0, display: "block" } });
 }
-function ReviewBadge({ lang }) {
-  return /* @__PURE__ */ jsx("div", { className: "ad-reviews__badge", children: /* @__PURE__ */ jsx("iframe", { src: images_default.reviews.badge, title: L("reviewsFrame", lang), scrolling: "no", loading: "lazy", style: { width: "100%", height: BADGE_H, border: 0, display: "block" } }) });
-}
-function ReviewsSection({ lang, badge = true }) {
+function ReviewsSection({ lang }) {
   return /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white ad-reviews", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
-    /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 8 }, children: L("reviewsTitle", lang) }) }),
-    badge && /* @__PURE__ */ jsx(ReviewBadge, { lang }),
-    /* @__PURE__ */ jsx(ReviewCarousel, { lang })
+    /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 24 }, children: L("reviewsTitle", lang) }) }),
+    /* @__PURE__ */ jsx(ReviewsWidget, { lang })
   ] }) });
 }
 function CitiesBlock({ lang }) {
@@ -8217,7 +8193,7 @@ function TownServices({ lang, page }) {
   if (!ts) return null;
   const city = page.crumb[lang];
   const cards = ts.picks.map((n) => [n, serviceCard(n, lang)]).filter(([, it]) => it);
-  return /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
+  return /* @__PURE__ */ jsx("section", { className: "ad-dark ad-townsvc", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
     /* @__PURE__ */ jsxs("div", { className: "pg-center ad-reveal", children: [
       /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 12 }, children: L("townServicesTitle", lang).replace("{city}", city) }),
       /* @__PURE__ */ jsx("div", { className: "pg-body", children: /* @__PURE__ */ jsx("p", { className: "ad-p", children: ts[lang] }) })
@@ -8230,12 +8206,12 @@ function TownServices({ lang, page }) {
         " \u2192"
       ] })
     ] }, n)) }),
-    /* @__PURE__ */ jsx("div", { className: "pg-center", style: { marginTop: 28 }, children: /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--outline", href: services_default.routes[lang], children: L("allServices", lang) }) })
+    /* @__PURE__ */ jsx("div", { className: "pg-center", style: { marginTop: 28 }, children: /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: services_default.routes[lang], children: L("allServices", lang) }) })
   ] }) });
 }
 function TownMap({ lang, page }) {
   const city = page.crumb[lang];
-  const dir = site_default.directionsUrl + "&origin=" + encodeURIComponent(page.mapOrigin || city);
+  const dir = site_default.directionsUrl;
   return /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
     /* @__PURE__ */ jsx("div", { className: "pg-center ad-reveal", children: /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 28 }, children: L("townMapTitle", lang) }) }),
     /* @__PURE__ */ jsxs("div", { className: "ad-townmap", children: [
@@ -8244,7 +8220,7 @@ function TownMap({ lang, page }) {
         /* @__PURE__ */ jsx("span", { className: "ad-ico", children: /* @__PURE__ */ jsx(Icon, { name: "pin" }) }),
         /* @__PURE__ */ jsx("div", { className: "ad-townmap__name", children: "AlloDent, Pincourt" }),
         /* @__PURE__ */ jsx("p", { className: "ad-p", style: { margin: 0 }, children: /* @__PURE__ */ jsx(AddressLines, { lang }) }),
-        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: dir, target: "_blank", rel: "noopener", children: L("directionsFrom", lang).replace("{city}", city) }),
+        /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: dir, target: "_blank", rel: "noopener", children: L("directionsFrom", lang) }),
         /* @__PURE__ */ jsxs("a", { className: "ad-btn ad-btn--ghost", href: tel, children: [
           /* @__PURE__ */ jsx(Icon, { name: "phone", size: 18 }),
           PHONE
@@ -8502,8 +8478,7 @@ function TownPage({ lang, pageName }) {
     /* @__PURE__ */ jsx(Split, { s: S[0], white: true }),
     /* @__PURE__ */ jsx(TownMap, { lang, page }),
     /* @__PURE__ */ jsx(TownServices, { lang, page }),
-    /* @__PURE__ */ jsx(ImgSplit, { s: S[1], img: photo("clinicBand"), lang, white: false }),
-    /* @__PURE__ */ jsx(PhotoBand, { s: S[2], img: null }),
+    /* @__PURE__ */ jsx(ImgSplit, { s: S[1], img: photo("clinicBand"), lang, white: true }),
     /* @__PURE__ */ jsx(Stacked, { s: S[3], white: false }),
     /* @__PURE__ */ jsx(ReviewsSection, { lang }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
@@ -8573,8 +8548,7 @@ function ContactPage({ lang, onFormSubmit }) {
         /* @__PURE__ */ jsx("div", { className: "pg-aside__title", style: { marginTop: 8 }, children: S[1].h2 }),
         /* @__PURE__ */ jsx(HoursTable, { lang, flat: true }),
         /* @__PURE__ */ jsx("div", { className: "pg-aside__title", style: { marginTop: 24 }, children: S[4].h2 }),
-        /* @__PURE__ */ jsx(Checks, { body: S[4].body }),
-        /* @__PURE__ */ jsx("div", { className: "ad-reviews__inline", children: /* @__PURE__ */ jsx(ReviewBadge, { lang }) })
+        /* @__PURE__ */ jsx(Checks, { body: S[4].body })
       ] }) })
     ] }) }),
     /* @__PURE__ */ jsx("section", { className: "ad-dark", children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsxs("div", { className: "ad-notice", style: { marginTop: 0 }, children: [
@@ -8582,7 +8556,7 @@ function ContactPage({ lang, onFormSubmit }) {
       /* @__PURE__ */ jsx(Paras, { body: S[3].body })
     ] }) }) }),
     /* @__PURE__ */ jsx("section", { className: "ad-band", style: { paddingTop: 72, paddingBottom: 72 }, children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("iframe", { className: "ad-map", src: lang === "fr" ? site_default.mapEmbed : site_default.mapEmbedEn, title: lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt", loading: "eager", referrerPolicy: "no-referrer-when-downgrade" }) }) }),
-    /* @__PURE__ */ jsx(ReviewsSection, { lang, badge: false }),
+    /* @__PURE__ */ jsx(ReviewsSection, { lang }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
     /* @__PURE__ */ jsx(CtaBand, { lang, hideBooking: true })
   ] });
@@ -8638,11 +8612,10 @@ function InsurancePage({ lang, pageName }) {
         /* @__PURE__ */ jsxs("div", { className: "pg-aside__card", children: [
           /* @__PURE__ */ jsx("div", { className: "pg-aside__title", children: L("hoursTitle", lang) }),
           /* @__PURE__ */ jsx(HoursTable, { lang, flat: true })
-        ] }),
-        /* @__PURE__ */ jsx("div", { className: "pg-aside__card ad-reviews__inline", children: /* @__PURE__ */ jsx(ReviewBadge, { lang }) })
+        ] })
       ] })
     ] }) }),
-    /* @__PURE__ */ jsx(ReviewsSection, { lang, badge: false }),
+    /* @__PURE__ */ jsx(ReviewsSection, { lang }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
     page.reviewedBy && /* @__PURE__ */ jsx(Reviewed, { lang }),
     /* @__PURE__ */ jsx(CtaBand, { lang })
@@ -8777,8 +8750,7 @@ function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
             /* @__PURE__ */ jsx(Checks, { body: T.gift }),
             /* @__PURE__ */ jsx("p", { className: "pg-legal", children: T.terms })
           ] }),
-          /* @__PURE__ */ jsx("div", { className: "ad-btns", children: /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: "#reserver", children: T.claim }) }),
-          /* @__PURE__ */ jsx("div", { className: "ad-reviews__inline ad-reviews__inline--left", children: /* @__PURE__ */ jsx(ReviewBadge, { lang }) })
+          /* @__PURE__ */ jsx("div", { className: "ad-btns", children: /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--primary", href: "#reserver", children: T.claim }) })
         ] })
       ] }) }),
       /* @__PURE__ */ jsx("section", { className: "ad-band", id: "reserver", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap", children: [
@@ -8795,7 +8767,7 @@ function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
           /* @__PURE__ */ jsx("div", { className: "pg-fact__t", children: x.body })
         ] }, i)) })
       ] }) }),
-      /* @__PURE__ */ jsx(ReviewsSection, { lang, badge: false }),
+      /* @__PURE__ */ jsx(ReviewsSection, { lang }),
       /* @__PURE__ */ jsx("section", { className: "ad-band", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split", style: { alignItems: "flex-start" }, children: [
         /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 380px", minWidth: 0 }, className: "ad-reveal", children: [
           /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 20 }, children: T.hoursH }),
@@ -8925,8 +8897,7 @@ export {
   Icon,
   OfferPage,
   PAGES,
-  ReviewBadge,
-  ReviewCarousel,
+  ReviewsWidget,
   Rich,
   SERVICE_PAGES,
   SiteFooter,
