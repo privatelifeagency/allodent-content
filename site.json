@@ -406,5 +406,30 @@
     "_note": "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
   },
   "mapEmbedEn": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sen!2sca!4v1765400000000!5m2!1sen!2sca",
-  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5"
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5",
+  "schema": {
+    "_note": "Facts used by jsonLd(). Ratings and reviews are left out on purpose: Google does not show stars for a business rating itself, and reviews copied from Google cannot be marked up as the site own reviews.",
+    "siteUrl": "https://allodent.net",
+    "geo": {
+      "latitude": 45.3815652,
+      "longitude": -73.9912202
+    },
+    "hasMap": "https://maps.google.com/?cid=15314173148408495546",
+    "sameAs": [
+      "https://www.facebook.com/cliniquedentairedolea/",
+      "https://maps.google.com/?cid=15314173148408495546"
+    ],
+    "paymentAccepted": "Cash, Credit Card",
+    "currenciesAccepted": "CAD",
+    "knowsLanguage": [
+      "fr",
+      "en",
+      "es",
+      "ro"
+    ],
+    "alternateName": {
+      "fr": "Clinique dentaire AlloDent",
+      "en": "AlloDent Dental Clinic"
+    }
+  }
 }
