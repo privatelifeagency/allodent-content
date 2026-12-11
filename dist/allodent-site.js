@@ -240,6 +240,34 @@ var site_default = {
     citiesCount: {
       fr: "Choisissez votre ville",
       en: "Choose your city"
+    },
+    allCities: {
+      fr: "Voir toutes les villes",
+      en: "See all cities"
+    },
+    openSubmenu: {
+      fr: "Afficher la liste",
+      en: "Show the list"
+    },
+    navServicesTitle: {
+      fr: "Nos services dentaires",
+      en: "Our dental services"
+    },
+    navServicesLead: {
+      fr: "Des soins pour toute la famille, au m\xEAme endroit \xE0 Pincourt.",
+      en: "Care for the whole family, in one place in Pincourt."
+    },
+    navCitiesTitle: {
+      fr: "AlloDent, Pincourt",
+      en: "AlloDent, Pincourt"
+    },
+    navCitiesLead: {
+      fr: "La clinique est sur l'\xCEle-Perrot, \xE0 quelques minutes de ces villes.",
+      en: "The clinic is on \xCEle Perrot, a few minutes from these cities."
+    },
+    directions: {
+      fr: "Itin\xE9raire",
+      en: "Directions"
     }
   },
   homeFeaturedServices: [
@@ -251,7 +279,7 @@ var site_default = {
     "teeth-whitening"
   ],
   logoUrl: "https://vibe.filesafe.space/1796924019351313598/assets/7931226c-9cc4-472b-8a74-3e99c3eb65af.webp",
-  mapEmbed: "https://www.google.com/maps?q=116+boulevard+Cardinal-L%C3%A9ger,+Pincourt,+QC+J7W+3Y5&output=embed",
+  mapEmbed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sfr!2sca!4v1765400000000!5m2!1sfr!2sca",
   nav: {
     fr: [
       [
@@ -348,7 +376,9 @@ var site_default = {
       consent: "By sending this form, you agree that the clinic may contact you about your request. See our [[privacy policy|/en/privacy-policy/]]."
     },
     _note: "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
-  }
+  },
+  mapEmbedEn: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sen!2sca!4v1765400000000!5m2!1sen!2sca",
+  directionsUrl: "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5"
 };
 
 // ../../repo/images.json
@@ -390,6 +420,15 @@ var images_default = {
       en: ""
     },
     note: "Decorative background on the home hero. Empty alt on purpose."
+  },
+  toothbrush: {
+    repoFile: "images/allodent-toothbrush.webp",
+    import: "allodent-content/images/allodent-toothbrush.webp",
+    alt: {
+      fr: "La brosse \xE0 dents \xE9lectrique AlloDent offerte aux nouveaux patients",
+      en: "The AlloDent electric toothbrush given to new patients"
+    },
+    note: "From the original offer page. Pass the imported URL to SitePage as giftSrc."
   }
 };
 
@@ -7460,9 +7499,26 @@ function useSiteEffects() {
     };
   }, []);
 }
+function submenu(href, lang) {
+  if (href === services_default.routes[lang]) {
+    return {
+      kind: "services",
+      allLabel: L("allServices", lang),
+      title: L("navServicesTitle", lang),
+      lead: L("navServicesLead", lang),
+      groups: services_default[lang].sections.filter((g) => g.items && g.items.length).map((g) => ({ title: g.h2, links: g.items.map((it) => [it.h3, it.link]) }))
+    };
+  }
+  if (href === service_areas_default.routes[lang]) {
+    const links = service_areas_default[lang].sections[3].body.map((t) => /\[\[([^|\]]+)\|([^\]]+)\]\]/.exec(t)).filter(Boolean).map((m) => [m[1], m[2]]);
+    return { kind: "cities", allLabel: L("allCities", lang), title: L("navCitiesTitle", lang), lead: L("navCitiesLead", lang), groups: [{ title: null, links: links.slice(0, Math.ceil(links.length / 2)) }, { title: null, links: links.slice(Math.ceil(links.length / 2)) }] };
+  }
+  return null;
+}
 function SiteHeader({ lang, pageName }) {
   const page = PAGES[pageName] || home_default;
   const [open, setOpen] = useState(false);
+  const [openSub, setOpenSub] = useState(null);
   const panelRef = useRef(null);
   const path = page.routes[lang];
   const isContact = pageName === "contact";
@@ -7498,7 +7554,49 @@ function SiteHeader({ lang, pageName }) {
   return /* @__PURE__ */ jsxs("header", { className: "ad-header", children: [
     /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-header__row", children: [
       /* @__PURE__ */ jsx("a", { className: "ad-logo", href: `/${lang}/`, children: /* @__PURE__ */ jsx(Logo, { lang }) }),
-      /* @__PURE__ */ jsx("nav", { className: "ad-nav", "aria-label": L("menu", lang), children: site_default.nav[lang].map(([label, href]) => /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), children: label }, href)) }),
+      /* @__PURE__ */ jsx("nav", { className: "ad-nav", "aria-label": L("menu", lang), onKeyDown: (e) => {
+        if (e.key === "Escape" && document.activeElement) document.activeElement.blur();
+      }, children: site_default.nav[lang].map(([label, href]) => {
+        const sub = submenu(href, lang);
+        if (!sub) return /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), children: label }, href);
+        return /* @__PURE__ */ jsxs("div", { className: "ad-nav__item", children: [
+          /* @__PURE__ */ jsxs("a", { href, "aria-current": current(href), "aria-haspopup": "true", children: [
+            label,
+            /* @__PURE__ */ jsx("svg", { className: "ad-nav__chev", width: "14", height: "14", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ jsx("path", { d: "m6 9 6 6 6-6" }) })
+          ] }),
+          /* @__PURE__ */ jsx("div", { className: "ad-nav__drop ad-nav__drop--" + sub.kind, children: /* @__PURE__ */ jsxs("div", { className: "ad-nav__panel", children: [
+            /* @__PURE__ */ jsxs("div", { className: "ad-nav__feature", children: [
+              /* @__PURE__ */ jsx("span", { className: "ad-nav__fico", children: /* @__PURE__ */ jsx(Icon, { name: sub.kind === "services" ? "shield" : "pin", size: 22 }) }),
+              /* @__PURE__ */ jsx("div", { className: "ad-nav__ftitle", children: sub.title }),
+              /* @__PURE__ */ jsx("p", { className: "ad-nav__flead", children: sub.lead }),
+              sub.kind === "cities" && /* @__PURE__ */ jsx("p", { className: "ad-nav__faddr", children: /* @__PURE__ */ jsx(AddressLines, { lang }) }),
+              /* @__PURE__ */ jsxs("a", { className: "ad-nav__fbtn", href, children: [
+                sub.allLabel,
+                " ",
+                /* @__PURE__ */ jsx("span", { "aria-hidden": "true", children: "\u2192" })
+              ] }),
+              sub.kind === "services" ? /* @__PURE__ */ jsxs("a", { className: "ad-nav__fline", href: tel, children: [
+                /* @__PURE__ */ jsx(Icon, { name: "phone", size: 16 }),
+                /* @__PURE__ */ jsxs("span", { children: [
+                  L("sameDayLine", lang),
+                  /* @__PURE__ */ jsx("br", {}),
+                  /* @__PURE__ */ jsx("strong", { children: PHONE })
+                ] })
+              ] }) : /* @__PURE__ */ jsxs("a", { className: "ad-nav__fline", href: site_default.directionsUrl, target: "_blank", rel: "noopener", children: [
+                /* @__PURE__ */ jsx(Icon, { name: "pin", size: 16 }),
+                L("directions", lang)
+              ] })
+            ] }),
+            /* @__PURE__ */ jsx("div", { className: "ad-nav__cols", children: sub.groups.map((g, i) => /* @__PURE__ */ jsxs("div", { className: "ad-nav__group", style: { "--i": i }, children: [
+              g.title && /* @__PURE__ */ jsx("div", { className: "ad-nav__gtitle", children: g.title }),
+              g.links.map(([t, u]) => /* @__PURE__ */ jsxs("a", { href: u, "aria-current": u === path ? "page" : void 0, children: [
+                /* @__PURE__ */ jsx("span", { children: t }),
+                /* @__PURE__ */ jsx("svg", { className: "ad-nav__go", width: "14", height: "14", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ jsx("path", { d: "M5 12h14M13 6l6 6-6 6" }) })
+              ] }, u))
+            ] }, i)) })
+          ] }) })
+        ] }, href);
+      }) }),
       /* @__PURE__ */ jsxs("div", { className: "ad-header__actions", children: [
         /* @__PURE__ */ jsx("a", { className: "ad-lang ad-hide-sm", href: page.routes[other(lang)], hrefLang: other(lang) + "-CA", children: L("otherLang", lang) }),
         !isContact && /* @__PURE__ */ jsx("a", { className: "ad-btn ad-btn--outline ad-hide-sm", href: site_default.bookingPath[lang], children: site_default.ctaLabel[lang] }),
@@ -7515,7 +7613,18 @@ function SiteHeader({ lang, pageName }) {
         /* @__PURE__ */ jsx("button", { className: "ad-menu-btn ad-mpanel__close", type: "button", "aria-label": L("close", lang), onClick: () => setOpen(false), children: /* @__PURE__ */ jsx(Icon, { name: "x", size: 22 }) })
       ] }),
       /* @__PURE__ */ jsxs("nav", { className: "ad-mpanel__nav", children: [
-        site_default.nav[lang].map(([label, href]) => /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), onClick: () => setOpen(false), children: label }, href)),
+        site_default.nav[lang].map(([label, href]) => {
+          const sub = submenu(href, lang);
+          if (!sub) return /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), onClick: () => setOpen(false), children: label }, href);
+          const isOpen = openSub === href;
+          return /* @__PURE__ */ jsxs("div", { className: "ad-mpanel__item", children: [
+            /* @__PURE__ */ jsxs("div", { className: "ad-mpanel__row", children: [
+              /* @__PURE__ */ jsx("a", { href, "aria-current": current(href), onClick: () => setOpen(false), children: label }),
+              /* @__PURE__ */ jsx("button", { type: "button", className: "ad-mpanel__toggle", "aria-expanded": isOpen, "aria-label": L("openSubmenu", lang) + " : " + label, onClick: () => setOpenSub(isOpen ? null : href), children: /* @__PURE__ */ jsx("svg", { width: "20", height: "20", viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round", "aria-hidden": "true", children: /* @__PURE__ */ jsx("path", { d: "m6 9 6 6 6-6" }) }) })
+            ] }),
+            isOpen && /* @__PURE__ */ jsx("div", { className: "ad-mpanel__sub", children: sub.groups.flatMap((g) => g.links).map(([t, u]) => /* @__PURE__ */ jsx("a", { href: u, "aria-current": u === path ? "page" : void 0, onClick: () => setOpen(false), children: t }, u)) })
+          ] }, href);
+        }),
         /* @__PURE__ */ jsx("a", { href: page.routes[other(lang)], hrefLang: other(lang) + "-CA", onClick: () => setOpen(false), children: L("otherLang", lang) })
       ] }),
       /* @__PURE__ */ jsxs("div", { className: "ad-mpanel__btns", children: [
@@ -8115,7 +8224,7 @@ function ContactPage({ lang, onFormSubmit }) {
       /* @__PURE__ */ jsx("div", { className: "ad-notice__title", children: S[3].h2 }),
       /* @__PURE__ */ jsx(Paras, { body: S[3].body })
     ] }) }) }),
-    /* @__PURE__ */ jsx("section", { className: "ad-band", style: { paddingTop: 72, paddingBottom: 72 }, children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("iframe", { className: "ad-map", src: site_default.mapEmbed, title: lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt", loading: "lazy", referrerPolicy: "no-referrer-when-downgrade" }) }) }),
+    /* @__PURE__ */ jsx("section", { className: "ad-band", style: { paddingTop: 72, paddingBottom: 72 }, children: /* @__PURE__ */ jsx("div", { className: "ad-wrap", children: /* @__PURE__ */ jsx("iframe", { className: "ad-map", src: lang === "fr" ? site_default.mapEmbed : site_default.mapEmbedEn, title: lang === "fr" ? "Carte : AlloDent, Pincourt" : "Map: AlloDent, Pincourt", loading: "eager", referrerPolicy: "no-referrer-when-downgrade" }) }) }),
     /* @__PURE__ */ jsx(Faq, { lang, faq: c.faq }),
     /* @__PURE__ */ jsx(CtaBand, { lang, hideBooking: true })
   ] });
@@ -8255,10 +8364,9 @@ function ThankYouPage({ lang }) {
     /* @__PURE__ */ jsx(CreditBar, {})
   ] });
 }
-function OfferPage({ lang, heroSrc, onFormSubmit }) {
+function OfferPage({ lang, heroSrc, giftSrc, onFormSubmit }) {
   useSiteEffects();
   const T = offer_default[lang];
-  const gift = photo("offerGift");
   return /* @__PURE__ */ jsxs(Fragment, { children: [
     /* @__PURE__ */ jsx(LpHeader, { lang, switchTo: offer_default.routes[other(lang)] }),
     /* @__PURE__ */ jsxs("main", { children: [
@@ -8295,8 +8403,12 @@ function OfferPage({ lang, heroSrc, onFormSubmit }) {
           /* @__PURE__ */ jsx("a", { href: tel, children: PHONE })
         ] }) })
       ] }) }),
-      /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center" + (gift ? "" : " pg-center"), children: [
-        gift && /* @__PURE__ */ jsx("div", { className: "ad-photo", children: /* @__PURE__ */ jsx("img", { src: gift.src, alt: gift.alt[lang] }) }),
+      /* @__PURE__ */ jsx("section", { className: "ad-band ad-band--white", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap ad-split ad-split--center" + (giftSrc ? "" : " pg-center"), children: [
+        giftSrc && /* @__PURE__ */ jsxs("div", { className: "lp-gift ad-reveal", children: [
+          /* @__PURE__ */ jsx("span", { className: "lp-gift__glow", "aria-hidden": "true" }),
+          /* @__PURE__ */ jsx("div", { className: "lp-gift__float", children: /* @__PURE__ */ jsx("div", { className: "lp-gift__buzz", children: /* @__PURE__ */ jsx("img", { src: giftSrc, alt: images_default.toothbrush.alt[lang], width: "1500", height: "200" }) }) }),
+          /* @__PURE__ */ jsx("span", { className: "lp-gift__ground", "aria-hidden": "true" })
+        ] }),
         /* @__PURE__ */ jsxs("div", { style: { flex: "1 1 440px", minWidth: 0 }, className: "ad-reveal", children: [
           /* @__PURE__ */ jsx("div", { className: "pg-eyebrow", children: T.badge }),
           /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { marginBottom: 16 }, children: T.giftH }),
@@ -8337,7 +8449,7 @@ function OfferPage({ lang, heroSrc, onFormSubmit }) {
             ] })
           ] })
         ] }),
-        /* @__PURE__ */ jsx("iframe", { className: "ad-map lp-map", src: site_default.mapEmbed, title: T.map, loading: "lazy", referrerPolicy: "no-referrer-when-downgrade" })
+        /* @__PURE__ */ jsx("iframe", { className: "ad-map lp-map", src: lang === "fr" ? site_default.mapEmbed : site_default.mapEmbedEn, title: T.map, loading: "eager", referrerPolicy: "no-referrer-when-downgrade" })
       ] }) }),
       /* @__PURE__ */ jsx("section", { className: "ad-cta", children: /* @__PURE__ */ jsxs("div", { className: "ad-wrap pg-center", children: [
         /* @__PURE__ */ jsx("h2", { className: "ad-h2", style: { color: "#fff" }, children: T.final }),
@@ -8366,10 +8478,10 @@ function OfferPage({ lang, heroSrc, onFormSubmit }) {
     /* @__PURE__ */ jsx(CreditBar, {})
   ] });
 }
-function SitePage({ lang, pageName, heroSrc, onFormSubmit }) {
+function SitePage({ lang, pageName, heroSrc, giftSrc, onFormSubmit }) {
   if (pageName === "home") return /* @__PURE__ */ jsx(HomePage, { lang, heroSrc });
   if (pageName === "contact") return /* @__PURE__ */ jsx(ContactPage, { lang, onFormSubmit });
-  if (pageName === "offer") return /* @__PURE__ */ jsx(OfferPage, { lang, heroSrc, onFormSubmit });
+  if (pageName === "offer") return /* @__PURE__ */ jsx(OfferPage, { lang, heroSrc, giftSrc, onFormSubmit });
   if (pageName === "thank-you") return /* @__PURE__ */ jsx(ThankYouPage, { lang });
   if (pageName === "services") return /* @__PURE__ */ jsx(ServicesHubPage, { lang });
   if (pageName === "service-areas") return /* @__PURE__ */ jsx(AreasHubPage, { lang });
