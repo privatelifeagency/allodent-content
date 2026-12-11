@@ -26,6 +26,8 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 ## Design (final, approved Dec 10 2026)
 - design/allodent.css: the full design system (colours, type, every component, every page layout, responsive rules, motion). Import it once in the root layout. Never rewrite it.
 - images/allodent-hero.webp: the hero background on the home page and the offer pages.
+- images/allodent-toothbrush.webp: the AlloDent electric toothbrush on the offer pages.
+- The header has Services and Villes dropdowns (hover or keyboard focus opens the list, a click opens the hub). The map is the Google place embed for AlloDent, in the page language, loaded with the page.
 - site.json uiLabels: every interface label, in French and English. site.json form: every appointment form label.
 - images.json photos: all null for now. A section without a photo renders centered and complete. Add real clinic photos there later; the components pick them up.
 - Layout rules built into the CSS: on tablet and phone, 2 column heroes drop their photo and every collapsed column is centered (opening hours rows keep day left, time right). Any short last row of cards is centered on every screen size. The first FAQ answer is open on load and only one is open at a time.
@@ -33,7 +35,7 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 
 ## Ready-made page components (use these, do not rebuild pages by hand)
 dist/allodent-site.js exports React components that render every page exactly as approved, with all text wired to the JSON files:
-- SitePage({ lang, pageName, heroSrc, onFormSubmit }): picks the right page. lang is "fr" or "en". pageName is a page file name (home, contact, offer, thank-you, emergency, area-hudson-qc...). heroSrc is the imported URL of images/allodent-hero.webp (used by home and offer). onFormSubmit is an async function the app supplies to send the appointment form to the LiFet CRM (used by contact and offer).
+- SitePage({ lang, pageName, heroSrc, giftSrc, onFormSubmit }): picks the right page. lang is "fr" or "en". pageName is a page file name (home, contact, offer, thank-you, emergency, area-hudson-qc...). heroSrc is the imported URL of images/allodent-hero.webp (used by home and offer). giftSrc is the imported URL of images/allodent-toothbrush.webp (offer pages). onFormSubmit is an async function the app supplies to send the appointment form to the LiFet CRM (used by contact and offer).
 - onFormSubmit(data) receives { firstName, lastName, phone, email, language, reason, reasonOther, source, pageLang, pagePath }. source is "contact" or "offer". Resolve when the CRM accepted it, throw on failure (the form then shows the error and the phone number). On success the component stores the first name and request in sessionStorage (key THANKS_KEY) and goes to /fr/thank-you/ or /en/thank-you/, which shows "Merci Marie, votre demande est envoyée". Never put personal data in the URL.
 - Page templates: home, services hub, 17 service pages, cities hub, 13 city pages (route card from the page's route field), about, contact (native form, map), CDCP and IFHP (co-pay cards on CDCP), privacy, terms, gallery, thank-you (no navbar, no footer, credit bar only), offer (/fr/offer/ and /en/offer/: no navbar, logo not clickable, FR | EN switch, sticky call bar, form, minimal footer).
 - findPage(path): returns { name, lang, page } for a URL path with trailing slash, or null (404).

@@ -236,6 +236,34 @@
     "citiesCount": {
       "fr": "Choisissez votre ville",
       "en": "Choose your city"
+    },
+    "allCities": {
+      "fr": "Voir toutes les villes",
+      "en": "See all cities"
+    },
+    "openSubmenu": {
+      "fr": "Afficher la liste",
+      "en": "Show the list"
+    },
+    "navServicesTitle": {
+      "fr": "Nos services dentaires",
+      "en": "Our dental services"
+    },
+    "navServicesLead": {
+      "fr": "Des soins pour toute la famille, au même endroit à Pincourt.",
+      "en": "Care for the whole family, in one place in Pincourt."
+    },
+    "navCitiesTitle": {
+      "fr": "AlloDent, Pincourt",
+      "en": "AlloDent, Pincourt"
+    },
+    "navCitiesLead": {
+      "fr": "La clinique est sur l'Île-Perrot, à quelques minutes de ces villes.",
+      "en": "The clinic is on Île Perrot, a few minutes from these cities."
+    },
+    "directions": {
+      "fr": "Itinéraire",
+      "en": "Directions"
     }
   },
   "homeFeaturedServices": [
@@ -247,7 +275,7 @@
     "teeth-whitening"
   ],
   "logoUrl": "https://vibe.filesafe.space/1796924019351313598/assets/7931226c-9cc4-472b-8a74-3e99c3eb65af.webp",
-  "mapEmbed": "https://www.google.com/maps?q=116+boulevard+Cardinal-L%C3%A9ger,+Pincourt,+QC+J7W+3Y5&output=embed",
+  "mapEmbed": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sfr!2sca!4v1765400000000!5m2!1sfr!2sca",
   "nav": {
     "fr": [
       [
@@ -344,5 +372,7 @@
       "consent": "By sending this form, you agree that the clinic may contact you about your request. See our [[privacy policy|/en/privacy-policy/]]."
     },
     "_note": "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
-  }
+  },
+  "mapEmbedEn": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2800!2d-73.9912202!3d45.3815652!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cc947ff1dfd6a8d%3A0xd486df572bb6bdba!2sAlloDent!5e0!3m2!1sen!2sca!4v1765400000000!5m2!1sen!2sca",
+  "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=AlloDent%2C+116+boulevard+Cardinal-L%C3%A9ger%2C+Pincourt%2C+QC+J7W+3Y5"
 }

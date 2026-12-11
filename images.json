@@ -36,5 +36,14 @@
       "en": ""
     },
     "note": "Decorative background on the home hero. Empty alt on purpose."
+  },
+  "toothbrush": {
+    "repoFile": "images/allodent-toothbrush.webp",
+    "import": "allodent-content/images/allodent-toothbrush.webp",
+    "alt": {
+      "fr": "La brosse à dents électrique AlloDent offerte aux nouveaux patients",
+      "en": "The AlloDent electric toothbrush given to new patients"
+    },
+    "note": "From the original offer page. Pass the imported URL to SitePage as giftSrc."
   }
 }
