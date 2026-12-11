@@ -220,6 +220,22 @@
     "close": {
       "fr": "Fermer",
       "en": "Close"
+    },
+    "dentistRole": {
+      "fr": "Dentiste généraliste",
+      "en": "General dentist"
+    },
+    "crumbHome": {
+      "fr": "Accueil",
+      "en": "Home"
+    },
+    "crumbAria": {
+      "fr": "Fil d'Ariane",
+      "en": "Breadcrumb"
+    },
+    "citiesCount": {
+      "fr": "Choisissez votre ville",
+      "en": "Choose your city"
     }
   },
   "homeFeaturedServices": [
@@ -232,15 +248,6 @@
   ],
   "logoUrl": "https://vibe.filesafe.space/1796924019351313598/assets/7931226c-9cc4-472b-8a74-3e99c3eb65af.webp",
   "mapEmbed": "https://www.google.com/maps?q=116+boulevard+Cardinal-L%C3%A9ger,+Pincourt,+QC+J7W+3Y5&output=embed",
-  "formEmbed": {
-    "src": "https://api.leadconnectorhq.com/widget/survey/g2Qkthm5GJMjUt7xM8PZ",
-    "id": "g2Qkthm5GJMjUt7xM8PZ",
-    "script": "https://link.msgsndr.com/js/form_embed.js",
-    "title": {
-      "fr": "Demande de rendez-vous",
-      "en": "Appointment request"
-    }
-  },
   "nav": {
     "fr": [
       [
@@ -252,7 +259,7 @@
         "/fr/services/"
       ],
       [
-        "Secteurs desservis",
+        "Villes",
         "/fr/service-areas/"
       ],
       [
@@ -286,5 +293,56 @@
         "/en/contact/"
       ]
     ]
+  },
+  "form": {
+    "fr": {
+      "first": "Prénom",
+      "last": "Nom",
+      "phone": "Téléphone",
+      "email": "Courriel",
+      "lang": "Langue préférée",
+      "langs": [
+        "Français",
+        "Anglais"
+      ],
+      "reason": "Raison de la visite",
+      "reasons": [
+        "Examens et nettoyages",
+        "Plombages et couronnes",
+        "Services esthétiques",
+        "Chirurgie et urgences",
+        "Autre"
+      ],
+      "other": "Précisez",
+      "send": "Envoyer ma demande",
+      "sending": "Envoi en cours",
+      "error": "La demande n'a pas pu être envoyée. Appelez la clinique au 514 453-9810.",
+      "consent": "En envoyant ce formulaire, vous acceptez que la clinique vous joigne au sujet de votre demande. Voir notre [[politique de confidentialité|/fr/privacy-policy/]]."
+    },
+    "en": {
+      "first": "First name",
+      "last": "Last name",
+      "phone": "Phone",
+      "email": "Email",
+      "lang": "Preferred language",
+      "langs": [
+        "English",
+        "French"
+      ],
+      "reason": "Reason for visit",
+      "reasons": [
+        "Checkups and cleanings",
+        "Fillings and crowns",
+        "Cosmetic services",
+        "Surgery and emergencies",
+        "Other"
+      ],
+      "other": "Please specify",
+      "send": "Send my request",
+      "sending": "Sending",
+      "error": "Your request could not be sent. Please call the clinic at 514 453-9810.",
+      "consent": "By sending this form, you agree that the clinic may contact you about your request. See our [[privacy policy|/en/privacy-policy/]]."
+    },
+    "_note": "Native form built by AI Studio from these labels. Submissions go to the LiFet CRM through AI Studio form tracking. Every field is required except Precisez/Please specify."
   }
 }

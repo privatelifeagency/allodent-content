@@ -23,20 +23,21 @@ All text for allodent.net, written and checked outside AI Studio. AI Studio uses
 - No em dash or en dash anywhere. No "near me". No reviews, ratings or testimonials (Quebec dentist advertising rules).
 - Run `python3 check.py` before every commit.
 
-## Design (approved Dec 10 2026)
-- design/allodent.css: the full design system (colours, type, every component, responsive rules, motion). Import it once in the root layout. Never rewrite it.
-- design/home.html: the approved homepage, rendered with the real French content. Copy its HTML structure and class names exactly. HTML comments name the content field for each text.
-- images/allodent-hero.webp: the home hero background.
-- site.json uiLabels: every interface label (badges, chips, buttons, headings that are not page content), in French and English.
-- site.json homeFeaturedServices: the 6 service cards on the homepage.
-- The reviewedBy line goes at the bottom of the About page and at the bottom of every service page, never in a hero.
-- The LiFet credit bar (.ad-credit) is a sibling right after the footer on every page, never inside it.
+## Design (final, approved Dec 10 2026)
+- design/allodent.css: the full design system (colours, type, every component, every page layout, responsive rules, motion). Import it once in the root layout. Never rewrite it.
+- images/allodent-hero.webp: the hero background on the home page and the offer pages.
+- site.json uiLabels: every interface label, in French and English. site.json form: every appointment form label.
+- images.json photos: all null for now. A section without a photo renders centered and complete. Add real clinic photos there later; the components pick them up.
+- Layout rules built into the CSS: on tablet and phone, 2 column heroes drop their photo and every collapsed column is centered (opening hours rows keep day left, time right). Any short last row of cards is centered on every screen size. The first FAQ answer is open on load and only one is open at a time.
+- The LiFet credit bar (.ad-credit) is the last element on every page, a sibling after the footer, never inside it.
 
 ## Ready-made page components (use these, do not rebuild pages by hand)
-dist/allodent-site.js exports React components that render every page exactly as approved, with all text already wired to the JSON files:
-- SitePage({ lang, pageName, heroSrc }): picks the right page. lang is "fr" or "en". pageName is a page file name (home, contact, emergency, area-hudson-qc...). heroSrc is the imported hero image URL (home only).
+dist/allodent-site.js exports React components that render every page exactly as approved, with all text wired to the JSON files:
+- SitePage({ lang, pageName, heroSrc, onFormSubmit }): picks the right page. lang is "fr" or "en". pageName is a page file name (home, contact, offer, thank-you, emergency, area-hudson-qc...). heroSrc is the imported URL of images/allodent-hero.webp (used by home and offer). onFormSubmit is an async function the app supplies to send the appointment form to the LiFet CRM (used by contact and offer).
+- onFormSubmit(data) receives { firstName, lastName, phone, email, language, reason, reasonOther, source, pageLang, pagePath }. source is "contact" or "offer". Resolve when the CRM accepted it, throw on failure (the form then shows the error and the phone number). On success the component stores the first name and request in sessionStorage (key THANKS_KEY) and goes to /fr/thank-you/ or /en/thank-you/, which shows "Merci Marie, votre demande est envoyée". Never put personal data in the URL.
+- Page templates: home, services hub, 17 service pages, cities hub, 13 city pages (route card from the page's route field), about, contact (native form, map), CDCP and IFHP (co-pay cards on CDCP), privacy, terms, gallery, thank-you (no navbar, no footer, credit bar only), offer (/fr/offer/ and /en/offer/: no navbar, logo not clickable, FR | EN switch, sticky call bar, form, minimal footer).
 - findPage(path): returns { name, lang, page } for a URL path with trailing slash, or null (404).
-- PAGES, SERVICE_PAGES, site, images, redirects: the content, for SEO tags and routing.
-- HomePage, ContactPage, ContentPage, SiteLayout, SiteHeader, SiteFooter: the parts, if needed.
-The components include the header, mobile menu, footer and LiFet credit bar, the scroll reveal, the header shadow, today's hours, the contact form embed and the map. They do not set <head> tags: the app keeps doing title, meta, canonical, hreflang and JSON-LD.
+- PAGES, SERVICE_PAGES, TOWN_PAGES, THANKS_KEY, site, images, redirects: the content, for SEO tags and routing.
+- AppointmentForm, HomePage, ContactPage, OfferPage, ThankYouPage, SiteLayout, SiteHeader, SiteFooter, CreditBar: the parts, if needed.
+The components do not set <head> tags: the app keeps doing title, meta, canonical, hreflang, robots and JSON-LD from each page file.
 Source: src/site.jsx (built with esbuild, React external).

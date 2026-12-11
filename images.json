@@ -15,9 +15,18 @@
     "buildStep": "Download once into public/images, then generate the favicon sizes from it."
   },
   "photos": {
+    "_note": "Null = no photo yet. Sections that need one render without it (hero text centered, photo bands use the dark blue colour). Add real clinic photos here as {\"src\": \"/images/x.webp\", \"alt\": {\"fr\": \"\", \"en\": \"\"}}.",
     "emergency": null,
     "about40": null,
-    "_note": "Null = render the placeholder block from design/home.html (tinted box, no text). Replace with real clinic photos later."
+    "servicesHero": null,
+    "serviceHero": null,
+    "areasHero": null,
+    "aboutHero": null,
+    "contactHero": null,
+    "insuranceHero": null,
+    "offerGift": null,
+    "clinicBand": null,
+    "team": null
   },
   "hero": {
     "repoFile": "images/allodent-hero.webp",
