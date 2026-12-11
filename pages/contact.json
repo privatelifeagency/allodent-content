@@ -54,7 +54,7 @@
         "h2": "Quoi apporter à votre premier rendez-vous",
         "body": [
           "La liste de vos médicaments.",
-          "Les renseignements de votre assurance dentaire, si vous en avez une.",
+          "Les renseignements de votre assurance dentaire, si vous en avez une. Nous facturons directement votre assureur.",
           "Votre carte de membre du [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]], si vous y êtes inscrit."
         ]
       }
@@ -122,7 +122,7 @@
         "h2": "What to bring to your first appointment",
         "body": [
           "A list of your medications.",
-          "Your dental insurance details, if you have coverage.",
+          "Your dental insurance details, if you have coverage. We bill your insurer directly.",
           "Your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] member card, if you are enrolled."
         ]
       }

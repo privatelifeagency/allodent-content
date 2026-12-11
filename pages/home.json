@@ -97,6 +97,10 @@
         "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life à votre rendez-vous, et nous vous expliquons ce que le régime couvre avant de commencer le traitement."
       },
       {
+        "q": "Facturez-vous directement les assurances dentaires?",
+        "a": "Oui. AlloDent facture directement votre assureur dentaire pour les soins couverts. Apportez votre carte d'assurance à votre rendez-vous. Vous payez seulement la partie que votre régime ne couvre pas, s'il y a lieu."
+      },
+      {
         "q": "Qui a droit au Régime canadien de soins dentaires?",
         "a": "Les résidents canadiens aux fins de l'impôt, sans accès à une assurance dentaire, avec un revenu familial net ajusté inférieur à 90 000 $ et une déclaration de revenus produite. Le gouvernement fédéral confirme l'admissibilité, pas la clinique."
       },
@@ -204,6 +208,10 @@
       {
         "q": "Do you accept the Canadian Dental Care Plan?",
         "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before starting any treatment."
+      },
+      {
+        "q": "Do you bill dental insurance directly?",
+        "a": "Yes. AlloDent bills your dental insurer directly for covered care. Bring your insurance card to your appointment. You only pay the part your plan does not cover, if there is one."
       },
       {
         "q": "Who qualifies for the Canadian Dental Care Plan?",
