@@ -60,23 +60,23 @@
     "faq": [
       {
         "q": "Le blanchiment abîme-t-il les dents?",
-        "a": "Fait sous la supervision d'un dentiste, avec le bon produit, le blanchiment est considéré sécuritaire pour l'émail. Une sensibilité temporaire est possible."
+        "a": "Fait sous la supervision d'un dentiste, avec le bon produit, le blanchiment est considéré sécuritaire pour l'émail. Une sensibilité temporaire au froid est fréquente et disparaît habituellement en quelques jours."
       },
       {
         "q": "Combien de temps dure le résultat?",
-        "a": "Le résultat varie selon vos habitudes. Le café, le thé, le vin et le tabac le font pâlir plus vite."
+        "a": "Le résultat dure souvent de six mois à deux ans, selon vos habitudes. Le café, le thé, le vin rouge et le tabac le font pâlir plus vite. Des retouches peuvent prolonger l'effet."
       },
       {
         "q": "Peut-on blanchir les couronnes et les plombages?",
-        "a": "Non. Le blanchiment n'agit que sur l'émail naturel. Le dentiste vous explique les options si vous avez des restaurations visibles."
+        "a": "Non. Le blanchiment agit seulement sur l'émail naturel. Les couronnes, les plombages et les facettes gardent leur couleur. Le dentiste vous explique les options si vous avez des restaurations visibles à l'avant."
       },
       {
         "q": "Le blanchiment est-il pour tout le monde?",
-        "a": "Non. Il peut être déconseillé pendant la grossesse, en cas de caries non traitées ou de gencives malades. L'examen le confirme."
+        "a": "Non. Il peut être déconseillé pendant la grossesse, avec des caries non traitées, des gencives malades ou des dents très sensibles. L'examen dentaire confirme si le blanchiment convient à votre cas."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il le blanchiment?",
-        "a": "Non. Le blanchiment est un soin esthétique qui n'est habituellement pas couvert par le régime."
+        "a": "Non. Le blanchiment est un soin esthétique, et le régime couvre seulement les soins nécessaires à la santé dentaire. Le dentiste peut vous en indiquer le coût avant de commencer."
       }
     ]
   },
@@ -133,23 +133,23 @@
     "faq": [
       {
         "q": "Does whitening damage teeth?",
-        "a": "Done under a dentist's supervision with the right product, whitening is considered safe for enamel. Temporary sensitivity is possible."
+        "a": "Done under a dentist's supervision with the right product, whitening is considered safe for enamel. Temporary sensitivity to cold is common and usually goes away in a few days. Sensitive toothpaste helps."
       },
       {
         "q": "How long do results last?",
-        "a": "It depends on your habits. Coffee, tea, wine and tobacco make results fade faster."
+        "a": "Results often last six months to two years, depending on your habits. Coffee, tea, red wine and tobacco make them fade faster. Touch-ups can extend the effect. Rinsing after coffee helps keep results."
       },
       {
         "q": "Can crowns and fillings be whitened?",
-        "a": "No. Whitening only works on natural enamel. The dentist explains your options if you have visible restorations."
+        "a": "No. Whitening only works on natural enamel. Crowns, fillings and veneers keep their colour. The dentist explains your options if you have visible restorations at the front. Matching them may need new restorations."
       },
       {
         "q": "Is whitening right for everyone?",
-        "a": "No. It may not be advised during pregnancy, with untreated cavities or with gum disease. Your checkup confirms it."
+        "a": "No. It may not be advised during pregnancy, with untreated cavities, gum disease or very sensitive teeth. A dental checkup confirms whether whitening fits your case. We suggest a safe alternative when needed."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover whitening?",
-        "a": "No. Whitening is cosmetic and is usually not covered by the plan."
+        "a": "No. Whitening is cosmetic care, and the plan only covers care needed for dental health. The dentist can tell you the cost before you start. Ask about the cost at your checkup."
       }
     ]
   }

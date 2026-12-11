@@ -47,15 +47,15 @@
     "faq": [
       {
         "q": "Soignez-vous les enfants?",
-        "a": "Oui. Nos dentistes soignent toute la famille, et un coin de jeu attend les enfants."
+        "a": "Oui. Nos dentistes soignent toute la famille, dès les premières dents. Un coin de jeu attend les enfants dans la salle d'attente, et la clinique ouvre jusqu'à 20 h le mardi et le mercredi."
       },
       {
         "q": "Quelles sont vos heures d'ouverture?",
-        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
+        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h, vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
       },
       {
         "q": "Acceptez-vous les nouveaux patients?",
-        "a": "Oui. Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, peu importe leur ville. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -100,16 +100,58 @@
     "faq": [
       {
         "q": "Do you treat children?",
-        "a": "Yes. Our dentists care for the whole family, and there is a play area for kids."
+        "a": "Yes. Our dentists care for the whole family, from the first teeth. A play area waits for kids in the waiting room, and the clinic is open until 8 p.m. on Tuesday and Wednesday."
       },
       {
         "q": "What are your opening hours?",
-        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         "q": "Are you accepting new patients?",
-        "a": "Yes. New patients get a free electric toothbrush at their first visit."
+        "a": "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  "route": {
+    "fr": [
+      [
+        "Dollard-des-Ormeaux",
+        "Départ"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue à l'Île-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-Léger"
+      ]
+    ],
+    "en": [
+      [
+        "Dollard-des-Ormeaux",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to Île Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-Léger Blvd"
+      ]
+    ]
+  },
+  "crumb": {
+    "fr": "Dollard-des-Ormeaux",
+    "en": "Dollard-des-Ormeaux"
   }
 }

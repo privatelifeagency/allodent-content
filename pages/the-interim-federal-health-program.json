@@ -58,19 +58,19 @@
     "faq": [
       {
         "q": "Est-ce qu'AlloDent accepte le PFSI?",
-        "a": "Oui. AlloDent reçoit les patients couverts par le Programme fédéral de santé intérimaire. Apportez votre document d'admissibilité d'IRCC."
+        "a": "Oui. AlloDent reçoit les patients couverts par le Programme fédéral de santé intérimaire. Apportez votre document d'admissibilité d'IRCC à chaque rendez-vous pour que nous puissions facturer la Croix Bleue Medavie."
       },
       {
         "q": "Vais-je payer pour mes soins dentaires?",
-        "a": "Les soins couverts sont facturés à la Croix Bleue Medavie. Si un soin n'est pas couvert, nous vous le disons avant de commencer."
+        "a": "Les soins couverts sont facturés directement à la Croix Bleue Medavie, donc vous ne payez pas ces soins. Si un traitement n'est pas couvert, nous vous le disons et vous expliquons le coût avant de commencer."
       },
       {
         "q": "Tous les soins dentaires sont-ils couverts?",
-        "a": "Non. La couverture dépend de votre groupe d'admissibilité, et certains soins demandent une approbation avant le traitement."
+        "a": "Non. La couverture dépend de votre groupe d'admissibilité. Les soins urgents et essentiels sont souvent couverts, et certains traitements demandent une approbation de la Croix Bleue Medavie avant de commencer."
       },
       {
         "q": "Pourquoi dois-je signer un formulaire après le traitement?",
-        "a": "C'est une étape normale de la facturation au PFSI auprès de la Croix Bleue Medavie."
+        "a": "C'est une étape normale de la facturation au PFSI. Votre signature confirme à la Croix Bleue Medavie que vous avez bien reçu les soins facturés. Elle n'entraîne aucun coût pour vous."
       }
     ]
   },
@@ -121,19 +121,19 @@
     "faq": [
       {
         "q": "Does AlloDent accept the IFHP?",
-        "a": "Yes. AlloDent sees patients covered by the Interim Federal Health Program. Bring your IRCC eligibility document."
+        "a": "Yes. AlloDent sees patients covered by the Interim Federal Health Program. Bring your IRCC eligibility document to every appointment so we can bill Medavie Blue Cross. Our team can help with the paperwork."
       },
       {
         "q": "Will I pay for my dental care?",
-        "a": "Covered care is billed to Medavie Blue Cross. If a treatment is not covered, we tell you before we start."
+        "a": "Covered care is billed directly to Medavie Blue Cross, so you don't pay for it. If a treatment is not covered, we tell you and explain the cost before we start."
       },
       {
         "q": "Is all dental care covered?",
-        "a": "No. Coverage depends on your eligibility group, and some treatments need approval before they start."
+        "a": "No. Coverage depends on your eligibility group. Urgent and essential care is often covered, and some treatments need approval from Medavie Blue Cross before they start. We handle the approval request with you."
       },
       {
         "q": "Why do I need to sign a form after treatment?",
-        "a": "It is a normal step in IFHP billing with Medavie Blue Cross."
+        "a": "It is a normal step in IFHP billing. Your signature confirms to Medavie Blue Cross that you received the care being billed. It does not cost you anything. Ask us if anything is unclear."
       }
     ]
   }

@@ -16,8 +16,7 @@
       {
         "h2": "Pendant que vous attendez",
         "body": [
-          "Préparez la liste de vos médicaments et les renseignements de votre assurance dentaire ou votre carte du [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]].",
-          "[[Retour à l'accueil|/fr/]]"
+          "Préparez la liste de vos médicaments et les renseignements de votre assurance dentaire ou votre carte du [[Régime canadien de soins dentaires|/fr/canadian-dental-care-plan/]]."
         ]
       }
     ],
@@ -34,11 +33,28 @@
       {
         "h2": "While you wait",
         "body": [
-          "Get your list of medications ready, along with your dental insurance details or your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] card.",
-          "[[Back to home|/en/]]"
+          "Get your list of medications ready, along with your dental insurance details or your [[Canadian Dental Care Plan|/en/canadian-dental-care-plan/]] card."
         ]
       }
     ],
     "faq": []
+  },
+  "labels": {
+    "fr": {
+      "h1Named": "Merci {name}, votre demande est envoyée",
+      "summary": "Votre demande",
+      "reason": "Raison de la visite",
+      "lang": "Langue préférée",
+      "phone": "Nous vous joindrons au",
+      "home": "Retour à l'accueil"
+    },
+    "en": {
+      "h1Named": "Thank you {name}, your request was sent",
+      "summary": "Your request",
+      "reason": "Reason for visit",
+      "lang": "Preferred language",
+      "phone": "We will reach you at",
+      "home": "Back to home"
+    }
   }
 }

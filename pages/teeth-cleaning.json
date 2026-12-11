@@ -59,23 +59,23 @@
     "faq": [
       {
         "q": "Est-ce qu'un nettoyage dentaire fait mal?",
-        "a": "La plupart des patients ne ressentent qu'un léger inconfort. Si vos gencives sont sensibles, dites-le et nous ajustons."
+        "a": "La plupart des patients ressentent seulement une légère pression ou un peu d'inconfort. Si vos gencives sont sensibles ou si le tartre est important, dites-le, et nous ajustons le rythme pour que vous restiez à l'aise."
       },
       {
         "q": "Pourquoi mes gencives saignent pendant le nettoyage?",
-        "a": "Des gencives qui saignent sont souvent irritées par la plaque et le tartre. Le dentiste vérifie si un traitement des gencives est nécessaire."
+        "a": "Des gencives qui saignent sont souvent irritées par la plaque et le tartre, un signe de gingivite. Le saignement diminue habituellement avec de bons soins à la maison. Le dentiste vérifie si un traitement des gencives est nécessaire."
       },
       {
         "q": "À quelle fréquence faut-il un nettoyage?",
-        "a": "Cela dépend de la quantité de tartre qui se forme et de la santé de vos gencives. Le dentiste vous recommande une fréquence."
+        "a": "Pour la plupart des gens, tous les six à douze mois. Si le tartre se forme vite ou si vous avez une maladie des gencives, le dentiste peut recommander un nettoyage tous les trois ou quatre mois."
       },
       {
         "q": "Le nettoyage blanchit-il les dents?",
-        "a": "Il enlève des taches de surface, mais il ne change pas la couleur naturelle des dents. Pour cela, voyez notre service de blanchiment des dents."
+        "a": "Le nettoyage enlève les taches de surface causées par le café, le thé ou le tabac, mais il ne change pas la couleur naturelle de l'émail. Pour éclaircir les dents, voyez notre service de blanchiment."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il le nettoyage?",
-        "a": "Le nettoyage fait partie des services de prévention du régime, selon les règles et limites du régime. Apportez votre carte de membre."
+        "a": "Oui. Le nettoyage fait partie des services de prévention du régime, selon ses règles et ses limites de fréquence. La part couverte dépend de votre revenu familial. Apportez votre carte de membre de la Sun Life."
       }
     ]
   },
@@ -131,23 +131,23 @@
     "faq": [
       {
         "q": "Does a teeth cleaning hurt?",
-        "a": "Most patients only feel mild discomfort. If your gums are sensitive, tell us and we adjust."
+        "a": "Most patients only feel slight pressure or mild discomfort. If your gums are sensitive or there is a lot of tartar, tell us and we adjust the pace so you stay comfortable."
       },
       {
         "q": "Why do my gums bleed during a cleaning?",
-        "a": "Bleeding gums are often irritated by plaque and tartar. The dentist checks if gum treatment is needed."
+        "a": "Gums that bleed are often irritated by plaque and tartar, a sign of gingivitis. The bleeding usually eases with good home care. The dentist checks whether gum treatment is needed."
       },
       {
         "q": "How often do I need a cleaning?",
-        "a": "It depends on how much tartar builds up and the health of your gums. The dentist recommends how often."
+        "a": "For most people, every six to twelve months. If tartar builds up fast or you have gum disease, the dentist may recommend a cleaning every three or four months. Your gums set the schedule."
       },
       {
         "q": "Will a cleaning whiten my teeth?",
-        "a": "It removes surface stains, but it does not change the natural colour of your teeth. For that, see our teeth whitening service."
+        "a": "A cleaning removes surface stains from coffee, tea or tobacco, but it does not change the natural colour of your enamel. To lighten your teeth, see our teeth whitening service."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover cleanings?",
-        "a": "Cleanings are part of the plan's preventive services, under the plan's rules and limits. Bring your member card."
+        "a": "Yes. Cleanings are part of the plan's preventive services, under its rules and frequency limits. The covered share depends on your family income. Bring your Sun Life member card. We explain any cost before we start."
       }
     ]
   }

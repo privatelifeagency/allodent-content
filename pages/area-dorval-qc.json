@@ -48,15 +48,15 @@
     "faq": [
       {
         "q": "Acceptez-vous le Régime canadien de soins dentaires?",
-        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre."
+        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life, et nous vous expliquons ce que le régime couvre avant le traitement."
       },
       {
         "q": "Quelles sont vos heures d'ouverture?",
-        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h et vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
+        "a": "Lundi de 9 h à 15 h, mardi et mercredi de 8 h à 20 h, jeudi de 8 h à 17 h, vendredi de 8 h à 16 h 30. Fermé la fin de semaine."
       },
       {
         "q": "Acceptez-vous les nouveaux patients?",
-        "a": "Oui. Les nouveaux patients reçoivent une brosse à dents électrique gratuite lors de leur première visite."
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, peu importe leur ville. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite. Appelez le 514 453-9810."
       }
     ]
   },
@@ -102,16 +102,58 @@
     "faq": [
       {
         "q": "Do you accept the Canadian Dental Care Plan?",
-        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your member card."
+        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card, and we explain what the plan covers before treatment. Coverage depends on family income."
       },
       {
         "q": "What are your opening hours?",
-        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m. and Friday 8 a.m. to 4:30 p.m. Closed on weekends."
+        "a": "Monday 9 a.m. to 3 p.m., Tuesday and Wednesday 8 a.m. to 8 p.m., Thursday 8 a.m. to 5 p.m., Friday 8 a.m. to 4:30 p.m. Closed on weekends."
       },
       {
         "q": "Are you accepting new patients?",
-        "a": "Yes. New patients get a free electric toothbrush at their first visit."
+        "a": "Yes. AlloDent accepts new patients of all ages, wherever they live. Every new patient gets a free electric toothbrush at the end of their first visit. Call 514 453-9810 or use the online form to book."
       }
     ]
+  },
+  "route": {
+    "fr": [
+      [
+        "Dorval",
+        "Départ"
+      ],
+      [
+        "Autoroute 20 ouest",
+        ""
+      ],
+      [
+        "Pont Galipeault",
+        "De Sainte-Anne-de-Bellevue à l'Île-Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116, boulevard Cardinal-Léger"
+      ]
+    ],
+    "en": [
+      [
+        "Dorval",
+        "Start"
+      ],
+      [
+        "Highway 20 west",
+        ""
+      ],
+      [
+        "Galipeault Bridge",
+        "From Sainte-Anne-de-Bellevue to Île Perrot"
+      ],
+      [
+        "AlloDent, Pincourt",
+        "116 Cardinal-Léger Blvd"
+      ]
+    ]
+  },
+  "crumb": {
+    "fr": "Dorval",
+    "en": "Dorval"
   }
 }

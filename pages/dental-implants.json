@@ -63,23 +63,23 @@
     "faq": [
       {
         "q": "Est-ce que la pose d'un implant fait mal?",
-        "a": "Elle se fait sous anesthésie locale. Un inconfort et une enflure pendant quelques jours après sont possibles."
+        "a": "La pose se fait sous anesthésie locale, donc vous ne sentez pas de douleur pendant l'intervention. Un inconfort et une petite enflure pendant quelques jours sont normaux et se contrôlent avec un analgésique."
       },
       {
         "q": "Combien de temps prend le traitement?",
-        "a": "Plusieurs mois en tout, surtout à cause du temps de guérison de l'os. Le dentiste vous donne un calendrier pour votre cas."
+        "a": "Habituellement de trois à six mois au total, surtout à cause du temps que prend l'os pour se souder à l'implant. Le dentiste vous remet un calendrier pour votre cas après l'évaluation."
       },
       {
         "q": "Combien coûte un implant dentaire?",
-        "a": "Le coût dépend de votre cas, du nombre d'implants et des étapes nécessaires. Le dentiste vous remet une estimation après l'évaluation."
+        "a": "Le coût dépend du nombre d'implants, de la couronne et des étapes nécessaires, comme une greffe osseuse. Le dentiste vous remet une estimation écrite après l'évaluation, avant que vous preniez une décision."
       },
       {
         "q": "Un implant dure-t-il toute la vie?",
-        "a": "Un implant bien entretenu peut durer très longtemps, mais aucun traitement ne dure garanti à vie. Le soin à la maison et les examens comptent beaucoup."
+        "a": "Un implant bien entretenu peut durer très longtemps, souvent des décennies, mais aucun traitement n'est garanti à vie. Le brossage, la soie dentaire, ne pas fumer et les examens réguliers comptent beaucoup."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il les implants?",
-        "a": "Les implants ne font habituellement pas partie des services couverts par le régime. Vérifiez votre couverture auprès du régime."
+        "a": "Les implants ne font habituellement pas partie des services couverts par le régime. Une prothèse amovible peut l'être. Le dentiste vous présente les options couvertes et non couvertes avant le traitement."
       }
     ]
   },
@@ -139,23 +139,23 @@
     "faq": [
       {
         "q": "Does getting an implant hurt?",
-        "a": "It is done under local anesthesia. Some discomfort and swelling for a few days afterward are possible."
+        "a": "Placement is done under local anesthesia, so you feel no pain during the procedure. Some discomfort and mild swelling for a few days are normal and eased with a pain reliever."
       },
       {
         "q": "How long does treatment take?",
-        "a": "Several months in total, mostly because of bone healing time. The dentist gives you a timeline for your case."
+        "a": "Usually three to six months in total, mostly because of the time the bone takes to fuse with the implant. The dentist gives you a timeline for your case after the assessment."
       },
       {
         "q": "How much does a dental implant cost?",
-        "a": "The cost depends on your case, the number of implants and the steps needed. The dentist gives you an estimate after the assessment."
+        "a": "The cost depends on the number of implants, the crown and the steps needed, such as a bone graft. The dentist gives you a written estimate after the assessment, before you decide."
       },
       {
         "q": "Does an implant last a lifetime?",
-        "a": "A well cared for implant can last a very long time, but no treatment is guaranteed for life. Home care and checkups matter a lot."
+        "a": "A well cared for implant can last a very long time, often decades, but no treatment is guaranteed for life. Brushing, flossing, not smoking and regular checkups matter a lot."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover implants?",
-        "a": "Implants are usually not among the services covered by the plan. Check your coverage with the plan."
+        "a": "Implants are usually not among the services covered by the plan. A removable denture may be. The dentist explains the covered and non-covered options before treatment. We compare costs with you clearly."
       }
     ]
   }

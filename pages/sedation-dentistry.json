@@ -60,23 +60,23 @@
     "faq": [
       {
         "q": "Quel type de sédation offrez-vous?",
-        "a": "Appelez la clinique au 514 453-9810. Le dentiste vous explique l'option offerte et vérifie si elle vous convient."
+        "a": "Appelez la clinique au 514 453-9810. Le dentiste vous explique l'option de sédation offerte à AlloDent, comment elle se déroule et si elle convient à votre santé et au traitement prévu."
       },
       {
         "q": "Est-ce que je vais dormir?",
-        "a": "La sédation vise à vous détendre. Le dentiste vous explique ce que vous allez ressentir avec l'option offerte."
+        "a": "La sédation vise à vous détendre, pas forcément à vous endormir. Selon le type, vous restez souvent conscient et capable de répondre. Le dentiste vous explique ce que vous allez ressentir avant le rendez-vous."
       },
       {
         "q": "Puis-je conduire après une sédation?",
-        "a": "Selon le type de sédation, vous pourriez devoir être raccompagné. Le dentiste vous le confirme avant le rendez-vous."
+        "a": "Cela dépend du type de sédation. Pour certaines, vous devez être raccompagné et éviter de conduire le reste de la journée. Le dentiste vous le confirme à l'avance pour que vous puissiez vous organiser."
       },
       {
         "q": "La sédation est-elle sécuritaire?",
-        "a": "Le dentiste évalue votre santé avant de proposer une sédation et suit les règles qui l'encadrent. Posez-lui toutes vos questions."
+        "a": "Le dentiste évalue votre santé générale, vos médicaments et vos allergies avant de proposer une sédation, et suit les règles qui l'encadrent. Posez toutes vos questions pendant l'évaluation. Votre sécurité passe en premier."
       },
       {
         "q": "J'ai peur du dentiste, mais je ne veux pas de sédation. Que faire?",
-        "a": "Dites-le-nous en prenant rendez-vous. Nous prenons le temps d'expliquer chaque étape et vous pouvez demander une pause à tout moment."
+        "a": "Dites-le-nous en prenant rendez-vous. Nous expliquons chaque étape avant de commencer, nous convenons d'un signal pour faire une pause et nous prenons le temps qu'il faut, sans vous presser. Vous gardez le contrôle."
       }
     ]
   },
@@ -133,23 +133,23 @@
     "faq": [
       {
         "q": "What type of sedation do you offer?",
-        "a": "Call the clinic at 514 453-9810. The dentist explains the option we offer and checks whether it fits you."
+        "a": "Call the clinic at 514 453-9810. The dentist explains the sedation option offered at AlloDent, how it works and whether it fits your health and the planned treatment. Ask during your first visit."
       },
       {
         "q": "Will I be asleep?",
-        "a": "Sedation aims to relax you. The dentist explains what you will feel with the option we offer."
+        "a": "Sedation aims to relax you, not necessarily put you to sleep. Depending on the type, you often stay aware and able to respond. The dentist explains what you will feel before the appointment."
       },
       {
         "q": "Can I drive after sedation?",
-        "a": "Depending on the type of sedation, you may need someone to drive you home. The dentist confirms this before your appointment."
+        "a": "It depends on the type of sedation. For some, you need someone to drive you home and should avoid driving for the rest of the day. The dentist confirms this ahead of time so you can plan."
       },
       {
         "q": "Is sedation safe?",
-        "a": "The dentist assesses your health before suggesting sedation and follows the rules that govern it. Ask all your questions."
+        "a": "The dentist reviews your general health, medications and allergies before suggesting sedation, and follows the rules that govern it. Ask all your questions during the assessment. Your safety always comes first."
       },
       {
         "q": "I'm scared of the dentist but don't want sedation. What can I do?",
-        "a": "Tell us when you book. We take the time to explain each step, and you can ask for a break at any time."
+        "a": "Tell us when you book. We explain each step before we start, agree on a signal to take a break and take the time you need, without rushing you. You stay in control."
       }
     ]
   },

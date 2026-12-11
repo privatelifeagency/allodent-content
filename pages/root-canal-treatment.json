@@ -63,23 +63,23 @@
     "faq": [
       {
         "q": "Est-ce qu'un traitement de canal fait mal?",
-        "a": "La dent est gelée, donc le traitement ressemble à une obturation. Il soulage souvent la douleur causée par l'infection."
+        "a": "La dent est gelée, donc le traitement ressemble à une longue obturation. Il soulage souvent la douleur causée par l'infection. Une sensibilité pendant quelques jours après est normale et se contrôle avec un analgésique."
       },
       {
         "q": "Combien de visites faut-il?",
-        "a": "Une ou plusieurs, selon la dent et l'infection. Le dentiste vous le dit après l'examen."
+        "a": "Une ou deux visites dans la plupart des cas, selon la dent, le nombre de canaux et l'infection. Le dentiste vous le confirme après l'examen et la radiographie, avant de commencer le traitement."
       },
       {
         "q": "Faut-il une couronne après un traitement de canal?",
-        "a": "Souvent, surtout pour les dents du fond, car la dent devient plus fragile. Le dentiste vous conseille selon votre cas."
+        "a": "Souvent, surtout pour les molaires et les prémolaires, qui supportent la mastication. Une dent traitée de canal devient plus fragile et peut se fissurer. La couronne la protège et prolonge sa durée de vie."
       },
       {
         "q": "Puis-je attendre si la douleur est partie?",
-        "a": "Une douleur qui disparaît ne veut pas dire que l'infection est partie. Faites examiner la dent."
+        "a": "Non. Une douleur qui disparaît peut vouloir dire que le nerf est mort, pas que l'infection est partie. L'infection peut continuer et causer un abcès. Faites examiner la dent rapidement."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il le traitement de canal?",
-        "a": "Le traitement de canal fait partie des services du régime, selon ses règles. Certains cas demandent une approbation avant le traitement."
+        "a": "Oui. Le traitement de canal fait partie des services du régime, selon ses règles. Certains cas demandent une approbation de la Sun Life avant le traitement, et la part couverte dépend de votre revenu familial."
       }
     ]
   },
@@ -139,23 +139,23 @@
     "faq": [
       {
         "q": "Does a root canal hurt?",
-        "a": "The tooth is frozen, so treatment feels much like a filling. It often relieves the pain caused by the infection."
+        "a": "The tooth is frozen, so treatment feels much like a long filling. It often relieves the pain caused by the infection. Tenderness for a few days afterward is normal and eased with a pain reliever."
       },
       {
         "q": "How many visits does it take?",
-        "a": "One or more, depending on the tooth and the infection. The dentist tells you after the exam."
+        "a": "One or two visits in most cases, depending on the tooth, the number of canals and the infection. The dentist confirms it after the exam and X-ray, before starting treatment."
       },
       {
         "q": "Do I need a crown after a root canal?",
-        "a": "Often, especially for back teeth, because the tooth becomes more fragile. The dentist advises you based on your case."
+        "a": "Often, especially for molars and premolars, which take the force of chewing. A tooth with a root canal becomes more fragile and can crack. A crown protects it and helps it last longer."
       },
       {
         "q": "Can I wait if the pain is gone?",
-        "a": "Pain that goes away does not mean the infection is gone. Have the tooth checked."
+        "a": "No. Pain that goes away can mean the nerve has died, not that the infection is gone. The infection can keep going and cause an abscess. Have the tooth checked soon."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover root canals?",
-        "a": "Root canals are part of the plan's services, under its rules. Some cases need approval before treatment."
+        "a": "Yes. Root canals are part of the plan's services, under its rules. Some cases need Sun Life approval before treatment, and the covered share depends on your family income. We help you with the request."
       }
     ]
   }

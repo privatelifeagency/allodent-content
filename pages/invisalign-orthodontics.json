@@ -60,23 +60,23 @@
     "faq": [
       {
         "q": "Quelle est la différence entre un dentiste et un orthodontiste?",
-        "a": "L'orthodontiste est un dentiste spécialiste qui a fait une formation de plus en orthodontie. AlloDent est une clinique de dentistes généralistes."
+        "a": "L'orthodontiste est un dentiste spécialiste qui a fait deux à trois ans de formation de plus en orthodontie. AlloDent est une clinique de dentistes généralistes, qui dirigent vers un orthodontiste pour les cas complexes."
       },
       {
         "q": "Est-il trop tard pour redresser ses dents à l'âge adulte?",
-        "a": "Non. Les adultes peuvent aussi être traités si leurs dents et leurs gencives sont en santé."
+        "a": "Non. Les adultes peuvent aussi redresser leurs dents, pourvu que leurs dents et leurs gencives soient en santé. Le traitement peut être un peu plus long qu'à l'adolescence, car l'os est plus dense."
       },
       {
         "q": "Combien de temps dure un traitement d'orthodontie?",
-        "a": "Cela dépend de votre cas. Le dentiste vous donne une durée prévue après l'évaluation."
+        "a": "Souvent de 12 à 24 mois, selon le déplacement à faire et votre constance. Les cas simples peuvent être plus courts. Le dentiste vous donne une durée prévue après l'évaluation."
       },
       {
         "q": "Les aligneurs transparents conviennent-ils à tout le monde?",
-        "a": "Non. Ils conviennent à plusieurs cas, mais pas à tous. Le dentiste vous le dit après l'évaluation."
+        "a": "Non. Ils conviennent à plusieurs cas légers ou modérés, mais pas à tous. Ils doivent être portés environ 22 heures par jour pour fonctionner. Le dentiste vous dit après l'évaluation s'ils conviennent."
       },
       {
         "q": "L'orthodontie est-elle couverte?",
-        "a": "La couverture dépend de votre assurance et du but du traitement. Les traitements esthétiques ne sont habituellement pas couverts."
+        "a": "La couverture dépend de votre assurance et du but du traitement. Plusieurs régimes couvrent une partie de l'orthodontie des enfants, rarement celle des adultes. Le régime fédéral couvre seulement certains cas médicalement nécessaires."
       }
     ]
   },
@@ -133,23 +133,23 @@
     "faq": [
       {
         "q": "What is the difference between a dentist and an orthodontist?",
-        "a": "An orthodontist is a dental specialist with extra training in orthodontics. AlloDent is a clinic of general dentists."
+        "a": "An orthodontist is a dental specialist with two to three extra years of training in orthodontics. AlloDent is a clinic of general dentists, who refer complex cases to an orthodontist."
       },
       {
         "q": "Is it too late to straighten my teeth as an adult?",
-        "a": "No. Adults can be treated too if their teeth and gums are healthy."
+        "a": "No. Adults can straighten their teeth too, as long as their teeth and gums are healthy. Treatment may take a little longer than in the teen years, because the bone is denser."
       },
       {
         "q": "How long does orthodontic treatment take?",
-        "a": "It depends on your case. The dentist gives you an expected length after the assessment."
+        "a": "Often 12 to 24 months, depending on how much the teeth need to move and how consistent you are. Simple cases can be shorter. The dentist gives you an expected length after the assessment."
       },
       {
         "q": "Are clear aligners right for everyone?",
-        "a": "No. They work for many cases, but not all. The dentist tells you after the assessment."
+        "a": "No. They work for many mild or moderate cases, but not all. They need to be worn about 22 hours a day to work. The dentist tells you after the assessment if they fit."
       },
       {
         "q": "Is orthodontics covered?",
-        "a": "Coverage depends on your insurance and the purpose of the treatment. Cosmetic treatment is usually not covered."
+        "a": "Coverage depends on your insurance and the purpose of treatment. Many plans cover part of children's orthodontics, rarely adults'. The federal plan only covers some medically necessary cases. We help you check your coverage."
       }
     ]
   },

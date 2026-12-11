@@ -61,27 +61,27 @@
     "faq": [
       {
         "q": "Combien de temps dure un examen dentaire?",
-        "a": "Le temps dépend de votre bouche et de ce qui doit être vérifié. Demandez-nous la durée prévue quand vous prenez rendez-vous."
+        "a": "Un examen complet prend habituellement entre 30 et 60 minutes, selon vos besoins, les radiographies et le nettoyage fait le même jour. Demandez-nous la durée prévue quand vous prenez rendez-vous."
       },
       {
         "q": "À quelle fréquence faut-il passer un examen dentaire?",
-        "a": "Cela dépend de votre santé dentaire. Le dentiste vous recommande une fréquence après votre examen."
+        "a": "Pour la plupart des gens, un examen tous les six à douze mois suffit. Si vous avez des caries fréquentes ou une maladie des gencives, le dentiste peut recommander des visites plus rapprochées."
       },
       {
         "q": "Est-ce que l'examen fait mal?",
-        "a": "Non, un examen ne fait habituellement pas mal. Si vos dents ou vos gencives sont sensibles, dites-le au dentiste."
+        "a": "Non. L'examen ne fait habituellement pas mal : le dentiste regarde et touche doucement les dents et les gencives. Si une zone est sensible, dites-le, et nous ajustons notre façon de faire."
       },
       {
         "q": "Faut-il des radiographies à chaque visite?",
-        "a": "Non. Le dentiste décide selon votre cas et le temps écoulé depuis vos dernières radiographies."
+        "a": "Non. Le dentiste décide selon votre âge, votre risque de caries et le temps écoulé depuis vos dernières radiographies. Les radiographies numériques permettent de voir ce qui est caché entre les dents et sous les gencives."
       },
       {
         "q": "Acceptez-vous les nouveaux patients pour un examen?",
-        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, à Pincourt sur l'Île-Perrot."
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, à Pincourt sur l'Île-Perrot. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite. Appelez le 514 453-9810."
       },
       {
         "q": "Quoi apporter à mon premier examen?",
-        "a": "La liste de vos médicaments, les renseignements de votre assurance dentaire ou votre carte du Régime canadien de soins dentaires."
+        "a": "Apportez la liste de vos médicaments, les renseignements de votre assurance dentaire ou votre carte du Régime canadien de soins dentaires, et vos anciennes radiographies si vous les avez. Arrivez quelques minutes en avance."
       }
     ]
   },
@@ -139,27 +139,27 @@
     "faq": [
       {
         "q": "How long does a dental checkup take?",
-        "a": "It depends on your mouth and what needs to be checked. Ask us how long to plan for when you book."
+        "a": "A complete checkup usually takes 30 to 60 minutes, depending on your needs, the X-rays and whether a cleaning is done the same day. Ask us how long to plan for when you book."
       },
       {
         "q": "How often should I get a dental checkup?",
-        "a": "It depends on your dental health. The dentist recommends how often to come back after your checkup."
+        "a": "For most people, a checkup every six to twelve months is enough. If you get frequent cavities or have gum disease, the dentist may recommend more frequent visits. Your mouth sets the pace, not a fixed rule."
       },
       {
         "q": "Does a checkup hurt?",
-        "a": "No, a checkup usually does not hurt. If your teeth or gums are sensitive, tell the dentist."
+        "a": "No. A checkup usually does not hurt: the dentist gently looks at and checks your teeth and gums. If an area is sensitive, tell us and we adjust how we work."
       },
       {
         "q": "Do I need X-rays at every visit?",
-        "a": "No. The dentist decides based on your case and how long it has been since your last X-rays."
+        "a": "No. The dentist decides based on your age, your cavity risk and the time since your last X-rays. Digital X-rays show what is hidden between teeth and under the gums."
       },
       {
         "q": "Are you accepting new patients for checkups?",
-        "a": "Yes. AlloDent accepts new patients of all ages in Pincourt, on Île-Perrot."
+        "a": "Yes. AlloDent accepts new patients of all ages in Pincourt, on Île Perrot. New patients get a free electric toothbrush at their first visit. Call 514 453-9810 to book. Evening visits are possible on Tuesday and Wednesday."
       },
       {
         "q": "What should I bring to my first checkup?",
-        "a": "A list of your medications, your dental insurance details or your Canadian Dental Care Plan card."
+        "a": "Bring a list of your medications, your dental insurance details or your Canadian Dental Care Plan card, and your old X-rays if you have them. Arrive a few minutes early."
       }
     ]
   }

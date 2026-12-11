@@ -62,23 +62,23 @@
     "faq": [
       {
         "q": "À quel âge enlever les dents de sagesse?",
-        "a": "Il n'y a pas d'âge fixe. Le dentiste surveille leur développement et recommande l'extraction seulement si elle est utile."
+        "a": "Il n'y a pas d'âge fixe. Le dentiste surveille leur développement, souvent vers 16 à 20 ans, quand les racines ne sont pas encore complètes. L'extraction est recommandée seulement si elle évite un problème."
       },
       {
         "q": "Peut-on enlever les quatre dents de sagesse en même temps?",
-        "a": "Parfois, oui. Le dentiste vous conseille selon la position des dents et votre santé."
+        "a": "Parfois, oui. Retirer plusieurs dents en une séance évite de revenir plusieurs fois. Le dentiste vous conseille selon la position des dents, votre santé et votre confort, ou vous dirige vers un chirurgien buccal."
       },
       {
         "q": "Combien de temps pour récupérer?",
-        "a": "La plupart des gens reprennent leurs activités en quelques jours. La gencive guérit en une à deux semaines."
+        "a": "La plupart des gens reprennent leurs activités en deux à trois jours. L'enflure atteint son maximum vers le deuxième jour. La gencive guérit en une à deux semaines si vous suivez les consignes."
       },
       {
         "q": "Est-ce que je serai endormi?",
-        "a": "L'extraction se fait sous anesthésie locale. Si vous êtes anxieux, demandez-nous quelles options de sédation sont possibles pour vous."
+        "a": "Non, l'extraction se fait sous anesthésie locale : vous êtes réveillé, mais vous ne sentez pas de douleur. Si vous êtes anxieux, demandez-nous quelles options de sédation pourraient vous convenir. Le dentiste vous explique tout avant."
       },
       {
         "q": "Ma dent de sagesse me fait mal. Est-ce une urgence?",
-        "a": "Si la douleur est forte ou s'il y a une enflure, appelez-nous pour un rendez-vous le jour même. Si l'enflure gêne la respiration, allez à l'urgence de l'hôpital."
+        "a": "Si la douleur est forte, si la gencive est enflée ou si vous avez de la fièvre, appelez le 514 453-9810 pour un rendez-vous le jour même. Si l'enflure gêne la respiration, allez à l'urgence."
       }
     ]
   },
@@ -137,23 +137,23 @@
     "faq": [
       {
         "q": "At what age should wisdom teeth be removed?",
-        "a": "There is no set age. The dentist monitors them and recommends removal only when it helps."
+        "a": "There is no set age. The dentist watches them develop, often around 16 to 20, before the roots are complete. Removal is recommended only when it prevents a problem. X-rays show their position."
       },
       {
         "q": "Can all four wisdom teeth come out at once?",
-        "a": "Sometimes, yes. The dentist advises you based on the position of the teeth and your health."
+        "a": "Sometimes, yes. Removing several teeth in one visit saves extra trips. The dentist advises you based on the teeth's position, your health and your comfort, or refers you to an oral surgeon."
       },
       {
         "q": "How long is recovery?",
-        "a": "Most people get back to their routine within a few days. The gum heals in one to two weeks."
+        "a": "Most people get back to their routine in two to three days. Swelling peaks around the second day. The gum heals in one to two weeks if you follow the instructions."
       },
       {
         "q": "Will I be asleep?",
-        "a": "Removal is done under local anesthesia. If you are nervous, ask us which sedation options may work for you."
+        "a": "No, removal is done under local anesthesia: you are awake, but you feel no pain. If you are nervous, ask us which sedation options may work for you. The dentist explains everything first."
       },
       {
         "q": "My wisdom tooth hurts. Is it an emergency?",
-        "a": "If the pain is strong or there is swelling, call us for a same-day appointment. If swelling makes it hard to breathe, go to the hospital emergency room."
+        "a": "If the pain is strong, the gum is swollen or you have a fever, call 514 453-9810 for a same-day appointment. If swelling makes breathing hard, go to the emergency room."
       }
     ]
   }

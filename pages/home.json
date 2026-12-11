@@ -18,7 +18,7 @@
         "body": [
           "L'Île-Perrot regroupe quatre villes : Pincourt, L'Île-Perrot, Notre-Dame-de-l'Île-Perrot et Terrasse-Vaudreuil. Notre clinique est à Pincourt, au cœur de l'île, avec du stationnement sur place. Elle est aussi facile d'accès depuis Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'Île.",
           "Chez nous, vous voyez un dentiste qui prend le temps de vous écouter. Avant chaque traitement, nous vous expliquons ce que nous avons vu, ce que nous proposons et pourquoi. Vous posez vos questions, puis vous décidez.",
-          "Vous venez d'une autre ville de la région? Consultez nos [[secteurs desservis autour de l'Île-Perrot|/fr/service-areas/]]."
+          "Vous venez d'une autre ville de la région? Consultez les [[villes desservies autour de l'Île-Perrot|/fr/service-areas/]]."
         ]
       },
       {
@@ -74,19 +74,19 @@
     "faq": [
       {
         "q": "Est-ce que vous acceptez les nouveaux patients?",
-        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges. Appelez-nous au 514 453-9810 ou remplissez le formulaire de notre page de contact. Les nouveaux patients reçoivent une brosse à dents électrique gratuite à leur première visite."
+        "a": "Oui. AlloDent accepte les nouveaux patients de tous les âges, des enfants aux aînés. Appelez le 514 453-9810 ou remplissez le formulaire de contact. À la première visite, chaque nouveau patient reçoit une brosse à dents électrique gratuite."
       },
       {
         "q": "Avez-vous des rendez-vous d'urgence dentaire le jour même?",
-        "a": "Oui. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture. Appelez la clinique le plus tôt possible dans la journée."
+        "a": "Oui. Nous gardons des places pour les urgences pendant nos heures d'ouverture. Appelez le 514 453-9810 tôt dans la journée : une rage de dents, une dent cassée ou une couronne décollée peut souvent être vue le jour même."
       },
       {
         "q": "Que faire si j'ai une urgence dentaire quand la clinique est fermée?",
-        "a": "Composez le 811 pour joindre Info-Santé et obtenir un conseil. Si une enflure gêne votre respiration ou votre déglutition, allez à l'urgence de l'hôpital ou composez le 911. Appelez-nous dès l'ouverture suivante."
+        "a": "Composez le 811 pour joindre Info-Santé et obtenir un conseil. Si une enflure gêne votre respiration ou votre déglutition, allez à l'urgence de l'hôpital ou composez le 911. Appelez ensuite la clinique dès l'ouverture suivante."
       },
       {
         "q": "Êtes-vous ouverts le soir?",
-        "a": "Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi."
+        "a": "Oui. La clinique reste ouverte jusqu'à 20 h le mardi et le mercredi. Ces soirs sont pratiques pour les travailleurs, les étudiants et les parents qui ne peuvent pas venir pendant la journée."
       },
       {
         "q": "Quelles sont vos heures d'ouverture?",
@@ -94,23 +94,23 @@
       },
       {
         "q": "Est-ce que vous acceptez le Régime canadien de soins dentaires?",
-        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires (RCSD). Apportez votre carte de membre de la Sun Life à votre rendez-vous."
+        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life à votre rendez-vous, et nous vous expliquons ce que le régime couvre avant de commencer le traitement."
       },
       {
         "q": "Qui a droit au Régime canadien de soins dentaires?",
-        "a": "Les résidents canadiens aux fins de l'impôt qui n'ont pas accès à une assurance dentaire et dont le revenu familial net ajusté est inférieur à 90 000 $. Il faut aussi avoir produit sa déclaration de revenus. L'admissibilité est confirmée par le gouvernement fédéral, pas par la clinique."
+        "a": "Les résidents canadiens aux fins de l'impôt, sans accès à une assurance dentaire, avec un revenu familial net ajusté inférieur à 90 000 $ et une déclaration de revenus produite. Le gouvernement fédéral confirme l'admissibilité, pas la clinique."
       },
       {
         "q": "Où est située la clinique?",
-        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place."
+        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, au cœur de l'Île-Perrot. Le stationnement est sur place, et la clinique est facile d'accès par l'autoroute 20 depuis Vaudreuil-Dorion et l'Ouest-de-l'Île. Appelez avant de venir."
       },
       {
         "q": "Quelles langues parle votre équipe?",
-        "a": "Notre équipe parle français, anglais, espagnol et roumain."
+        "a": "Notre équipe parle français, anglais, espagnol et roumain. Vous pouvez poser vos questions et comprendre votre plan de soins dans la langue où vous êtes le plus à l'aise. Dites-nous votre langue en appelant."
       },
       {
         "q": "Est-ce que vous soignez les enfants?",
-        "a": "Oui. Nos dentistes soignent toute la famille, enfants compris, et un coin de jeu attend les enfants dans la salle d'attente."
+        "a": "Oui. Nos dentistes soignent toute la famille, des premières dents aux soins des aînés. Un coin de jeu attend les enfants dans la salle d'attente, ce qui aide à rendre la visite plus calme."
       }
     ]
   },
@@ -183,19 +183,19 @@
     "faq": [
       {
         "q": "Are you accepting new patients?",
-        "a": "Yes. AlloDent accepts new patients of all ages. Call us at 514 453-9810 or fill out the form on our contact page. New patients get a free electric toothbrush at their first visit."
+        "a": "Yes. AlloDent accepts new patients of all ages, from kids to seniors. Call 514 453-9810 or fill out the contact form. At the first visit, every new patient gets a free electric toothbrush from our team."
       },
       {
         "q": "Do you offer same-day emergency dental appointments?",
-        "a": "Yes. We offer same-day emergency appointments during our opening hours. Call the clinic as early in the day as you can."
+        "a": "Yes. We keep room for emergencies during our opening hours. Call 514 453-9810 early in the day: a toothache, a broken tooth or a loose crown can often be seen the same day."
       },
       {
         "q": "What should I do if I have a dental emergency when the clinic is closed?",
-        "a": "Call Info-Santé at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. Call us as soon as we open."
+        "a": "Call Info-Santé at 811 for advice. If swelling makes it hard to breathe or swallow, go to the hospital emergency room or call 911. Then call the clinic as soon as it opens again."
       },
       {
         "q": "Are you open in the evening?",
-        "a": "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+        "a": "Yes. The clinic stays open until 8 p.m. on Tuesday and Wednesday. These evenings work well for workers, students and parents who cannot come in during the day. Call ahead to book."
       },
       {
         "q": "What are your opening hours?",
@@ -203,23 +203,23 @@
       },
       {
         "q": "Do you accept the Canadian Dental Care Plan?",
-        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan (CDCP). Bring your Sun Life member card to your appointment."
+        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before starting any treatment."
       },
       {
         "q": "Who qualifies for the Canadian Dental Care Plan?",
-        "a": "Canadian residents for tax purposes who have no access to dental insurance and whose adjusted family net income is under $90,000. You also need to have filed your tax return. Eligibility is confirmed by the federal government, not by the clinic."
+        "a": "Canadian residents for tax purposes with no access to dental insurance, an adjusted family net income under $90,000 and a filed tax return. The federal government confirms eligibility, not the clinic."
       },
       {
         "q": "Where is the clinic?",
-        "a": "At 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Parking is on site."
+        "a": "At 116 Cardinal-Léger Blvd in Pincourt, in the middle of Île Perrot. Parking is on site, and the clinic is easy to reach by Highway 20 from Vaudreuil-Dorion and the West Island."
       },
       {
         "q": "What languages does your team speak?",
-        "a": "Our team speaks French, English, Spanish and Romanian."
+        "a": "Our team speaks French, English, Spanish and Romanian. You can ask your questions and understand your care plan in the language you are most comfortable with. Tell us your language when you call, and we plan for it."
       },
       {
         "q": "Do you treat children?",
-        "a": "Yes. Our dentists care for the whole family, kids included, and there is a play area for children in the waiting room."
+        "a": "Yes. Our dentists care for the whole family, from first teeth to senior care. A play area waits for kids in the waiting room, which helps make the visit calmer."
       }
     ]
   },

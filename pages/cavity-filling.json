@@ -62,23 +62,23 @@
     "faq": [
       {
         "q": "Est-ce qu'un plombage fait mal?",
-        "a": "La zone est gelée avant le traitement, donc vous ne devriez pas ressentir de douleur. Vous pouvez sentir une pression ou des vibrations."
+        "a": "La zone est gelée avec une anesthésie locale avant le traitement, donc vous ne devriez pas ressentir de douleur. Vous pouvez sentir une pression ou des vibrations. Une légère sensibilité après quelques jours est normale."
       },
       {
         "q": "Combien de temps dure un plombage?",
-        "a": "La durée dépend de la taille de la carie et du matériau. Le dentiste vérifie vos obturations à chaque examen."
+        "a": "Une obturation peut durer de nombreuses années, selon sa taille, le matériau et vos habitudes, comme le brossage et le grincement des dents. Le dentiste vérifie l'état de vos obturations à chaque examen."
       },
       {
         "q": "Quand puis-je manger après une obturation?",
-        "a": "Attendez que la gelure soit partie pour éviter de vous mordre. Le dentiste vous donne les consignes selon le matériau utilisé."
+        "a": "Attendez que la gelure soit partie, habituellement deux à trois heures, pour éviter de vous mordre la joue ou la langue. Le dentiste vous dit ensuite s'il faut attendre plus longtemps selon le matériau utilisé."
       },
       {
         "q": "Une carie peut-elle guérir toute seule?",
-        "a": "Non. Une carie qui a fait un trou dans la dent ne guérit pas. Elle doit être traitée par un dentiste."
+        "a": "Non. Une carie qui a fait un trou dans la dent ne guérit pas et continue d'avancer vers le nerf. Seule une tache blanche très précoce peut parfois être freinée avec du fluorure et un bon brossage."
       },
       {
         "q": "Mon plombage est tombé. Que faire?",
-        "a": "Appelez la clinique. Évitez de mâcher de ce côté. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
+        "a": "Appelez la clinique au 514 453-9810. Évitez de mâcher de ce côté et gardez la zone propre. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture pour protéger la dent."
       }
     ]
   },
@@ -137,23 +137,23 @@
     "faq": [
       {
         "q": "Does getting a filling hurt?",
-        "a": "The area is frozen before treatment, so you should not feel pain. You may feel pressure or vibration."
+        "a": "The area is frozen with local anesthesia before treatment, so you should not feel pain. You may feel pressure or vibration. Mild sensitivity for a few days afterward is normal."
       },
       {
         "q": "How long does a filling last?",
-        "a": "It depends on the size of the cavity and the material. The dentist checks your fillings at every checkup."
+        "a": "A filling can last many years, depending on its size, the material and your habits, such as brushing and teeth grinding. The dentist checks your fillings at every checkup. Small cracks are fixed early."
       },
       {
         "q": "When can I eat after a filling?",
-        "a": "Wait until the freezing wears off so you don't bite yourself. The dentist gives you instructions based on the material used."
+        "a": "Wait until the freezing wears off, usually two to three hours, so you don't bite your cheek or tongue. The dentist tells you if you should wait longer based on the material used."
       },
       {
         "q": "Can a cavity heal on its own?",
-        "a": "No. A cavity that has made a hole in the tooth does not heal. It needs to be treated by a dentist."
+        "a": "No. A cavity that has made a hole in the tooth does not heal and keeps moving toward the nerve. Only a very early white spot can sometimes be stopped with fluoride and good brushing."
       },
       {
         "q": "My filling fell out. What should I do?",
-        "a": "Call the clinic and avoid chewing on that side. We offer same-day emergency appointments during opening hours."
+        "a": "Call the clinic at 514 453-9810. Avoid chewing on that side and keep the area clean. We offer same-day emergency appointments during opening hours to protect the tooth. Bring the filling if you found it."
       }
     ]
   }

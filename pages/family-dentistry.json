@@ -61,27 +61,27 @@
     "faq": [
       {
         "q": "À quel âge amener mon enfant chez le dentiste?",
-        "a": "Tôt, dès l'apparition des premières dents, pour que l'enfant s'habitue. Le dentiste vous conseille ensuite sur la fréquence des visites."
+        "a": "Dès l'apparition de la première dent ou vers l'âge d'un an. Une visite tôt habitue l'enfant au dentiste avant qu'il ait besoin d'un traitement, et vous recevez des conseils de brossage adaptés à son âge."
       },
       {
         "q": "Soignez-vous les enfants anxieux?",
-        "a": "Oui. Nous prenons le temps d'expliquer et de rassurer. Dites-nous à l'avance si votre enfant a peur."
+        "a": "Oui. Nous prenons le temps d'expliquer chaque étape avec des mots simples et de laisser l'enfant s'habituer. Dites-nous à l'avance si votre enfant a peur, pour que nous prévoyions plus de temps."
       },
       {
         "q": "Peut-on prendre des rendez-vous pour toute la famille le même jour?",
-        "a": "Souvent, oui. Demandez-le quand vous appelez la clinique."
+        "a": "Souvent, oui. Demandez-le en appelant le 514 453-9810. Regrouper les rendez-vous de la famille évite plusieurs déplacements, surtout le mardi et le mercredi, quand la clinique est ouverte jusqu'à 20 h."
       },
       {
         "q": "Y a-t-il un coin de jeu pour les enfants?",
-        "a": "Oui, un coin de jeu attend les enfants dans la salle d'attente."
+        "a": "Oui. Un coin de jeu attend les enfants dans la salle d'attente. Il aide les plus jeunes à patienter calmement pendant le rendez-vous d'un frère, d'une sœur ou d'un parent."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il les enfants?",
-        "a": "Les enfants admissibles peuvent être inscrits au régime. Apportez la carte de membre de votre enfant."
+        "a": "Oui, si l'enfant est admissible. Les enfants peuvent être inscrits au régime quand la famille n'a pas d'assurance dentaire et que son revenu familial net ajusté est inférieur à 90 000 $. Apportez sa carte de membre."
       },
       {
         "q": "Êtes-vous ouverts après l'école?",
-        "a": "Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi."
+        "a": "Oui. La clinique est ouverte jusqu'à 20 h le mardi et le mercredi, ce qui permet de venir après l'école ou le travail sans manquer de cours. Les autres jours, elle ferme entre 15 h et 17 h."
       }
     ]
   },
@@ -139,27 +139,27 @@
     "faq": [
       {
         "q": "When should my child first see a dentist?",
-        "a": "Early, once the first teeth come in, so your child gets used to it. The dentist then advises how often to come back."
+        "a": "When the first tooth comes in, or around age one. An early visit gets your child used to the dentist before they need treatment, and you get brushing tips suited to their age."
       },
       {
         "q": "Do you treat nervous kids?",
-        "a": "Yes. We take time to explain and reassure. Tell us ahead of time if your child is scared."
+        "a": "Yes. We take time to explain each step in simple words and let your child get used to things. Tell us ahead of time if your child is scared, so we can plan more time."
       },
       {
         "q": "Can the whole family be seen on the same day?",
-        "a": "Often, yes. Ask when you call the clinic."
+        "a": "Often, yes. Ask when you call 514 453-9810. Booking the family together saves trips, especially on Tuesday and Wednesday, when the clinic is open until 8 p.m. Tell us how many people need a visit."
       },
       {
         "q": "Is there a play area for kids?",
-        "a": "Yes, there is a play area for kids in the waiting room."
+        "a": "Yes. A play area waits for kids in the waiting room. It helps younger children wait calmly during a brother's, sister's or parent's appointment. Parents can focus on their own visit while kids play nearby."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover children?",
-        "a": "Eligible children can be enrolled in the plan. Bring your child's member card."
+        "a": "Yes, if your child is eligible. Children can be enrolled when the family has no dental insurance and an adjusted family net income under $90,000. Bring their member card."
       },
       {
         "q": "Are you open after school?",
-        "a": "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday."
+        "a": "Yes. The clinic is open until 8 p.m. on Tuesday and Wednesday, so you can come after school or work without missing class. On other days, it closes between 3 p.m. and 5 p.m."
       }
     ]
   }

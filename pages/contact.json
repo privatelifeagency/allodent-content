@@ -62,19 +62,19 @@
     "faq": [
       {
         "q": "Comment prendre rendez-vous chez AlloDent?",
-        "a": "Appelez la clinique au 514 453-9810 ou remplissez le formulaire de cette page. Nous vous rappelons pour fixer l'heure."
+        "a": "Appelez la clinique au 514 453-9810 ou remplissez le formulaire de cette page avec votre nom, votre téléphone et la raison de votre visite. Notre équipe vous rappelle pour fixer l'heure qui vous convient."
       },
       {
         "q": "Quel est le moyen le plus rapide pour une urgence?",
-        "a": "Appelez directement la clinique au 514 453-9810 le plus tôt possible dans la journée. Nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
+        "a": "Appelez directement le 514 453-9810, le plus tôt possible dans la journée. Le téléphone est plus rapide que le formulaire, et nous offrons des rendez-vous d'urgence le jour même pendant nos heures d'ouverture."
       },
       {
         "q": "Êtes-vous ouverts la fin de semaine?",
-        "a": "Non. La clinique est fermée le samedi et le dimanche. Elle est ouverte jusqu'à 20 h le mardi et le mercredi."
+        "a": "Non. La clinique est fermée le samedi et le dimanche. Pour éviter de manquer le travail, elle reste ouverte jusqu'à 20 h le mardi et le mercredi. La fin de semaine, Info-Santé répond au 811."
       },
       {
         "q": "Où se trouve la clinique?",
-        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place."
+        "a": "Au 116, boulevard Cardinal-Léger, à Pincourt, sur l'Île-Perrot. Le stationnement est sur place. Depuis Vaudreuil-Dorion, prenez le pont Taschereau. Depuis l'Ouest-de-l'Île, prenez le pont Galipeault par l'autoroute 20. C'est à quelques minutes de la gare exo."
       }
     ]
   },
@@ -130,19 +130,19 @@
     "faq": [
       {
         "q": "How do I book an appointment at AlloDent?",
-        "a": "Call the clinic at 514 453-9810 or fill out the form on this page. We call you back to set a time."
+        "a": "Call the clinic at 514 453-9810 or fill out the form on this page with your name, phone number and the reason for your visit. Our team calls you back to set a time that works."
       },
       {
         "q": "What is the fastest way to get seen for an emergency?",
-        "a": "Call the clinic directly at 514 453-9810 as early in the day as you can. We offer same-day emergency appointments during our opening hours."
+        "a": "Call 514 453-9810 directly, as early in the day as you can. The phone is faster than the form, and we offer same-day emergency appointments during our opening hours. Explain what happened when you call."
       },
       {
         "q": "Are you open on weekends?",
-        "a": "No. The clinic is closed on Saturday and Sunday. It is open until 8 p.m. on Tuesday and Wednesday."
+        "a": "No. The clinic is closed on Saturday and Sunday. So you don't miss work, it stays open until 8 p.m. on Tuesday and Wednesday. On weekends, Info-Santé answers at 811."
       },
       {
         "q": "Where is the clinic?",
-        "a": "At 116 Cardinal-Léger Blvd in Pincourt, on Île-Perrot. Parking is on site."
+        "a": "At 116 Cardinal-Léger Blvd in Pincourt, on Île Perrot. Parking is on site. From Vaudreuil-Dorion, take the Taschereau Bridge. From the West Island, take the Galipeault Bridge on Highway 20."
       }
     ]
   }

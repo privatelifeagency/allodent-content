@@ -162,19 +162,19 @@
     "faq": [
       {
         "q": "Quels services dentaires offrez-vous?",
-        "a": "Examens, nettoyages, urgences dentaires, obturations, traitements de canal, couronnes, extractions, dents de sagesse, traitement des gencives, dépistage du cancer de la bouche, prothèses, implants, blanchiment, dentisterie esthétique, orthodontie et sédation dentaire."
+        "a": "Examens, nettoyages, urgences, obturations, traitements de canal, couronnes, extractions, dents de sagesse, traitement des gencives, dépistage du cancer de la bouche, prothèses, implants, blanchiment, dentisterie esthétique, orthodontie et sédation, tous à Pincourt."
       },
       {
         "q": "Par où commencer si je n'ai pas vu de dentiste depuis longtemps?",
-        "a": "Par un examen dentaire. Le dentiste vérifie vos dents et vos gencives, puis vous explique ce qui doit être fait en premier."
+        "a": "Par un examen dentaire complet. Le dentiste vérifie vos dents et vos gencives, prend des radiographies au besoin, puis vous explique quoi traiter en premier. Plusieurs patients reviennent après des années, sans jugement."
       },
       {
         "q": "Les soins sont-ils offerts par des spécialistes?",
-        "a": "Non. Les soins sont offerts par des dentistes généralistes. Quand un cas demande un spécialiste, nous vous le disons."
+        "a": "Non. Les soins sont offerts par des dentistes généralistes. Ils traitent la plupart des besoins dentaires de la famille et vous dirigent vers un spécialiste, comme un orthodontiste ou un chirurgien buccal, quand un cas le demande."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il ces services?",
-        "a": "Le régime couvre plusieurs services, mais pas tous, et la couverture dépend de votre revenu familial. Apportez votre carte de membre et posez-nous la question avant votre traitement."
+        "a": "Le régime couvre plusieurs services, comme les examens, les nettoyages, les obturations et les prothèses, mais pas les soins esthétiques. La part couverte dépend de votre revenu familial. Apportez votre carte de membre."
       }
     ]
   },
@@ -334,19 +334,19 @@
     "faq": [
       {
         "q": "What dental services do you offer?",
-        "a": "Checkups, cleanings, dental emergencies, fillings, root canals, crowns, extractions, wisdom teeth removal, gum disease treatment, oral cancer screening, dentures, implants, teeth whitening, cosmetic dentistry, orthodontics and sedation dentistry."
+        "a": "Checkups, cleanings, emergencies, fillings, root canals, crowns, extractions, wisdom teeth, gum treatment, oral cancer screening, dentures, implants, whitening, cosmetic dentistry, orthodontics and sedation, all in Pincourt. Each service has its own page with details and answers."
       },
       {
         "q": "Where do I start if I have not seen a dentist in a long time?",
-        "a": "With a checkup. The dentist checks your teeth and gums, then explains what needs to be done first."
+        "a": "With a complete dental checkup. The dentist checks your teeth and gums, takes X-rays if needed, then explains what to treat first. Many patients come back after years away, with no judgment."
       },
       {
         "q": "Is care provided by specialists?",
-        "a": "No. Care is provided by general dentists. When a case needs a specialist, we tell you."
+        "a": "No. Care is provided by general dentists. They handle most of a family's dental needs and refer you to a specialist, such as an orthodontist or oral surgeon, when a case calls for it."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover these services?",
-        "a": "The plan covers many services, but not all, and coverage depends on your family income. Bring your member card and ask us before your treatment."
+        "a": "The plan covers many services, such as checkups, cleanings, fillings and dentures, but not cosmetic care. The covered share depends on your family income. Bring your member card. We check coverage with you before treatment."
       }
     ]
   }

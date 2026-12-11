@@ -1,0 +1,152 @@
+{
+  "page": "offer",
+  "template": "offer",
+  "routes": {
+    "fr": "/fr/offer/",
+    "en": "/en/offer/"
+  },
+  "robots": "index,follow",
+  "_note": "Ad landing page. No navbar, no menu, logo not clickable, language switch, sticky call bar. Old offer.allodent.net/fr and /en redirect here.",
+  "fr": {
+    "title": "Offre nouveaux patients",
+    "badge": "Offre nouveaux patients à Pincourt",
+    "h1": "Votre premier rendez-vous chez AlloDent, avec une brosse à dents électrique en cadeau",
+    "lead": "Examen dentaire complet, nettoyage et radiographies intra-orales à notre clinique de Pincourt, sur l'Île-Perrot. Les nouveaux patients repartent avec une brosse à dents électrique.",
+    "claim": "Réclamer mon offre",
+    "chips": [
+      "Plus de 40 ans à Pincourt",
+      "Français, anglais, espagnol et roumain",
+      "Régime canadien de soins dentaires",
+      "Stationnement sur place"
+    ],
+    "incH": "Ce qui est inclus",
+    "incL": "Votre premier rendez-vous comprend trois services. Le dentiste vous explique tout ce qu'il voit, en mots simples.",
+    "inc": [
+      {
+        "h3": "Service d'examen dentaire complet",
+        "body": "Le dentiste vérifie vos dents, vos gencives et votre bouche, puis vous explique ce qu'il a vu."
+      },
+      {
+        "h3": "Service de nettoyage dentaire",
+        "body": "Le nettoyage enlève la plaque et le tartre que la brosse à dents ne peut pas atteindre."
+      },
+      {
+        "h3": "Service de radiographies intra-orales",
+        "body": "Des radiographies numériques pour voir ce qui est caché entre les dents et sous les gencives."
+      }
+    ],
+    "price": "Des questions sur le coût? Appelez-nous avant de réserver, sans engagement.",
+    "giftH": "Une brosse à dents électrique en cadeau",
+    "giftL": "Chaque nouveau patient qui complète son premier rendez-vous repart avec une brosse à dents électrique, offerte par l'équipe.",
+    "gift": [
+      "Remise à la fin de votre premier rendez-vous",
+      "Une par patient, non transférable",
+      "Selon les stocks disponibles",
+      "Ne peut pas être jumelée à une autre offre"
+    ],
+    "terms": "AlloDent peut modifier ou retirer cette offre en tout temps.",
+    "formH": "Réservez votre premier rendez-vous",
+    "formL": "Remplissez le formulaire et notre équipe vous rappelle pour confirmer l'heure.",
+    "whyH": "Pourquoi AlloDent",
+    "why": [
+      {
+        "h3": "Plus de 40 ans à Pincourt",
+        "body": "La clinique soigne les familles de Pincourt, de l'Île-Perrot et de l'Ouest-de-l'Île depuis plus de 40 ans."
+      },
+      {
+        "h3": "Une équipe qui parle quatre langues",
+        "body": "Français, anglais, espagnol et roumain, pour que vous compreniez chaque étape."
+      },
+      {
+        "h3": "Pour tous les âges",
+        "body": "Des soins pour les enfants, les adultes et les aînés au même endroit."
+      },
+      {
+        "h3": "Régime canadien de soins dentaires",
+        "body": "AlloDent participe au régime. Apportez votre carte de membre."
+      }
+    ],
+    "hoursH": "Heures et adresse",
+    "addr": "116, boulevard Cardinal-Léger\nPincourt (Québec) J7W 3Y5",
+    "park": "Stationnement sur place",
+    "final": "Prêt pour votre premier rendez-vous?",
+    "map": "Carte Google : 116, boulevard Cardinal-Léger, Pincourt",
+    "photo": "Photo : la brosse à dents électrique offerte",
+    "meta": {
+      "title": "Offre nouveaux patients à Pincourt | AlloDent",
+      "description": "Premier rendez-vous chez AlloDent à Pincourt : examen, nettoyage et radiographies, avec une brosse à dents électrique offerte aux nouveaux patients."
+    },
+    "callShort": "Appeler"
+  },
+  "en": {
+    "title": "New patient offer",
+    "badge": "New patient offer in Pincourt",
+    "h1": "Your first visit at AlloDent, with a free electric toothbrush",
+    "lead": "A complete dental exam, a cleaning and intraoral X-rays at our clinic in Pincourt, on Île-Perrot. New patients leave with an electric toothbrush.",
+    "claim": "Claim my offer",
+    "chips": [
+      "Over 40 years in Pincourt",
+      "French, English, Spanish and Romanian",
+      "Canadian Dental Care Plan",
+      "On-site parking"
+    ],
+    "incH": "What is included",
+    "incL": "Your first visit includes three services. The dentist explains everything they see, in plain words.",
+    "inc": [
+      {
+        "h3": "Complete dental exam service",
+        "body": "The dentist checks your teeth, gums and mouth, then explains what they found."
+      },
+      {
+        "h3": "Teeth cleaning service",
+        "body": "The cleaning removes the plaque and tartar a toothbrush cannot reach."
+      },
+      {
+        "h3": "Intraoral X-ray service",
+        "body": "Digital X-rays to see what is hidden between teeth and under the gums."
+      }
+    ],
+    "price": "Questions about the cost? Call us before you book, with no commitment.",
+    "giftH": "A free electric toothbrush",
+    "giftL": "Every new patient who completes their first visit leaves with an electric toothbrush from our team.",
+    "gift": [
+      "Given at the end of your first visit",
+      "One per patient, not transferable",
+      "While supplies last",
+      "Cannot be combined with another offer"
+    ],
+    "terms": "AlloDent may change or withdraw this offer at any time.",
+    "formH": "Book your first visit",
+    "formL": "Fill out the form and our team will call you back to confirm the time.",
+    "whyH": "Why AlloDent",
+    "why": [
+      {
+        "h3": "Over 40 years in Pincourt",
+        "body": "The clinic has cared for families in Pincourt, on Île-Perrot and in the West Island for over 40 years."
+      },
+      {
+        "h3": "A team that speaks four languages",
+        "body": "French, English, Spanish and Romanian, so you understand every step."
+      },
+      {
+        "h3": "For every age",
+        "body": "Care for kids, adults and seniors in one place."
+      },
+      {
+        "h3": "Canadian Dental Care Plan",
+        "body": "AlloDent takes part in the plan. Bring your member card."
+      }
+    ],
+    "hoursH": "Hours and address",
+    "addr": "116 Cardinal-Léger Blvd\nPincourt, QC J7W 3Y5",
+    "park": "On-site parking",
+    "final": "Ready for your first visit?",
+    "map": "Google map: 116 Cardinal-Léger Blvd, Pincourt",
+    "photo": "Photo: the free electric toothbrush",
+    "meta": {
+      "title": "New patient offer in Pincourt | AlloDent",
+      "description": "Your first visit at AlloDent in Pincourt: exam, cleaning and X-rays, with a free electric toothbrush for new patients."
+    },
+    "callShort": "Call"
+  }
+}

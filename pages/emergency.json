@@ -66,31 +66,31 @@
     "faq": [
       {
         "q": "Avez-vous des rendez-vous d'urgence dentaire le jour même?",
-        "a": "Oui. AlloDent offre des rendez-vous d'urgence le jour même pendant ses heures d'ouverture. Appelez le 514 453-9810 tôt dans la journée."
+        "a": "Oui. AlloDent offre des rendez-vous d'urgence le jour même pendant ses heures d'ouverture. Appelez le 514 453-9810 le plus tôt possible : plus vous appelez tôt, plus il est facile de vous trouver une place."
       },
       {
         "q": "Y a-t-il un dentiste d'urgence ouvert le soir à l'Île-Perrot?",
-        "a": "AlloDent est ouvert jusqu'à 20 h le mardi et le mercredi. Les autres jours, la clinique ferme entre 15 h et 17 h selon le jour."
+        "a": "AlloDent est ouvert jusqu'à 20 h le mardi et le mercredi, à Pincourt sur l'Île-Perrot. Les autres jours de semaine, la clinique ferme entre 15 h et 17 h. Appelez avant de venir."
       },
       {
         "q": "Que faire si j'ai une urgence dentaire la fin de semaine?",
-        "a": "La clinique est fermée le samedi et le dimanche. Composez le 811 pour un conseil d'Info-Santé. En cas d'enflure qui gêne la respiration, allez à l'urgence de l'hôpital ou composez le 911."
+        "a": "La clinique est fermée le samedi et le dimanche. Composez le 811 pour un conseil d'Info-Santé. Si une enflure gêne la respiration ou si la fièvre est forte, allez à l'urgence de l'hôpital ou composez le 911."
       },
       {
         "q": "Que faire si une dent est sortie après un coup?",
-        "a": "Tenez la dent par la couronne, gardez-la dans du lait ou remettez-la doucement en place, et appelez un dentiste immédiatement."
+        "a": "Tenez la dent par la couronne, jamais par la racine, et ne la frottez pas. Remettez-la doucement en place ou gardez-la dans du lait, puis appelez immédiatement. Une dent replacée dans l'heure a plus de chances d'être sauvée."
       },
       {
         "q": "Une rage de dents peut-elle partir toute seule?",
-        "a": "La douleur peut diminuer, mais la cause reste souvent présente, comme une infection. Faites examiner la dent même si la douleur baisse."
+        "a": "La douleur peut diminuer, mais la cause reste souvent présente, comme une carie profonde ou une infection. Une infection non traitée peut s'étendre. Faites examiner la dent même si la douleur baisse."
       },
       {
         "q": "Acceptez-vous les urgences de nouveaux patients?",
-        "a": "Oui. Vous n'avez pas besoin d'être déjà patient chez AlloDent pour une urgence."
+        "a": "Oui. Vous n'avez pas besoin d'être déjà patient chez AlloDent pour une urgence. Apportez la liste de vos médicaments et, si vous l'avez, votre carte d'assurance ou du Régime canadien de soins dentaires."
       },
       {
         "q": "Le Régime canadien de soins dentaires couvre-t-il les urgences?",
-        "a": "Plusieurs soins d'urgence font partie des services du régime, selon ses règles. Apportez votre carte de membre."
+        "a": "Plusieurs soins d'urgence, comme l'examen, les radiographies, l'extraction ou le soulagement de la douleur, font partie des services du régime, selon ses règles. La part couverte dépend de votre revenu familial."
       }
     ]
   },
@@ -153,31 +153,31 @@
     "faq": [
       {
         "q": "Do you offer same-day emergency dental appointments?",
-        "a": "Yes. AlloDent offers same-day emergency appointments during opening hours. Call 514 453-9810 early in the day."
+        "a": "Yes. AlloDent offers same-day emergency appointments during opening hours. Call 514 453-9810 as early as you can: the earlier you call, the easier it is to find you a spot."
       },
       {
         "q": "Is there an emergency dentist open in the evening in Pincourt?",
-        "a": "AlloDent is open until 8 p.m. on Tuesday and Wednesday. On other weekdays, the clinic closes between 3 p.m. and 5 p.m. depending on the day."
+        "a": "AlloDent is open until 8 p.m. on Tuesday and Wednesday in Pincourt, on Île Perrot. On other weekdays, the clinic closes between 3 p.m. and 5 p.m. Call before coming in."
       },
       {
         "q": "What if I have a dental emergency on the weekend?",
-        "a": "The clinic is closed on Saturday and Sunday. Call Info-Santé at 811 for advice. If swelling makes it hard to breathe, go to the hospital emergency room or call 911."
+        "a": "The clinic is closed on Saturday and Sunday. Call Info-Santé at 811 for advice. If swelling makes breathing hard or the fever is high, go to the hospital emergency room or call 911."
       },
       {
         "q": "What should I do if a tooth gets knocked out?",
-        "a": "Hold it by the crown, keep it in milk or gently put it back in place, and call a dentist right away."
+        "a": "Hold the tooth by the crown, never the root, and don't scrub it. Gently put it back in place or keep it in milk, then call right away. A tooth replaced within the hour has a better chance."
       },
       {
         "q": "Can a toothache go away on its own?",
-        "a": "The pain may ease, but the cause, such as an infection, is often still there. Have the tooth checked even if the pain goes down."
+        "a": "The pain may ease, but the cause is often still there, such as a deep cavity or an infection. An untreated infection can spread. Have the tooth checked even if the pain goes down."
       },
       {
         "q": "Do you see emergencies for new patients?",
-        "a": "Yes. You don't need to be an AlloDent patient already to come in for an emergency."
+        "a": "Yes. You don't need to be an AlloDent patient already to come in for an emergency. Bring a list of your medications and, if you have one, your insurance or Canadian Dental Care Plan card."
       },
       {
         "q": "Does the Canadian Dental Care Plan cover emergencies?",
-        "a": "Many emergency treatments are part of the plan's services, under its rules. Bring your member card."
+        "a": "Many emergency treatments, such as the exam, X-rays, extraction or pain relief, are part of the plan's services, under its rules. The covered share depends on your family income. Bring your member card."
       }
     ]
   }

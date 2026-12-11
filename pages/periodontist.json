@@ -64,23 +64,23 @@
     "faq": [
       {
         "q": "Pourquoi mes gencives saignent-elles?",
-        "a": "Le plus souvent, à cause de la plaque et du tartre qui irritent les gencives. Le dentiste vérifie s'il s'agit d'une gingivite ou d'une maladie plus avancée."
+        "a": "Le plus souvent à cause de la plaque et du tartre qui irritent les gencives, un signe de gingivite. Certains médicaments, la grossesse et le diabète peuvent aussi jouer. Le dentiste vérifie la cause."
       },
       {
         "q": "La maladie des gencives se guérit-elle?",
-        "a": "La gingivite peut souvent être renversée. La parodontite se contrôle avec un traitement et un suivi, mais l'os perdu ne revient pas de lui-même."
+        "a": "La gingivite peut souvent être renversée avec un nettoyage et de bons soins à la maison. La parodontite se contrôle avec un traitement et un suivi régulier, mais l'os perdu ne revient pas de lui-même."
       },
       {
         "q": "Est-ce que le nettoyage en profondeur fait mal?",
-        "a": "Il se fait souvent sous anesthésie locale. Une sensibilité légère après est possible pendant quelques jours."
+        "a": "Il se fait souvent sous anesthésie locale, zone par zone, donc vous sentez surtout de la pression. Une sensibilité au froid peut durer quelques jours après, puis diminue à mesure que les gencives guérissent."
       },
       {
         "q": "Êtes-vous parodontistes?",
-        "a": "Non. Les soins sont offerts par des dentistes généralistes. Pour un cas avancé, le dentiste peut vous diriger vers un parodontiste."
+        "a": "Non. Les soins sont offerts par des dentistes généralistes, qui traitent la plupart des maladies des gencives. Pour un cas avancé, le dentiste vous dirige vers un parodontiste, un dentiste spécialiste des gencives."
       },
       {
         "q": "Mes gencives reculent. Que faire?",
-        "a": "Prenez rendez-vous pour un examen. Le dentiste trouve la cause, comme une maladie des gencives ou un brossage trop fort, et vous conseille."
+        "a": "Prenez rendez-vous pour un examen. Le recul peut venir d'une maladie des gencives, d'un brossage trop fort ou du grincement des dents. Le dentiste trouve la cause et vous propose la bonne solution."
       }
     ]
   },
@@ -141,23 +141,23 @@
     "faq": [
       {
         "q": "Why do my gums bleed?",
-        "a": "Most often because plaque and tartar irritate the gums. The dentist checks whether it is gingivitis or a more advanced disease."
+        "a": "Most often because plaque and tartar irritate the gums, a sign of gingivitis. Some medications, pregnancy and diabetes can also play a role. The dentist checks the cause. Keep brushing gently, even if they bleed."
       },
       {
         "q": "Can gum disease be cured?",
-        "a": "Gingivitis can often be reversed. Periodontitis is controlled with treatment and follow-up, but lost bone does not grow back on its own."
+        "a": "Gingivitis can often be reversed with a cleaning and good home care. Periodontitis is controlled with treatment and regular follow-up, but lost bone does not grow back on its own."
       },
       {
         "q": "Does a deep cleaning hurt?",
-        "a": "It is often done under local anesthesia. Mild sensitivity for a few days afterward is possible."
+        "a": "It is often done under local anesthesia, one area at a time, so you mostly feel pressure. Sensitivity to cold may last a few days afterward, then eases as the gums heal."
       },
       {
         "q": "Are you periodontists?",
-        "a": "No. Care is provided by general dentists. For an advanced case, the dentist may refer you to a periodontist."
+        "a": "No. Care is provided by general dentists, who treat most gum disease. For an advanced case, the dentist refers you to a periodontist, a dental specialist in gums. We explain the next steps clearly."
       },
       {
         "q": "My gums are receding. What should I do?",
-        "a": "Book a checkup. The dentist finds the cause, such as gum disease or brushing too hard, and advises you."
+        "a": "Book a checkup. Receding gums can come from gum disease, brushing too hard or teeth grinding. The dentist finds the cause and suggests the right fix. A softer brush often helps right away."
       }
     ]
   },

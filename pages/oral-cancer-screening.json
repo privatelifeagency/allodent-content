@@ -62,23 +62,23 @@
     "faq": [
       {
         "q": "Le dépistage du cancer de la bouche fait-il mal?",
-        "a": "Non. C'est un examen visuel et au toucher, sans douleur."
+        "a": "Non. Le dentiste regarde et palpe doucement votre bouche, votre langue, vos joues et votre cou. Il n'y a ni aiguille ni instrument douloureux, et l'examen ne demande aucune préparation de votre part."
       },
       {
         "q": "Combien de temps dure le dépistage?",
-        "a": "Quelques minutes. Il se fait pendant l'examen dentaire."
+        "a": "Quelques minutes seulement. Le dépistage se fait pendant votre examen dentaire régulier, sans rendez-vous séparé. C'est une façon simple de repérer tôt un changement qui mérite d'être surveillé. Elle se fait à chaque examen."
       },
       {
         "q": "Qui devrait passer un dépistage?",
-        "a": "Tous les adultes. C'est encore plus important si vous fumez, si vous buvez de l'alcool régulièrement ou si vous avez plus de 40 ans."
+        "a": "Tous les adultes, à chaque examen. Le dépistage est encore plus important si vous fumez, si vous buvez de l'alcool régulièrement, si vous avez plus de 40 ans ou si vous passez beaucoup de temps au soleil."
       },
       {
         "q": "Une plaie dans la bouche, est-ce grave?",
-        "a": "La plupart des plaies guérissent en une à deux semaines. Une plaie qui ne guérit pas après deux semaines doit être examinée par un dentiste."
+        "a": "La plupart des plaies guérissent seules en une à deux semaines, après une morsure ou un aliment trop chaud. Une plaie, une tache blanche ou rouge qui dure plus de deux semaines doit être vue par un dentiste."
       },
       {
         "q": "Que se passe-t-il si le dentiste trouve une zone suspecte?",
-        "a": "Il vous explique ce qu'il voit, et peut vous demander de revenir ou vous diriger vers un spécialiste pour une évaluation."
+        "a": "Le dentiste vous explique ce qu'il voit, sans vous alarmer. Il peut vous demander de revenir dans quelques semaines pour revoir la zone, ou vous diriger vers un spécialiste pour une évaluation plus poussée."
       }
     ]
   },
@@ -137,23 +137,23 @@
     "faq": [
       {
         "q": "Does oral cancer screening hurt?",
-        "a": "No. It is a visual and hands-on check with no pain."
+        "a": "No. The dentist gently looks at and feels your mouth, tongue, cheeks and neck. There are no needles or painful tools, and the screening needs no preparation on your part."
       },
       {
         "q": "How long does the screening take?",
-        "a": "A few minutes. It is done during your dental checkup."
+        "a": "Only a few minutes. The screening is done during your regular checkup, with no separate appointment. It is a simple way to spot early a change that deserves a closer look."
       },
       {
         "q": "Who should get screened?",
-        "a": "All adults. It matters even more if you smoke, drink alcohol regularly or are over 40."
+        "a": "All adults, at every checkup. Screening matters even more if you smoke, drink alcohol regularly, are over 40 or spend a lot of time in the sun. Early detection makes treatment simpler."
       },
       {
         "q": "Is a mouth sore serious?",
-        "a": "Most sores heal in one to two weeks. A sore that doesn't heal after two weeks should be checked by a dentist."
+        "a": "Most sores heal on their own in one to two weeks, after a bite or hot food. A sore, or a white or red patch, that lasts more than two weeks should be seen by a dentist."
       },
       {
         "q": "What happens if the dentist finds a suspicious area?",
-        "a": "They explain what they see, and may ask you to come back or refer you to a specialist for a closer look."
+        "a": "The dentist explains what they see, without alarming you. They may ask you to come back in a few weeks to check the area again, or refer you to a specialist for a closer look."
       }
     ]
   }

@@ -65,23 +65,23 @@
     "faq": [
       {
         "q": "Est-ce qu'une extraction de dent fait mal?",
-        "a": "La zone est gelée, donc vous sentez de la pression mais pas de douleur. Un inconfort après est normal pendant quelques jours."
+        "a": "La zone est gelée avec une anesthésie locale, donc vous sentez de la pression mais pas de douleur. Un inconfort et une petite enflure sont normaux pendant deux à trois jours après l'extraction."
       },
       {
         "q": "Combien de temps pour guérir après une extraction?",
-        "a": "La gencive guérit en général en une à deux semaines. L'os prend plus de temps. Le dentiste vous dit quoi surveiller."
+        "a": "La gencive guérit en général en une à deux semaines. L'os prend quelques mois à se remodeler. Le dentiste vous remet des consignes écrites et vous dit quels signes doivent vous faire rappeler la clinique."
       },
       {
         "q": "Qu'est-ce qu'une alvéole sèche?",
-        "a": "C'est quand le caillot se détache trop tôt. Elle cause une douleur qui augmente quelques jours après l'extraction. Appelez-nous si cela arrive."
+        "a": "C'est quand le caillot se détache trop tôt et laisse l'os exposé. La douleur augmente deux à quatre jours après l'extraction. Ne fumez pas, n'utilisez pas de paille et appelez-nous si cela arrive."
       },
       {
         "q": "Puis-je travailler le lendemain?",
-        "a": "Souvent oui pour une extraction simple. Le dentiste vous conseille selon votre cas et votre travail."
+        "a": "Souvent oui, pour une extraction simple et un travail de bureau. Pour une extraction plus complexe ou un travail physique, prévoyez une journée ou deux de repos. Le dentiste vous conseille selon votre cas."
       },
       {
         "q": "Faut-il remplacer une dent extraite?",
-        "a": "Souvent, oui, surtout si elle aide à mâcher. Le dentiste vous explique les options et le bon moment."
+        "a": "Souvent, oui, surtout pour une dent qui sert à mâcher. Un espace vide peut faire bouger les dents voisines et changer votre morsure. Un implant, un pont ou une prothèse peut remplacer la dent."
       }
     ]
   },
@@ -143,23 +143,23 @@
     "faq": [
       {
         "q": "Does a tooth extraction hurt?",
-        "a": "The area is frozen, so you feel pressure but no pain. Some discomfort afterward is normal for a few days."
+        "a": "The area is frozen with local anesthesia, so you feel pressure but no pain. Some discomfort and mild swelling are normal for two to three days after the extraction. Ice helps with swelling."
       },
       {
         "q": "How long does it take to heal after an extraction?",
-        "a": "The gum usually heals in one to two weeks. The bone takes longer. The dentist tells you what to watch for."
+        "a": "The gum usually heals in one to two weeks. The bone takes a few months to reshape. The dentist gives you written instructions and tells you which signs mean you should call back."
       },
       {
         "q": "What is a dry socket?",
-        "a": "It happens when the clot comes out too early. It causes pain that gets worse a few days after the extraction. Call us if it happens."
+        "a": "It happens when the clot comes out too early and leaves the bone exposed. The pain gets worse two to four days after the extraction. Don't smoke, avoid straws and call us if it happens."
       },
       {
         "q": "Can I go to work the next day?",
-        "a": "Often yes for a simple extraction. The dentist advises you based on your case and your job."
+        "a": "Often yes, for a simple extraction and an office job. For a more complex extraction or physical work, plan a day or two of rest. The dentist advises you based on your case."
       },
       {
         "q": "Should I replace an extracted tooth?",
-        "a": "Often, yes, especially if it helps you chew. The dentist explains the options and the right timing."
+        "a": "Often, yes, especially for a tooth you chew with. A gap can let nearby teeth shift and change your bite. An implant, a bridge or a denture can replace the tooth."
       }
     ]
   }

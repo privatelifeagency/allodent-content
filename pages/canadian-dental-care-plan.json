@@ -79,31 +79,31 @@
     "faq": [
       {
         "q": "Est-ce qu'AlloDent accepte le Régime canadien de soins dentaires?",
-        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre à votre rendez-vous."
+        "a": "Oui. AlloDent participe au Régime canadien de soins dentaires. Apportez votre carte de membre de la Sun Life à votre rendez-vous, et nous vous expliquons ce que le régime couvre avant le traitement."
       },
       {
         "q": "Qui est admissible au Régime canadien de soins dentaires?",
-        "a": "Les résidents canadiens aux fins de l'impôt, sans accès à une assurance dentaire, avec un revenu familial net ajusté inférieur à 90 000 $, qui ont produit leur déclaration de revenus."
+        "a": "Les résidents canadiens aux fins de l'impôt, sans accès à une assurance dentaire, avec un revenu familial net ajusté inférieur à 90 000 $. Il faut avoir produit sa déclaration de revenus, et celle du conjoint s'il y a lieu."
       },
       {
         "q": "Vais-je payer quelque chose?",
-        "a": "Cela dépend de votre revenu familial et du soin. Sous 70 000 $, il n'y a pas de quote-part, mais des frais peuvent s'appliquer si un soin dépasse le tarif du régime ou n'est pas couvert."
+        "a": "Sous 70 000 $ de revenu familial, il n'y a pas de quote-part. Des frais peuvent quand même s'ajouter si un soin coûte plus que le tarif du régime ou n'est pas couvert. Nous vous en parlons avant."
       },
       {
         "q": "Est-ce que la clinique peut confirmer mon admissibilité?",
-        "a": "Non. L'admissibilité est confirmée par le gouvernement fédéral. Votre carte de membre de la Sun Life indique votre couverture."
+        "a": "Non. L'admissibilité est confirmée par le gouvernement fédéral, à partir de vos déclarations de revenus. Votre carte de membre de la Sun Life et votre compte en ligne indiquent la date de début de votre couverture."
       },
       {
         "q": "J'ai perdu ma carte de membre. Que faire?",
-        "a": "Vous pouvez télécharger une carte imprimable dans votre compte Sun Life en ligne."
+        "a": "Connectez-vous à votre compte Sun Life en ligne pour télécharger une carte imprimable. Vous pouvez aussi appeler la Sun Life. À la clinique, nous pouvons souvent retrouver votre couverture avec vos renseignements."
       },
       {
         "q": "Le régime couvre-t-il les implants ou le blanchiment?",
-        "a": "Le blanchiment n'est pas couvert. Les implants ne font habituellement pas partie des services couverts. Vérifiez auprès du régime."
+        "a": "Le blanchiment n'est pas couvert, car c'est un soin esthétique. Les implants ne font habituellement pas partie des services couverts, mais une prothèse amovible peut l'être. Le dentiste vous présente les options."
       },
       {
         "q": "Faut-il renouveler sa couverture?",
-        "a": "Oui, chaque année. Les dates de renouvellement sont publiées sur Canada.ca/dentaire."
+        "a": "Oui, chaque année. Le renouvellement confirme que vous respectez encore les conditions, comme le revenu et l'absence d'assurance. Les dates de renouvellement sont publiées sur Canada.ca/dentaire. Sans renouvellement, la couverture prend fin."
       }
     ]
   },
@@ -174,31 +174,31 @@
     "faq": [
       {
         "q": "Does AlloDent accept the Canadian Dental Care Plan?",
-        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your member card to your appointment."
+        "a": "Yes. AlloDent takes part in the Canadian Dental Care Plan. Bring your Sun Life member card to your appointment, and we explain what the plan covers before treatment. Coverage starts on the date shown."
       },
       {
         "q": "Who qualifies for the Canadian Dental Care Plan?",
-        "a": "Canadian residents for tax purposes with no access to dental insurance and an adjusted family net income under $90,000, who have filed their tax return."
+        "a": "Canadian residents for tax purposes with no access to dental insurance and an adjusted family net income under $90,000. You must have filed your tax return, and your spouse's if you have one."
       },
       {
         "q": "Will I have to pay anything?",
-        "a": "It depends on your family income and the treatment. Under $70,000 there is no co-payment, but charges can apply when a treatment costs more than the plan's fee or is not covered."
+        "a": "Under $70,000 of family income, there is no co-payment. Charges can still apply when a treatment costs more than the plan's fee or is not covered. We tell you before we start."
       },
       {
         "q": "Can the clinic confirm my eligibility?",
-        "a": "No. Eligibility is confirmed by the federal government. Your Sun Life member card shows your coverage."
+        "a": "No. Eligibility is confirmed by the federal government, based on your tax returns. Your Sun Life member card and online account show the date your coverage starts. Bring the card to each visit."
       },
       {
         "q": "I lost my member card. What should I do?",
-        "a": "You can download a printable card from your Sun Life online account."
+        "a": "Log in to your Sun Life online account to download a printable card. You can also call Sun Life. At the clinic, we can often find your coverage with your personal details."
       },
       {
         "q": "Does the plan cover implants or whitening?",
-        "a": "Whitening is not covered. Implants are usually not among covered services. Check with the plan."
+        "a": "Whitening is not covered, because it is cosmetic. Implants are usually not among covered services, but a removable denture may be. The dentist explains your options. We explain the costs before treatment."
       },
       {
         "q": "Do I need to renew my coverage?",
-        "a": "Yes, every year. Renewal dates are posted at Canada.ca/dental."
+        "a": "Yes, every year. Renewing confirms you still meet the conditions, such as income and having no insurance. Renewal dates are posted at Canada.ca/dental. Without renewal, your coverage ends."
       }
     ]
   }

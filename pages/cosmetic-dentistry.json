@@ -62,19 +62,19 @@
     "faq": [
       {
         "q": "Par où commencer pour améliorer mon sourire?",
-        "a": "Par un examen. Le dentiste vérifie la santé de vos dents et vous présente les options selon ce que vous voulez changer."
+        "a": "Par un examen. Le dentiste vérifie d'abord la santé de vos dents et de vos gencives, puis vous présente les options selon ce que vous voulez changer : couleur, forme, petits espaces ou dents abîmées."
       },
       {
         "q": "Une dent ébréchée peut-elle être réparée?",
-        "a": "Souvent, oui, avec une résine de la couleur des dents ou une couronne, selon la taille de la cassure."
+        "a": "Souvent, oui. Une petite cassure se répare avec une résine de la couleur des dents, en une seule visite. Une cassure plus grande peut demander une couronne pour protéger la dent."
       },
       {
         "q": "Les soins esthétiques sont-ils permanents?",
-        "a": "Certains le sont et d'autres non. Le dentiste vous explique la durée et l'entretien de chaque option."
+        "a": "Certains le sont et d'autres non. Le blanchiment pâlit avec le temps, et la résine peut se tacher après quelques années. Le dentiste vous explique la durée et l'entretien de chaque option."
       },
       {
         "q": "Les soins esthétiques sont-ils couverts par les assurances?",
-        "a": "Les soins purement esthétiques ne sont habituellement pas couverts. Vérifiez auprès de votre assureur."
+        "a": "Les soins purement esthétiques ne sont habituellement pas couverts. Une réparation qui protège aussi la dent, comme une couronne, peut l'être en partie. Vérifiez auprès de votre assureur avant le traitement."
       }
     ]
   },
@@ -133,19 +133,19 @@
     "faq": [
       {
         "q": "Where do I start if I want to improve my smile?",
-        "a": "With a checkup. The dentist checks the health of your teeth and explains your options based on what you want to change."
+        "a": "With a checkup. The dentist first checks the health of your teeth and gums, then explains your options based on what you want to change: colour, shape, small gaps or damaged teeth."
       },
       {
         "q": "Can a chipped tooth be fixed?",
-        "a": "Often, yes, with tooth-coloured resin or a crown, depending on the size of the chip."
+        "a": "Often, yes. A small chip is repaired with tooth-coloured resin, in a single visit. A larger break may need a crown to protect the tooth. The dentist checks the tooth first to choose the right repair."
       },
       {
         "q": "Is cosmetic dental work permanent?",
-        "a": "Some is and some is not. The dentist explains how long each option lasts and how to care for it."
+        "a": "Some are and some are not. Whitening fades over time, and resin can stain after a few years. The dentist explains how long each option lasts and how to care for it."
       },
       {
         "q": "Is cosmetic dentistry covered by insurance?",
-        "a": "Purely cosmetic care is usually not covered. Check with your insurer."
+        "a": "Purely cosmetic care is usually not covered. A repair that also protects the tooth, such as a crown, may be partly covered. Check with your insurer before treatment. We can give you the treatment codes."
       }
     ]
   },

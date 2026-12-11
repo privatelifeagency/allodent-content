@@ -10,7 +10,7 @@
       "title": "Dentiste pour l'Île-Perrot et l'Ouest-de-l'Île | AlloDent",
       "description": "AlloDent, à Pincourt, reçoit les patients de l'Île-Perrot, de Vaudreuil-Soulanges et de l'Ouest-de-l'Île. Accès par l'autoroute 20 et le train exo."
     },
-    "h1": "Secteurs desservis par AlloDent",
+    "h1": "Villes desservies par AlloDent",
     "intro": "AlloDent est à Pincourt, au centre de l'Île-Perrot. Grâce à l'autoroute 20 et à la ligne de train exo Vaudreuil-Hudson, la clinique est facile d'accès depuis l'île, la région de Vaudreuil-Soulanges et l'Ouest-de-l'Île.",
     "sections": [
       {
@@ -53,11 +53,11 @@
     "faq": [
       {
         "q": "Faut-il habiter à Pincourt pour être patient chez AlloDent?",
-        "a": "Non. Nous accueillons les patients de toutes les villes."
+        "a": "Non. Nous accueillons les patients de toutes les villes. La clinique est facile d'accès depuis L'Île-Perrot, Vaudreuil-Dorion, Saint-Lazare, Hudson et l'Ouest-de-l'Île, par l'autoroute 20 ou le train exo. Le stationnement est sur place."
       },
       {
         "q": "Comment se rendre à la clinique depuis Montréal?",
-        "a": "Prenez l'autoroute 20 vers l'ouest, traversez le pont Galipeault vers l'Île-Perrot et continuez jusqu'à Pincourt."
+        "a": "Prenez l'autoroute 20 vers l'ouest, traversez le pont Galipeault vers l'Île-Perrot et continuez jusqu'à Pincourt. La ligne de train exo Vaudreuil-Hudson s'arrête aussi à la gare Pincourt-Terrasse-Vaudreuil. Le stationnement est sur place à la clinique."
       }
     ]
   },
@@ -66,7 +66,7 @@
       "title": "Dentist for Île-Perrot and the West Island | AlloDent",
       "description": "AlloDent in Pincourt sees patients from Île-Perrot, Vaudreuil-Soulanges and the West Island. Easy access by Highway 20 and the exo train."
     },
-    "h1": "Areas served by AlloDent",
+    "h1": "Cities served by AlloDent",
     "intro": "AlloDent is in Pincourt, in the middle of Île Perrot. Thanks to Highway 20 and the exo Vaudreuil-Hudson train line, the clinic is easy to reach from the island, the Vaudreuil-Soulanges area and the West Island.",
     "sections": [
       {
@@ -109,12 +109,59 @@
     "faq": [
       {
         "q": "Do I need to live in Pincourt to be an AlloDent patient?",
-        "a": "No. We welcome patients from every town."
+        "a": "No. We welcome patients from every town. The clinic is easy to reach from L'Île-Perrot, Vaudreuil-Dorion, Saint-Lazare, Hudson and the West Island, by Highway 20 or the exo train. Parking is on site."
       },
       {
         "q": "How do I get to the clinic from Montreal?",
-        "a": "Take Highway 20 west, cross the Galipeault Bridge onto Île Perrot and continue to Pincourt."
+        "a": "Take Highway 20 west, cross the Galipeault Bridge onto Île Perrot and continue to Pincourt. The exo Vaudreuil-Hudson train line also stops at Pincourt-Terrasse-Vaudreuil station. Parking is on site at the clinic, on Cardinal-Léger Blvd."
       }
+    ]
+  },
+  "routes2": {
+    "_note": "Route cards on the cities hub. A null subtitle uses the matching section text.",
+    "fr": [
+      [
+        [
+          "Vaudreuil-Dorion",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116, boulevard Cardinal-Léger"
+        ]
+      ],
+      [
+        [
+          "Sainte-Anne-de-Bellevue",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116, boulevard Cardinal-Léger"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        [
+          "Vaudreuil-Dorion",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116 Cardinal-Léger Blvd"
+        ]
+      ],
+      [
+        [
+          "Sainte-Anne-de-Bellevue",
+          null
+        ],
+        [
+          "AlloDent, Pincourt",
+          "116 Cardinal-Léger Blvd"
+        ]
+      ]
     ]
   }
 }
